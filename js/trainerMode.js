@@ -2,7 +2,7 @@
 // trainerMode.js — Тест (сборка фраз из слов) — ФИНАЛЬНАЯ ЛОГИКА
 // ====================================================================
 
-(function() {
+(function() {.
 
 let trainerSentences = [];
 let trainerIndex = 0;

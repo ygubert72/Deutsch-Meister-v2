@@ -25,13 +25,22 @@ let trainerCompletionMessageShown = false;
 let _trainerWordQueue = [];
 let _trainerWordIdCounter = 0;
 
-// ========== КЛЮЧ ПРОХОЖДЕНИЯ ТЕСТА ==========
+// ========== КЛЮЧ ПРОХОЖДЕНИЯ ТЕСТА (localStorage, кэш) ==========
 function getCompletedKey() {
     return 'dm_trainer_completed_' + trainerCurrentLessonId;
 }
 
 function isTestCompletedInStorage() {
     try {
+        // ===== НОВОЕ: сначала проверяем список из аккаунта (window.trainerCompleted) =====
+        if (window.trainerCompleted) {
+            const lessonKey = window.currentLevel + '_' + trainerCurrentLessonId;
+            if (window.trainerCompleted[lessonKey]) {
+                return true;
+            }
+        }
+        
+        // ===== Если в аккаунте нет — проверяем localStorage (кэш/гость) =====
         return localStorage.getItem(getCompletedKey()) === 'true';
     } catch(e) {
         return false;
@@ -40,7 +49,20 @@ function isTestCompletedInStorage() {
 
 function saveTestCompletedToStorage() {
     try {
+        // ===== НОВОЕ: сохраняем в localStorage (кэш/гость) =====
         localStorage.setItem(getCompletedKey(), 'true');
+        
+        // ===== НОВОЕ: сохраняем в список аккаунта =====
+        if (!window.trainerCompleted) {
+            window.trainerCompleted = {};
+        }
+        const lessonKey = window.currentLevel + '_' + trainerCurrentLessonId;
+        window.trainerCompleted[lessonKey] = true;
+        
+        // ===== НОВОЕ: отправляем в аккаунт (если авторизован) =====
+        if (typeof window.saveUserProgressToFirebase === 'function') {
+            window.saveUserProgressToFirebase();
+        }
     } catch(e) {}
 }
 
@@ -569,7 +591,6 @@ function updateNavigationButtons() {
     const isLast = trainerIndex === trainerSentences.length - 1;
     
     if (trainerTestCompleted) {
-        // ===== ПОСЛЕ ПРОХОЖДЕНИЯ =====
         prevBtn.disabled = isFirst;
         prevBtn.style.opacity = isFirst ? '0.5' : '1';
         prevBtn.style.cursor = isFirst ? 'not-allowed' : 'pointer';
@@ -582,7 +603,6 @@ function updateNavigationButtons() {
         nextBtn.style.opacity = isLast ? '0.5' : '1';
         nextBtn.style.cursor = isLast ? 'not-allowed' : 'pointer';
     } else {
-        // ===== ДО ПРОХОЖДЕНИЯ =====
         const nextEnabled = isCurrentCorrect && !isLast;
         nextBtn.disabled = !nextEnabled;
         nextBtn.style.opacity = nextEnabled ? '1' : '0.5';

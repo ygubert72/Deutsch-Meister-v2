@@ -17,6 +17,42 @@ const FIRST_LAUNCH_KEY = 'dm_first_launch';
 const APP_STATE_KEY = 'dm_app_state';
 const CACHE_KEY = 'dm_lesson_cache';
 
+// ========== ПРОВЕРКА АДМИНА ==========
+function isAdminUser() {
+    try {
+        if (window.auth && window.auth.currentUser && window.auth.currentUser.email) {
+            return window.auth.currentUser.email === 'ygubert72@gmail.com';
+        }
+        const savedEmail = localStorage.getItem('dm_user_email');
+        return savedEmail === 'ygubert72@gmail.com';
+    } catch(e) {
+        return false;
+    }
+}
+
+// ========== ПРОВЕРКА, ПРОЙДЕН ЛИ УРОК (по trainerCompleted/localStorage) ==========
+function isLessonCompleted(lessonId) {
+    try {
+        if (window.trainerCompleted) {
+            const key = currentLevel + '_' + lessonId;
+            if (window.trainerCompleted[key]) return true;
+        }
+        return localStorage.getItem('dm_trainer_completed_' + lessonId) === 'true';
+    } catch(e) {
+        return false;
+    }
+}
+
+// ========== ПРОВЕРКА, ОТКРЫТ ЛИ УРОК (для ученика) ==========
+function isLessonUnlocked(lessonId) {
+    if (isAdminUser()) return true;
+    if (lessonId === 1) return true;
+    const prevId = lessonId - 1;
+    if (isLessonCompleted(prevId)) return true;
+    if (isLessonCompleted(lessonId)) return true;
+    return false;
+}
+
 // ========== СОХРАНЕНИЕ СОСТОЯНИЯ ==========
 function saveState() {
     try {
@@ -313,6 +349,12 @@ async function loadLesson(lessonId) {
         }
     }
     
+    // ===== ПРОВЕРКА ЗАМКА =====
+    if (!isLessonUnlocked(lessonId)) {
+        alert('🔒 Сначала пройдите тест предыдущего урока.');
+        return;
+    }
+    
     isLoadingLesson = true;
     
     try {
@@ -501,51 +543,61 @@ function renderLevel() {
         return;
     }
 
-    // ===== ВАЖНО: очищаем currentLesson, чтобы сохранить состояние "на списке" =====
     currentLesson = null;
 
     let totalWords = 0;
     let totalPhrases = 0;
     
     const countWordsInLevel = async function() {
-    try {
-        const doc = await firebase.firestore().collection('vocabulary').doc(currentLevel).get();
-        if (doc.exists) {
-            const data = doc.data();
-            if (data.words && Array.isArray(data.words)) {
-                return data.words.length;
+        try {
+            const doc = await firebase.firestore().collection('vocabulary').doc(currentLevel).get();
+            if (doc.exists) {
+                const data = doc.data();
+                if (data.words && Array.isArray(data.words)) {
+                    return data.words.length;
+                }
             }
+            return 0;
+        } catch(e) {
+            console.log('⚠️ Не удалось загрузить слова уровня');
+            return 0;
         }
-        return 0;
-    } catch(e) {
-        console.log('⚠️ Не удалось загрузить слова уровня');
-        return 0;
-    }
-};
+    };
 
     const countPhrasesInLevel = async function() {
-    try {
-        const doc = await firebase.firestore().collection('phrases').doc(currentLevel).get();
-        if (doc.exists) {
-            const data = doc.data();
-            if (data.phrases && Array.isArray(data.phrases)) {
-                return data.phrases.length;
+        try {
+            const doc = await firebase.firestore().collection('phrases').doc(currentLevel).get();
+            if (doc.exists) {
+                const data = doc.data();
+                if (data.phrases && Array.isArray(data.phrases)) {
+                    return data.phrases.length;
+                }
             }
+            return 0;
+        } catch(e) {
+            console.log('⚠️ Не удалось загрузить фразы уровня');
+            return 0;
         }
-        return 0;
-    } catch(e) {
-        console.log('⚠️ Не удалось загрузить фразы уровня');
-        return 0;
-    }
-};
+    };
 
     let html = `<h2>📚 ${courseData.title}</h2><div style="margin-top: 20px;">`;
     courseData.lessons.forEach(lesson => {
-        html += `
-            <button class="lesson-btn" data-lesson-id="${lesson.id}" style="transition: all 0.08s ease;">
-                📘 Урок ${lesson.id}: ${lesson.title}
-            </button>
-        `;
+        const unlocked = isLessonUnlocked(lesson.id);
+        const completed = isLessonCompleted(lesson.id);
+        
+        if (unlocked) {
+            html += `
+                <button class="lesson-btn" data-lesson-id="${lesson.id}" style="transition: all 0.08s ease;">
+                    📘 Урок ${lesson.id}: ${lesson.title}${completed ? ' ✅' : ''}
+                </button>
+            `;
+        } else {
+            html += `
+                <button class="lesson-btn" data-lesson-id="${lesson.id}" disabled style="transition: all 0.08s ease; opacity: 0.5; cursor: not-allowed; background: #F0F0F0;">
+                    🔒 Урок ${lesson.id}: ${lesson.title}
+                </button>
+            `;
+        }
     });
     
     html += `
@@ -576,12 +628,11 @@ function renderLevel() {
     document.getElementById('modeIndicator').textContent = `Курс ${currentLevel}`;
     updateCounter();
     
-    // ===== СОХРАНЯЕМ СОСТОЯНИЕ ПОСЛЕ ОЧИСТКИ currentLesson =====
-    // Теперь lessonId будет null, а onLevelList = true
     saveState();
 
     document.querySelectorAll('.lesson-btn[data-lesson-id]').forEach(btn => {
         btn.onclick = function() {
+            if (this.disabled) return;
             const id = parseInt(this.getAttribute('data-lesson-id'));
             loadLesson(id);
         };
@@ -687,7 +738,7 @@ function buildLessonHTML(lesson, hasListening) {
         <h2>📖 Урок ${lesson.id}: ${lesson.title}</h2>
         <div class="mode-buttons">
             <button class="mode-btn active" data-mode="grammar" style="transition: all 0.08s ease;">📘 Грамматика</button>
-            <button class="mode-btn" data-mode="quiz" style="transition: all 0.08s ease;">📇 Слова</button>
+            <button class="mode-btn" data-mode="quiz" style="transition: all 0.08s ease;">🎴 Слова</button>
             <button class="mode-btn" data-mode="dictation" style="transition: all 0.08s ease;">✏️ Диктант</button>
             ${listeningButtonHtml}
             <button class="mode-btn" data-mode="trainer" style="transition: all 0.08s ease;">🧩 Тест</button>
@@ -699,18 +750,18 @@ function buildLessonHTML(lesson, hasListening) {
     updateCounter();
 
     document.querySelectorAll('.mode-btn').forEach(btn => {
-    btn.onclick = function() {
-        document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
-        this.classList.add('active');
-        const mode = this.getAttribute('data-mode');
-        window.currentMode = mode;
-        currentMode = mode;
-        saveState();
-        saveProgress();
-        renderMode(mode, lesson);
-        setTimeout(updateCounter, 50);
-    };
-});
+        btn.onclick = function() {
+            document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
+            this.classList.add('active');
+            const mode = this.getAttribute('data-mode');
+            window.currentMode = mode;
+            currentMode = mode;
+            saveState();
+            saveProgress();
+            renderMode(mode, lesson);
+            setTimeout(updateCounter, 50);
+        };
+    });
 
     if (!isRestoring) {
         const savedState = loadState();
@@ -819,18 +870,16 @@ function restoreState() {
             }
         });
         
-            firebase.firestore().collection('levels').doc(savedState.level).get()
+        firebase.firestore().collection('levels').doc(savedState.level).get()
             .then(doc => {
                 if (!doc.exists) throw new Error('Курс не найден');
                 courseData = doc.data();
                 
-                // Если были на списке уроков — показываем список
                 if (savedState.onLevelList === true) {
                     renderLevel();
                     return;
                 }
                 
-                // Если был конкретный урок — загружаем его
                 if (savedState.lessonId !== null && savedState.lessonId !== undefined) {
                     const lessonExists = courseData.lessons.some(l => l.id === savedState.lessonId);
                     if (lessonExists) {

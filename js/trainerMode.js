@@ -687,19 +687,10 @@ function showTrainerSentence(container) {
     const isRuToDe = trainerDirection === 'ru_to_de';
     const questionText = isRuToDe ? trainerCurrentSentence.ru : trainerCurrentSentence.de;
 
-    const headerControls = document.getElementById('modeHeaderControls');
-    if (headerControls) {
-        headerControls.innerHTML = `
-            <button id="trainerDirBtn" class="dir-btn" style="background: #3B6FE0; color: white; padding: 10px 20px; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 13px; box-shadow: 0 2px 4px rgba(0,0,0,0.2); transition: all 0.08s ease;">
-                ${trainerDirection === 'ru_to_de' ? 'Ru → De' : 'De → Ru'}
-            </button>
-        `;
-    }
-
     let html = `
         <div style="text-align: center;">
             <div style="background: #E8F0FE; border-radius: 20px; padding: 20px; margin-bottom: 15px;">
-                <div style="font-size: 14px; color: #666; margin-bottom: 5px;">${isRuToDe ? 'Составьте предложение на немецком:' : 'Составьте предложение на русском:'}</div>
+                <div style="font-size: 14px; color: #666; margin-bottom: 5px;">Составьте предложение на немецком:</div>
                 <div style="font-size: 20px; font-weight: bold;">${questionText}</div>
             </div>
             <div style="background: #FFFFFF; border: 2px solid #E0E0E0; border-radius: 16px; padding: 15px; margin: 10px 0; text-align: center; font-size: 20px; min-height: 60px; color: #CCCCCC; font-weight: normal;" id="trainerResult">
@@ -715,15 +706,8 @@ function showTrainerSentence(container) {
             </div>
             
             <div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin: 15px 0 5px 0;">
-                <button class="ctrl-btn" id="trainerUndoBtn">↩️ ВЕРНУТЬ СЛОВО</button>
-                <button class="ctrl-btn" id="trainerResetBtn">🔄 СБРОСИТЬ ВСЁ</button>
                 <button class="ctrl-btn" id="trainerCheckBtn" style="background: #3B6FE0 !important; color: white !important; border-color: #2B5BC7 !important;">✅ ПРОВЕРИТЬ</button>
                 <button class="ctrl-btn" id="trainerSpeakBtn">🔊 ОЗВУЧИТЬ</button>
-            </div>
-            
-            <div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin: 10px 0 5px 0;">
-                <button class="ctrl-btn" id="trainerStudyBtn" style="padding: 6px 14px; background: #4CAF50; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 12px;">✅ ИЗУЧЕНО</button>
-                <button class="ctrl-btn" id="trainerContainerBtn" style="padding: 6px 14px; background: #FF9800; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 12px;">📦 КОНТЕЙНЕР</button>
             </div>
             
             <div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin: 5px 0 10px 0;">
@@ -741,6 +725,9 @@ function showTrainerSentence(container) {
 }
 
 function attachTrainerEvents(container) {
+    // ===== КНОПКА ПЕРЕКЛЮЧЕНИЯ НАПРАВЛЕНИЯ УБРАНА =====
+    // Код оставлен для справки (не используется)
+    /*
     const dirBtn = document.getElementById('trainerDirBtn');
     if (dirBtn) {
         dirBtn.addEventListener('click', function() {
@@ -751,6 +738,7 @@ function attachTrainerEvents(container) {
             showTrainerSentence(container);
         });
     }
+    */
 
     const wordsContainer = document.getElementById('trainerWordsContainer');
     if (wordsContainer) {
@@ -828,6 +816,7 @@ function attachTrainerEvents(container) {
         });
     }
 
+    // ===== КНОПКА "ВЕРНУТЬ СЛОВО" ОСТАВЛЕНА =====
     const undoBtn = document.getElementById('trainerUndoBtn');
     if (undoBtn) {
         undoBtn.addEventListener('click', function() {
@@ -855,12 +844,16 @@ function attachTrainerEvents(container) {
         });
     }
 
+    // ===== КНОПКА "СБРОСИТЬ ВСЁ" УБРАНА =====
+    // Код оставлен для справки (не используется)
+    /*
     const resetBtn = document.getElementById('trainerResetBtn');
     if (resetBtn) {
         resetBtn.addEventListener('click', function() {
             returnAllWordsToButtons();
         });
     }
+    */
 
     const checkBtn = document.getElementById('trainerCheckBtn');
     if (checkBtn) {
@@ -917,6 +910,9 @@ function attachTrainerEvents(container) {
         });
     }
 
+    // ===== КНОПКИ "ИЗУЧЕНО" И "КОНТЕЙНЕР" УБРАНЫ =====
+    // Код оставлен для справки (не используется)
+    /*
     const studyBtn = document.getElementById('trainerStudyBtn');
     if (studyBtn) {
         studyBtn.addEventListener('click', function() {
@@ -965,6 +961,7 @@ function attachTrainerEvents(container) {
             showTrainerContainer();
         });
     }
+    */
 
     const prevBtn = document.getElementById('trainerPrevBtn');
     if (prevBtn) {

@@ -307,9 +307,11 @@ body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-
     .app { flex-direction: column; }
     .main { width: 100%; height: 100vh; }
     .top-bar { padding: 10px 15px; position: sticky; top: 0; z-index: 100; background: #F8F8F8; }
-    .content { padding: 12px; height: calc(100vh - 50px); overflow-y: auto; -webkit-overflow-scrolling: touch; }
+    .content { padding: 12px; padding-bottom: 90px; height: calc(100vh - 50px); overflow-y: auto; -webkit-overflow-scrolling: touch; box-sizing: border-box; }
     .mode-indicator { font-size: 13px; }
     #counter { font-size: 12px; }
+    
+    #modeContent { padding-bottom: 40px; }
     
     .mobile-menu .btn,
     .mobile-menu .mode-btn,
@@ -355,7 +357,7 @@ body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-
     .top-bar { padding: 6px 10px; }
     .mode-indicator { font-size: 11px; }
     #counter { font-size: 10px; }
-    .content { padding: 8px; }
+    .content { padding: 8px; padding-bottom: 80px; }
     .btn-level { width: 44px; font-size: 11px !important; padding: 6px 0 !important; }
     .mobile-menu { width: 240px; }
 }

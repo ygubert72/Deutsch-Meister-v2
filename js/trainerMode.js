@@ -565,21 +565,28 @@ function updateNavigationButtons() {
     
     const currentKey = trainerCurrentSentence ? (trainerCurrentSentence.de + '|' + trainerCurrentSentence.ru) : null;
     const isCurrentCorrect = currentKey && trainerCorrectKeys.has(currentKey);
+    const isFirst = trainerIndex === 0;
+    const isLast = trainerIndex === trainerSentences.length - 1;
     
     if (trainerTestCompleted) {
-        prevBtn.disabled = false;
-        prevBtn.style.opacity = '1';
-        prevBtn.style.cursor = 'pointer';
-        resetStartBtn.disabled = false;
-        resetStartBtn.style.opacity = '1';
-        resetStartBtn.style.cursor = 'pointer';
-        nextBtn.disabled = false;
-        nextBtn.style.opacity = '1';
-        nextBtn.style.cursor = 'pointer';
+        // ===== ПОСЛЕ ПРОХОЖДЕНИЯ =====
+        prevBtn.disabled = isFirst;
+        prevBtn.style.opacity = isFirst ? '0.5' : '1';
+        prevBtn.style.cursor = isFirst ? 'not-allowed' : 'pointer';
+        
+        resetStartBtn.disabled = isFirst;
+        resetStartBtn.style.opacity = isFirst ? '0.5' : '1';
+        resetStartBtn.style.cursor = isFirst ? 'not-allowed' : 'pointer';
+        
+        nextBtn.disabled = isLast;
+        nextBtn.style.opacity = isLast ? '0.5' : '1';
+        nextBtn.style.cursor = isLast ? 'not-allowed' : 'pointer';
     } else {
-        nextBtn.disabled = !isCurrentCorrect;
-        nextBtn.style.opacity = isCurrentCorrect ? '1' : '0.5';
-        nextBtn.style.cursor = isCurrentCorrect ? 'pointer' : 'not-allowed';
+        // ===== ДО ПРОХОЖДЕНИЯ =====
+        const nextEnabled = isCurrentCorrect && !isLast;
+        nextBtn.disabled = !nextEnabled;
+        nextBtn.style.opacity = nextEnabled ? '1' : '0.5';
+        nextBtn.style.cursor = nextEnabled ? 'pointer' : 'not-allowed';
         
         prevBtn.disabled = true;
         prevBtn.style.opacity = '0.5';
@@ -811,7 +818,7 @@ function attachTrainerEvents(container) {
     if (resetStartBtn) {
         resetStartBtn.addEventListener('click', function() {
             if (!trainerTestCompleted) return;
-            if (trainerSentences.length > 0) {
+            if (trainerSentences.length > 0 && trainerIndex > 0) {
                 trainerIndex = 0;
                 _trainerWordIdCounter = 0;
                 _trainerWordQueue = [];

@@ -30,7 +30,19 @@ function getCompletedKey() {
     return 'dm_trainer_completed_' + trainerCurrentLessonId;
 }
 
-// ========== НОВОЕ: СОХРАНЕНИЕ В FIREBASE НАПРЯМУЮ ==========
+// ========== ПРОВЕРКА АДМИНА ==========
+function isAdminUser() {
+    try {
+        if (window.auth && window.auth.currentUser && window.auth.currentUser.email) {
+            return window.auth.currentUser.email === 'ygubert72@gmail.com';
+        }
+        return false;
+    } catch(e) {
+        return false;
+    }
+}
+
+// ========== СОХРАНЕНИЕ В FIREBASE НАПРЯМУЮ ==========
 async function saveTrainerCompletedToFirebase() {
     try {
         if (!window.auth || !window.auth.currentUser || !window.db) return;
@@ -55,7 +67,7 @@ async function saveTrainerCompletedToFirebase() {
     }
 }
 
-// ========== НОВОЕ: ЗАГРУЗКА ИЗ FIREBASE НАПРЯМУЮ ==========
+// ========== ЗАГРУЗКА ИЗ FIREBASE НАПРЯМУЮ ==========
 async function loadTrainerCompletedFromFirebase() {
     try {
         if (!window.auth || !window.auth.currentUser || !window.db) return false;
@@ -75,6 +87,81 @@ async function loadTrainerCompletedFromFirebase() {
     } catch(e) {
         console.error('❌ Ошибка загрузки trainer_completed:', e);
         return false;
+    }
+}
+
+// ========== СБРОС ПРОХОЖДЕНИЯ (ТОЛЬКО АДМИН) ==========
+async function resetTrainerCompleted() {
+    try {
+        localStorage.removeItem(getCompletedKey());
+        
+        if (window.trainerCompleted) {
+            const lessonKey = window.currentLevel + '_' + trainerCurrentLessonId;
+            delete window.trainerCompleted[lessonKey];
+        }
+        
+        if (window.auth && window.auth.currentUser && window.db) {
+            const userId = window.auth.currentUser.uid;
+            
+            if (window.trainerCompleted) {
+                await window.db.collection('users').doc(userId)
+                    .collection('progress').doc('trainer_completed')
+                    .set({
+                        completed: window.trainerCompleted,
+                        lastUpdated: new Date().toISOString()
+                    }, { merge: true });
+            }
+        }
+        
+        trainerTestCompleted = false;
+        trainerCompletionMessageShown = false;
+        trainerCorrectCount = 0;
+        trainerCorrectKeys = new Set();
+        trainerIndex = 0;
+        _trainerWordIdCounter = 0;
+        _trainerWordQueue = [];
+        
+        console.log('✅ Тест сброшен (админ)');
+        
+        const container = document.getElementById('modeContent');
+        if (container) {
+            showTrainerSentence(container);
+        }
+    } catch(e) {
+        console.error('❌ Ошибка сброса теста:', e);
+    }
+}
+
+// ========== ОТМЕТИТЬ ТЕСТ ПРОЙДЕННЫМ (ТОЛЬКО АДМИН) ==========
+async function markTrainerCompleted() {
+    try {
+        localStorage.setItem(getCompletedKey(), 'true');
+        
+        if (!window.trainerCompleted) {
+            window.trainerCompleted = {};
+        }
+        const lessonKey = window.currentLevel + '_' + trainerCurrentLessonId;
+        window.trainerCompleted[lessonKey] = true;
+        
+        await saveTrainerCompletedToFirebase();
+        
+        trainerTestCompleted = true;
+        trainerCompletionMessageShown = true;
+        
+        const container = document.getElementById('modeContent');
+        if (container) {
+            showTrainerSentence(container);
+        }
+        
+        const msg = document.getElementById('trainerTestCompleteMsg');
+        if (msg) {
+            msg.style.display = 'block';
+            setTimeout(() => { msg.style.display = 'none'; }, 3000);
+        }
+        
+        console.log('✅ Тест отмечен как пройденный (админ)');
+    } catch(e) {
+        console.error('❌ Ошибка отметки теста:', e);
     }
 }
 
@@ -102,10 +189,8 @@ function saveTestCompletedToStorage() {
         const lessonKey = window.currentLevel + '_' + trainerCurrentLessonId;
         window.trainerCompleted[lessonKey] = true;
         
-        // ===== НОВОЕ: сохраняем напрямую в Firebase =====
         saveTrainerCompletedToFirebase();
         
-        // ===== И на всякий случай вызываем общее сохранение =====
         if (typeof window.saveUserProgressToFirebase === 'function') {
             window.saveUserProgressToFirebase();
         }
@@ -236,7 +321,6 @@ function proceedWithRender(container) {
     trainerCorrectCount = 0;
     trainerCorrectKeys = new Set();
     
-    // ===== НОВОЕ: сначала загружаем из Firebase, потом ставим флаг =====
     loadTrainerCompletedFromFirebase().then(() => {
         trainerTestCompleted = isTestCompletedInStorage();
         trainerCompletionMessageShown = trainerTestCompleted;
@@ -577,6 +661,16 @@ function showTrainerSentence(container) {
         ? `<div style="font-size: 14px; color: #888; display: flex; align-items: center; margin-left: 10px;" id="trainerCounter">${trainerIndex + 1} / ${trainerSentences.length}</div>`
         : '';
 
+    // ===== АДМИНСКИЕ КНОПКИ =====
+    let adminButtonsHtml = '';
+    if (isAdminUser()) {
+        if (trainerTestCompleted) {
+            adminButtonsHtml = `<button class="ctrl-btn" id="trainerAdminResetBtn" style="padding: 6px 14px; background: #F44336; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 12px;">🗑️ СБРОСИТЬ ТЕСТ</button>`;
+        } else {
+            adminButtonsHtml = `<button class="ctrl-btn" id="trainerAdminMarkBtn" style="padding: 6px 14px; background: #4CAF50; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 12px;">✅ ТЕСТ ПРОЙДЕН</button>`;
+        }
+    }
+
     let html = `
         <div style="text-align: center;">
             <div style="background: #E8F0FE; border-radius: 20px; padding: 20px; margin-bottom: 15px;">
@@ -607,6 +701,8 @@ function showTrainerSentence(container) {
                 ${counterHtml}
             </div>
             
+            ${adminButtonsHtml ? `<div style="margin-top: 10px;">${adminButtonsHtml}</div>` : ''}
+            
             <div id="trainerTestCompleteMsg" style="display: none; font-size: 20px; font-weight: bold; color: #4CAF50; margin-top: 10px; animation: blink 1s infinite;">🎉 Тест пройден!</div>
         </div>
         
@@ -620,6 +716,25 @@ function showTrainerSentence(container) {
 
     container.innerHTML = html;
     attachTrainerEvents(container);
+    
+    // ===== ОБРАБОТЧИКИ АДМИНСКИХ КНОПОК =====
+    const adminResetBtn = document.getElementById('trainerAdminResetBtn');
+    if (adminResetBtn) {
+        adminResetBtn.addEventListener('click', function() {
+            if (confirm('Сбросить пройденный тест? Тест снова станет непройденным.')) {
+                resetTrainerCompleted();
+            }
+        });
+    }
+    
+    const adminMarkBtn = document.getElementById('trainerAdminMarkBtn');
+    if (adminMarkBtn) {
+        adminMarkBtn.addEventListener('click', function() {
+            if (confirm('Отметить тест как пройденный?')) {
+                markTrainerCompleted();
+            }
+        });
+    }
     
     updateNavigationButtons();
     

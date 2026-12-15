@@ -687,10 +687,10 @@ function buildLessonHTML(lesson, hasListening) {
         <h2>📖 Урок ${lesson.id}: ${lesson.title}</h2>
         <div class="mode-buttons">
             <button class="mode-btn active" data-mode="grammar" style="transition: all 0.08s ease;">📘 Грамматика</button>
-            <button class="mode-btn" data-mode="quiz" style="transition: all 0.08s ease;">🎯 Тест</button>
-            <button class="mode-btn" data-mode="trainer" style="transition: all 0.08s ease;">🧩 Тренажер</button>
+            <button class="mode-btn" data-mode="quiz" style="transition: all 0.08s ease;">🎴 Слова</button>
             <button class="mode-btn" data-mode="dictation" style="transition: all 0.08s ease;">✏️ Диктант</button>
             ${listeningButtonHtml}
+            <button class="mode-btn" data-mode="trainer" style="transition: all 0.08s ease;">🧩 Тест</button>
         </div>
         <div id="modeContent"></div>
     `;
@@ -756,14 +756,14 @@ function renderMode(mode, lesson) {
             if (typeof renderQuiz === 'function') {
                 renderQuiz(container, lesson);
             } else {
-                container.innerHTML = '<div>Режим "Тест" загружается...</div>';
+                container.innerHTML = '<div>Режим "Слова" загружается...</div>';
             }
             break;
         case 'trainer':
             if (typeof renderTrainer === 'function') {
                 renderTrainer(container, lesson);
             } else {
-                container.innerHTML = '<div>Режим "Тренажёр" загружается...</div>';
+                container.innerHTML = '<div>Режим "Тест" загружается...</div>';
             }
             break;
         case 'dictation':

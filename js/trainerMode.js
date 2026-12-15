@@ -493,14 +493,18 @@ function showTrainerSentence(container) {
 
     const questionText = trainerCurrentSentence.ru;
 
+    // ===== НОВОЕ: проверяем, отвечена ли фраза правильно =====
+    const currentKey = trainerCurrentSentence ? (trainerCurrentSentence.de + '|' + trainerCurrentSentence.ru) : null;
+    const isCurrentCorrect = currentKey && trainerCorrectKeys.has(currentKey);
+
     let html = `
         <div style="text-align: center;">
             <div style="background: #E8F0FE; border-radius: 20px; padding: 20px; margin-bottom: 15px;">
                 <div style="font-size: 14px; color: #666; margin-bottom: 5px;">Составьте предложение на немецком:</div>
                 <div style="font-size: 20px; font-weight: bold;">${questionText}</div>
             </div>
-            <div style="background: #FFFFFF; border: 2px solid #E0E0E0; border-radius: 16px; padding: 15px; margin: 10px 0; text-align: center; font-size: 20px; min-height: 60px; color: #CCCCCC; font-weight: normal;" id="trainerResult">
-                Нажмите на слова, чтобы собрать предложение
+            <div style="background: ${isCurrentCorrect ? '#C8E6C9' : '#FFFFFF'}; border: 2px solid ${isCurrentCorrect ? '#4CAF50' : '#E0E0E0'}; border-radius: 16px; padding: 15px; margin: 10px 0; text-align: center; font-size: 20px; min-height: 60px; color: ${isCurrentCorrect ? '#1A1A1A' : '#CCCCCC'}; font-weight: ${isCurrentCorrect ? 'bold' : 'normal'};" id="trainerResult">
+                ${isCurrentCorrect ? trainerCurrentSentence.de : 'Нажмите на слова, чтобы собрать предложение'}
             </div>
             
             <div class="words-container" id="trainerWordsContainer">
@@ -584,7 +588,8 @@ function attachTrainerEvents(container) {
             if (!btn) return;
             
             const currentKey = trainerCurrentSentence ? (trainerCurrentSentence.de + '|' + trainerCurrentSentence.ru) : null;
-            if (currentKey && trainerCorrectKeys.has(currentKey)) {
+            // ===== НОВОЕ: блокируем только до прохождения теста =====
+            if (currentKey && trainerCorrectKeys.has(currentKey) && !trainerTestCompleted) {
                 return;
             }
             
@@ -662,7 +667,8 @@ function attachTrainerEvents(container) {
     if (undoBtn) {
         undoBtn.addEventListener('click', function() {
             const currentKey = trainerCurrentSentence ? (trainerCurrentSentence.de + '|' + trainerCurrentSentence.ru) : null;
-            if (currentKey && trainerCorrectKeys.has(currentKey)) {
+            // ===== НОВОЕ: блокируем только до прохождения теста =====
+            if (currentKey && trainerCorrectKeys.has(currentKey) && !trainerTestCompleted) {
                 return;
             }
             
@@ -694,7 +700,8 @@ function attachTrainerEvents(container) {
     if (checkBtn) {
         checkBtn.addEventListener('click', function() {
             const currentKey = trainerCurrentSentence ? (trainerCurrentSentence.de + '|' + trainerCurrentSentence.ru) : null;
-            if (currentKey && trainerCorrectKeys.has(currentKey)) {
+            // ===== НОВОЕ: блокируем только до прохождения теста =====
+            if (currentKey && trainerCorrectKeys.has(currentKey) && !trainerTestCompleted) {
                 return;
             }
             
@@ -736,9 +743,12 @@ function attachTrainerEvents(container) {
                     }
                 }
                 
-                checkBtn.disabled = true;
-                checkBtn.style.opacity = '0.5';
-                checkBtn.style.cursor = 'not-allowed';
+                // ===== НОВОЕ: делаем "Проверить" неактивной только до прохождения =====
+                if (!trainerTestCompleted) {
+                    checkBtn.disabled = true;
+                    checkBtn.style.opacity = '0.5';
+                    checkBtn.style.cursor = 'not-allowed';
+                }
                 
                 updateNavigationButtons();
                 
@@ -764,7 +774,6 @@ function attachTrainerEvents(container) {
                 trainerIndex--;
                 _trainerWordIdCounter = 0;
                 _trainerWordQueue = [];
-                // ===== НЕ сбрасываем ключ текущей фразы, только показываем её =====
                 showTrainerSentence(container);
             }
         });
@@ -782,7 +791,6 @@ function attachTrainerEvents(container) {
                 trainerIndex++;
                 _trainerWordIdCounter = 0;
                 _trainerWordQueue = [];
-                // ===== НЕ сбрасываем ключ текущей фразы, только показываем новую =====
                 showTrainerSentence(container);
             }
         });

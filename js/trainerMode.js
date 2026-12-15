@@ -22,6 +22,9 @@ let trainerCorrectKeys = new Set();
 let trainerTestCompleted = false;
 let trainerCompletionMessageShown = false;
 
+// ===== ФЛАГ АДМИНА (устанавливается после авторизации) =====
+let isAdmin = false;
+
 let _trainerWordQueue = [];
 let _trainerWordIdCounter = 0;
 
@@ -111,7 +114,6 @@ async function resetTrainerCompleted() {
                         lastUpdated: new Date().toISOString()
                     }, { merge: true });
             } else {
-                // ===== ЕСЛИ СПИСОК ПУСТ — УДАЛЯЕМ ДОКУМЕНТ =====
                 await window.db.collection('users').doc(userId)
                     .collection('progress').doc('trainer_completed')
                     .delete();
@@ -325,6 +327,9 @@ function proceedWithRender(container) {
     
     trainerCorrectCount = 0;
     trainerCorrectKeys = new Set();
+    
+    // ===== УСТАНАВЛИВАЕМ ФЛАГ АДМИНА ПОСЛЕ АВТОРИЗАЦИИ =====
+    isAdmin = isAdminUser();
     
     loadTrainerCompletedFromFirebase().then(() => {
         trainerTestCompleted = isTestCompletedInStorage();
@@ -666,9 +671,9 @@ function showTrainerSentence(container) {
         ? `<div style="font-size: 14px; color: #888; display: flex; align-items: center; margin-left: 10px;" id="trainerCounter">${trainerIndex + 1} / ${trainerSentences.length}</div>`
         : '';
 
-    // ===== АДМИНСКИЕ КНОПКИ =====
+    // ===== АДМИНСКИЕ КНОПКИ (используем флаг isAdmin) =====
     let adminButtonsHtml = '';
-    if (isAdminUser()) {
+    if (isAdmin) {
         if (trainerTestCompleted) {
             adminButtonsHtml = `<button class="ctrl-btn" id="trainerAdminResetBtn" style="padding: 6px 14px; background: #F44336; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 12px;">🗑️ СБРОСИТЬ ТЕСТ</button>`;
         } else {

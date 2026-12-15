@@ -30,17 +30,62 @@ function getCompletedKey() {
     return 'dm_trainer_completed_' + trainerCurrentLessonId;
 }
 
+// ========== НОВОЕ: СОХРАНЕНИЕ В FIREBASE НАПРЯМУЮ ==========
+async function saveTrainerCompletedToFirebase() {
+    try {
+        if (!window.auth || !window.auth.currentUser || !window.db) return;
+        const userId = window.auth.currentUser.uid;
+        
+        if (!window.trainerCompleted) {
+            window.trainerCompleted = {};
+        }
+        const lessonKey = window.currentLevel + '_' + trainerCurrentLessonId;
+        window.trainerCompleted[lessonKey] = true;
+        
+        await window.db.collection('users').doc(userId)
+            .collection('progress').doc('trainer_completed')
+            .set({
+                completed: window.trainerCompleted,
+                lastUpdated: new Date().toISOString()
+            }, { merge: true });
+        
+        console.log('✅ trainer_completed сохранён в Firebase:', window.trainerCompleted);
+    } catch(e) {
+        console.error('❌ Ошибка сохранения trainer_completed:', e);
+    }
+}
+
+// ========== НОВОЕ: ЗАГРУЗКА ИЗ FIREBASE НАПРЯМУЮ ==========
+async function loadTrainerCompletedFromFirebase() {
+    try {
+        if (!window.auth || !window.auth.currentUser || !window.db) return false;
+        const userId = window.auth.currentUser.uid;
+        
+        const doc = await window.db.collection('users').doc(userId)
+            .collection('progress').doc('trainer_completed').get();
+        
+        if (doc.exists) {
+            const data = doc.data();
+            if (data && data.completed) {
+                window.trainerCompleted = data.completed;
+                return true;
+            }
+        }
+        return false;
+    } catch(e) {
+        console.error('❌ Ошибка загрузки trainer_completed:', e);
+        return false;
+    }
+}
+
 function isTestCompletedInStorage() {
     try {
-        // ===== НОВОЕ: сначала проверяем список из аккаунта (window.trainerCompleted) =====
         if (window.trainerCompleted) {
             const lessonKey = window.currentLevel + '_' + trainerCurrentLessonId;
             if (window.trainerCompleted[lessonKey]) {
                 return true;
             }
         }
-        
-        // ===== Если в аккаунте нет — проверяем localStorage (кэш/гость) =====
         return localStorage.getItem(getCompletedKey()) === 'true';
     } catch(e) {
         return false;
@@ -49,17 +94,18 @@ function isTestCompletedInStorage() {
 
 function saveTestCompletedToStorage() {
     try {
-        // ===== НОВОЕ: сохраняем в localStorage (кэш/гость) =====
         localStorage.setItem(getCompletedKey(), 'true');
         
-        // ===== НОВОЕ: сохраняем в список аккаунта =====
         if (!window.trainerCompleted) {
             window.trainerCompleted = {};
         }
         const lessonKey = window.currentLevel + '_' + trainerCurrentLessonId;
         window.trainerCompleted[lessonKey] = true;
         
-        // ===== НОВОЕ: отправляем в аккаунт (если авторизован) =====
+        // ===== НОВОЕ: сохраняем напрямую в Firebase =====
+        saveTrainerCompletedToFirebase();
+        
+        // ===== И на всякий случай вызываем общее сохранение =====
         if (typeof window.saveUserProgressToFirebase === 'function') {
             window.saveUserProgressToFirebase();
         }
@@ -190,10 +236,12 @@ function proceedWithRender(container) {
     trainerCorrectCount = 0;
     trainerCorrectKeys = new Set();
     
-    trainerTestCompleted = isTestCompletedInStorage();
-    trainerCompletionMessageShown = trainerTestCompleted;
-    
-    showTrainerSentence(container);
+    // ===== НОВОЕ: сначала загружаем из Firebase, потом ставим флаг =====
+    loadTrainerCompletedFromFirebase().then(() => {
+        trainerTestCompleted = isTestCompletedInStorage();
+        trainerCompletionMessageShown = trainerTestCompleted;
+        showTrainerSentence(container);
+    });
 }
 
 function getStudiedSentencesList() {

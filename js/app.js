@@ -593,7 +593,7 @@ function renderLevel() {
             `;
         } else {
             html += `
-                <button class="lesson-btn" data-lesson-id="${lesson.id}" disabled style="transition: all 0.08s ease; opacity: 0.5; cursor: not-allowed; background: #F0F0F0;">
+                <button class="lesson-btn" data-lesson-id="${lesson.id}" disabled style="transition: all 0.08s ease; cursor: not-allowed;">
                     🔒 Урок ${lesson.id}: ${lesson.title}
                 </button>
             `;

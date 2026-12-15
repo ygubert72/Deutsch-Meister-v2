@@ -33,13 +33,14 @@ function getCompletedKey() {
     return 'dm_trainer_completed_' + trainerCurrentLessonId;
 }
 
-// ========== ПРОВЕРКА АДМИНА ==========
+// ========== ПРОВЕРКА АДМИНА (email из auth или localStorage) ==========
 function isAdminUser() {
     try {
         if (window.auth && window.auth.currentUser && window.auth.currentUser.email) {
             return window.auth.currentUser.email === 'ygubert72@gmail.com';
         }
-        return false;
+        const savedEmail = localStorage.getItem('dm_user_email');
+        return savedEmail === 'ygubert72@gmail.com';
     } catch(e) {
         return false;
     }

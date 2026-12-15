@@ -103,13 +103,18 @@ async function resetTrainerCompleted() {
         if (window.auth && window.auth.currentUser && window.db) {
             const userId = window.auth.currentUser.uid;
             
-            if (window.trainerCompleted) {
+            if (window.trainerCompleted && Object.keys(window.trainerCompleted).length > 0) {
                 await window.db.collection('users').doc(userId)
                     .collection('progress').doc('trainer_completed')
                     .set({
                         completed: window.trainerCompleted,
                         lastUpdated: new Date().toISOString()
                     }, { merge: true });
+            } else {
+                // ===== ЕСЛИ СПИСОК ПУСТ — УДАЛЯЕМ ДОКУМЕНТ =====
+                await window.db.collection('users').doc(userId)
+                    .collection('progress').doc('trainer_completed')
+                    .delete();
             }
         }
         

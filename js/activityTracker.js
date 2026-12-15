@@ -11,7 +11,6 @@ async function getUserLocation() {
             return { ip: 'unknown', city: 'unknown', country: 'unknown', region: 'unknown' };
         }
         
-        // ===== ИСПРАВЛЕНО: используем только ip-api.com с HTTPS =====
         try {
             const backupResponse = await fetch(`https://ip-api.com/json/${ip}?fields=status,message,country,city,regionName`);
             if (backupResponse.ok) {
@@ -26,7 +25,6 @@ async function getUserLocation() {
                 }
             }
         } catch (e) {
-            // Если не удалось получить город — просто возвращаем IP
             console.log('⚠️ Не удалось получить геолокацию, используем только IP');
         }
         
@@ -306,6 +304,16 @@ async function saveProgressToFirebase() {
             }
         }
         
+        // ===== НОВОЕ: сохраняем список пройденных тестов =====
+        if (window.trainerCompleted && Object.keys(window.trainerCompleted).length > 0) {
+            const completedRef = db.collection('users').doc(userId)
+                .collection('progress').doc('trainer_completed');
+            await completedRef.set({
+                completed: window.trainerCompleted,
+                lastUpdated: new Date().toISOString()
+            }, { merge: true });
+        }
+        
         const configRef = db.collection('users').doc(userId)
             .collection('progress').doc('config');
         await configRef.set({
@@ -347,6 +355,16 @@ async function loadProgressFromFirebase() {
                     AppConfig.sentence_lang_from = data.sentence_lang_from || 'ru';
                     currentMode = data.last_mode || 'grammar';
                     localStorage.setItem('dm_config', JSON.stringify(data));
+                }
+                loaded = true;
+            } else if (docId === 'trainer_completed') {
+                // ===== НОВОЕ: загружаем список пройденных тестов =====
+                if (data && data.completed) {
+                    window.trainerCompleted = data.completed;
+                    // Сохраняем в localStorage как кэш
+                    try {
+                        localStorage.setItem('dm_trainer_completed_list', JSON.stringify(data.completed));
+                    } catch(e) {}
                 }
                 loaded = true;
             } else if (docId.endsWith('_all_words')) {

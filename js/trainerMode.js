@@ -194,12 +194,6 @@ function loadTrainerState(lessonId) {
     }
 }
 
-function showTrainerContainer() {
-    // ===== ФУНКЦИЯ ОСТАВЛЕНА ДЛЯ АРХИВА (не используется) =====
-    const oldModal = document.getElementById('containerModal');
-    if (oldModal) oldModal.remove();
-}
-
 function insertWordAtRandomPosition(words, word) {
     const pos = Math.floor(Math.random() * (words.length + 1));
     words.splice(pos, 0, word);
@@ -546,7 +540,6 @@ function showTrainerSentence(container) {
     container.innerHTML = html;
     attachTrainerEvents(container);
     
-    // ===== НОВОЕ: начальное состояние кнопок навигации =====
     updateNavigationButtons();
     
     updateDebugTrainer();
@@ -560,29 +553,26 @@ function updateNavigationButtons() {
     
     if (!prevBtn || !nextBtn || !resetStartBtn) return;
     
-    // "Вперед" активна только после правильного ответа на текущую фразу
     const currentKey = trainerCurrentSentence ? (trainerCurrentSentence.de + '|' + trainerCurrentSentence.ru) : null;
     const isCurrentCorrect = currentKey && trainerCorrectKeys.has(currentKey);
     
-    if (isCurrentCorrect) {
-        nextBtn.disabled = false;
-        nextBtn.style.opacity = '1';
-        nextBtn.style.cursor = 'pointer';
-    } else {
-        nextBtn.disabled = true;
-        nextBtn.style.opacity = '0.5';
-        nextBtn.style.cursor = 'not-allowed';
-    }
-    
-    // "Назад" и "В начало" активны только после прохождения всего теста
     if (trainerTestCompleted) {
+        // ===== ПОСЛЕ ПРОХОЖДЕНИЯ: ВСЕ КНОПКИ АКТИВНЫ =====
         prevBtn.disabled = false;
         prevBtn.style.opacity = '1';
         prevBtn.style.cursor = 'pointer';
         resetStartBtn.disabled = false;
         resetStartBtn.style.opacity = '1';
         resetStartBtn.style.cursor = 'pointer';
+        nextBtn.disabled = false;
+        nextBtn.style.opacity = '1';
+        nextBtn.style.cursor = 'pointer';
     } else {
+        // ===== ДО ПРОХОЖДЕНИЯ =====
+        nextBtn.disabled = !isCurrentCorrect;
+        nextBtn.style.opacity = isCurrentCorrect ? '1' : '0.5';
+        nextBtn.style.cursor = isCurrentCorrect ? 'pointer' : 'not-allowed';
+        
         prevBtn.disabled = true;
         prevBtn.style.opacity = '0.5';
         prevBtn.style.cursor = 'not-allowed';
@@ -599,7 +589,6 @@ function attachTrainerEvents(container) {
             const btn = e.target.closest('.word-btn');
             if (!btn) return;
             
-            // ===== НОВОЕ: блокируем клики, если текущая фраза уже отвечена правильно =====
             const currentKey = trainerCurrentSentence ? (trainerCurrentSentence.de + '|' + trainerCurrentSentence.ru) : null;
             if (currentKey && trainerCorrectKeys.has(currentKey)) {
                 return;
@@ -678,7 +667,6 @@ function attachTrainerEvents(container) {
     const undoBtn = document.getElementById('trainerUndoBtn');
     if (undoBtn) {
         undoBtn.addEventListener('click', function() {
-            // ===== НОВОЕ: блокируем, если фраза уже отвечена правильно =====
             const currentKey = trainerCurrentSentence ? (trainerCurrentSentence.de + '|' + trainerCurrentSentence.ru) : null;
             if (currentKey && trainerCorrectKeys.has(currentKey)) {
                 return;
@@ -711,7 +699,6 @@ function attachTrainerEvents(container) {
     const checkBtn = document.getElementById('trainerCheckBtn');
     if (checkBtn) {
         checkBtn.addEventListener('click', function() {
-            // ===== НОВОЕ: блокируем, если фраза уже отвечена правильно =====
             const currentKey = trainerCurrentSentence ? (trainerCurrentSentence.de + '|' + trainerCurrentSentence.ru) : null;
             if (currentKey && trainerCorrectKeys.has(currentKey)) {
                 return;
@@ -733,26 +720,21 @@ function attachTrainerEvents(container) {
             const normalizedCorrect = correctAnswerForCheck.replace(/[.,!?;:]/g, '').trim().toLowerCase();
 
             if (normalizedUser === normalizedCorrect) {
-                // ===== НОВОЕ: правильный ответ =====
                 result.style.backgroundColor = '#C8E6C9';
                 result.style.borderColor = '#4CAF50';
                 result.style.color = '#1A1A1A';
                 result.style.fontWeight = 'bold';
                 
-                // Запускаем озвучку
                 if (typeof window.speak === 'function') {
                     window.speak(trainerCurrentSentence.de);
                 }
                 
-                // Запоминаем правильный ответ
                 const key = trainerCurrentSentence.de + '|' + trainerCurrentSentence.ru;
                 trainerCorrectKeys.add(key);
                 trainerCorrectCount++;
                 
-                // ===== НОВОЕ: проверяем, все ли фразы пройдены =====
                 if (trainerCorrectCount >= trainerSentences.length) {
                     trainerTestCompleted = true;
-                    // Показываем мигающую надпись
                     const msg = document.getElementById('trainerTestCompleteMsg');
                     if (msg) {
                         msg.style.display = 'block';
@@ -760,12 +742,10 @@ function attachTrainerEvents(container) {
                     }
                 }
                 
-                // Делаем кнопку "Проверить" неактивной
                 checkBtn.disabled = true;
                 checkBtn.style.opacity = '0.5';
                 checkBtn.style.cursor = 'not-allowed';
                 
-                // Обновляем кнопки навигации
                 updateNavigationButtons();
                 
                 updateDebugTrainer();
@@ -788,6 +768,12 @@ function attachTrainerEvents(container) {
             if (!trainerTestCompleted) return;
             if (trainerIndex > 0) {
                 trainerIndex--;
+                // ===== НОВОЕ: сбрасываем состояние правильности для этой фразы =====
+                const key = trainerCurrentSentence ? (trainerCurrentSentence.de + '|' + trainerCurrentSentence.ru) : null;
+                if (key) {
+                    trainerCorrectKeys.delete(key);
+                    trainerCorrectCount = trainerCorrectKeys.size;
+                }
                 _trainerWordIdCounter = 0;
                 _trainerWordQueue = [];
                 showTrainerSentence(container);
@@ -801,10 +787,16 @@ function attachTrainerEvents(container) {
             const currentKey = trainerCurrentSentence ? (trainerCurrentSentence.de + '|' + trainerCurrentSentence.ru) : null;
             const isCurrentCorrect = currentKey && trainerCorrectKeys.has(currentKey);
             
-            if (!isCurrentCorrect) return;
+            if (!trainerTestCompleted && !isCurrentCorrect) return;
             
             if (trainerIndex + 1 < trainerSentences.length) {
                 trainerIndex++;
+                // ===== НОВОЕ: сбрасываем состояние правильности для новой фразы =====
+                const key = trainerCurrentSentence ? (trainerCurrentSentence.de + '|' + trainerCurrentSentence.ru) : null;
+                if (key) {
+                    trainerCorrectKeys.delete(key);
+                    trainerCorrectCount = trainerCorrectKeys.size;
+                }
                 _trainerWordIdCounter = 0;
                 _trainerWordQueue = [];
                 showTrainerSentence(container);
@@ -818,6 +810,10 @@ function attachTrainerEvents(container) {
             if (!trainerTestCompleted) return;
             if (trainerSentences.length > 0) {
                 trainerIndex = 0;
+                // ===== НОВОЕ: сбрасываем состояние правильности для всех фраз =====
+                trainerCorrectKeys = new Set();
+                trainerCorrectCount = 0;
+                trainerTestCompleted = false;
                 _trainerWordIdCounter = 0;
                 _trainerWordQueue = [];
                 showTrainerSentence(container);

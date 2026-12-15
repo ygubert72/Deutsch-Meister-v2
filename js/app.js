@@ -738,7 +738,7 @@ function buildLessonHTML(lesson, hasListening) {
         <h2>📖 Урок ${lesson.id}: ${lesson.title}</h2>
         <div class="mode-buttons">
             <button class="mode-btn active" data-mode="grammar" style="transition: all 0.08s ease;">📘 Грамматика</button>
-            <button class="mode-btn" data-mode="quiz" style="transition: all 0.08s ease;">🎴 Слова</button>
+            <button class="mode-btn" data-mode="quiz" style="transition: all 0.08s ease;">📇 Слова</button>
             <button class="mode-btn" data-mode="dictation" style="transition: all 0.08s ease;">✏️ Диктант</button>
             ${listeningButtonHtml}
             <button class="mode-btn" data-mode="trainer" style="transition: all 0.08s ease;">🧩 Тест</button>

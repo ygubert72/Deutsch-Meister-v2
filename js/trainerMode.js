@@ -20,9 +20,29 @@ let globalVocabularyCache = {};
 let trainerCorrectCount = 0;
 let trainerCorrectKeys = new Set();
 let trainerTestCompleted = false;
+let trainerCompletionMessageShown = false;
 
 let _trainerWordQueue = [];
 let _trainerWordIdCounter = 0;
+
+// ========== КЛЮЧ ПРОХОЖДЕНИЯ ТЕСТА ==========
+function getCompletedKey() {
+    return 'dm_trainer_completed_' + trainerCurrentLessonId;
+}
+
+function isTestCompletedInStorage() {
+    try {
+        return localStorage.getItem(getCompletedKey()) === 'true';
+    } catch(e) {
+        return false;
+    }
+}
+
+function saveTestCompletedToStorage() {
+    try {
+        localStorage.setItem(getCompletedKey(), 'true');
+    } catch(e) {}
+}
 
 // ========== ЗАГРУЗКА ВСЕХ СЛОВ УРОВНЯ ==========
 async function loadAllVocabularyForLevel(level) {
@@ -133,19 +153,7 @@ function proceedWithRender(container) {
         return;
     }
     
-    const availableTemplates = allTrainerTemplates.filter(t => {
-        const key = t.de + '|' + t.ru;
-        return !trainerStudiedSentences[key];
-    });
-    
-    let finalTemplates = availableTemplates;
-    if (finalTemplates.length === 0) {
-        finalTemplates = [...allTrainerTemplates];
-        trainerStudiedSentences = {};
-        localStorage.removeItem('dm_trainer_studied_' + trainerCurrentLessonId);
-    }
-    
-    const shuffled = [...finalTemplates];
+    const shuffled = [...allTrainerTemplates];
     for (let i = shuffled.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
@@ -159,7 +167,9 @@ function proceedWithRender(container) {
     
     trainerCorrectCount = 0;
     trainerCorrectKeys = new Set();
-    trainerTestCompleted = false;
+    
+    trainerTestCompleted = isTestCompletedInStorage();
+    trainerCompletionMessageShown = trainerTestCompleted;
     
     showTrainerSentence(container);
 }
@@ -493,6 +503,10 @@ function showTrainerSentence(container) {
 
     const questionText = trainerCurrentSentence.ru;
 
+    const counterHtml = !trainerTestCompleted 
+        ? `<div style="font-size: 14px; color: #888; display: flex; align-items: center; margin-left: 10px;" id="trainerCounter">${trainerIndex + 1} / ${trainerSentences.length}</div>`
+        : '';
+
     let html = `
         <div style="text-align: center;">
             <div style="background: #E8F0FE; border-radius: 20px; padding: 20px; margin-bottom: 15px;">
@@ -520,7 +534,7 @@ function showTrainerSentence(container) {
                 <button class="ctrl-btn" id="trainerPrevBtn" style="padding: 6px 14px; background: #E8F0FE; border: 2px solid #D0D0D0; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 12px;">◀ НАЗАД</button>
                 <button class="ctrl-btn" id="trainerNextBtn" style="padding: 6px 14px; background: #E8F0FE; border: 2px solid #D0D0D0; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 12px;">ВПЕРЕД ▶</button>
                 <button class="ctrl-btn" id="trainerResetStartBtn" style="padding: 6px 14px; background: #E8F0FE; border: 2px solid #D0D0D0; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 12px;">⏮ В НАЧАЛО</button>
-                <div style="font-size: 14px; color: #888; display: flex; align-items: center; margin-left: 10px;" id="trainerCounter">${trainerIndex + 1} / ${trainerSentences.length}</div>
+                ${counterHtml}
             </div>
             
             <div id="trainerTestCompleteMsg" style="display: none; font-size: 20px; font-weight: bold; color: #4CAF50; margin-top: 10px; animation: blink 1s infinite;">🎉 Тест пройден!</div>
@@ -729,10 +743,15 @@ function attachTrainerEvents(container) {
                 
                 if (trainerCorrectCount >= trainerSentences.length) {
                     trainerTestCompleted = true;
-                    const msg = document.getElementById('trainerTestCompleteMsg');
-                    if (msg) {
-                        msg.style.display = 'block';
-                        setTimeout(() => { msg.style.display = 'none'; }, 3000);
+                    saveTestCompletedToStorage();
+                    
+                    if (!trainerCompletionMessageShown) {
+                        trainerCompletionMessageShown = true;
+                        const msg = document.getElementById('trainerTestCompleteMsg');
+                        if (msg) {
+                            msg.style.display = 'block';
+                            setTimeout(() => { msg.style.display = 'none'; }, 3000);
+                        }
                     }
                 }
                 
@@ -794,9 +813,6 @@ function attachTrainerEvents(container) {
             if (!trainerTestCompleted) return;
             if (trainerSentences.length > 0) {
                 trainerIndex = 0;
-                trainerCorrectKeys = new Set();
-                trainerCorrectCount = 0;
-                trainerTestCompleted = false;
                 _trainerWordIdCounter = 0;
                 _trainerWordQueue = [];
                 showTrainerSentence(container);

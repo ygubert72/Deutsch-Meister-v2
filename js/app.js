@@ -593,7 +593,7 @@ function renderLevel() {
             `;
         } else {
             html += `
-                <button class="lesson-btn" data-lesson-id="${lesson.id}" disabled style="transition: all 0.08s ease; cursor: not-allowed;">
+                <button class="lesson-btn" data-lesson-id="${lesson.id}" style="transition: all 0.08s ease; cursor: not-allowed;">
                     🔒 Урок ${lesson.id}: ${lesson.title}
                 </button>
             `;
@@ -632,7 +632,7 @@ function renderLevel() {
 
     document.querySelectorAll('.lesson-btn[data-lesson-id]').forEach(btn => {
         btn.onclick = function() {
-            if (this.disabled) return;
+            if (!isLessonUnlocked(parseInt(this.getAttribute('data-lesson-id')))) { alert('🔒 Сначала пройдите тест предыдущего урока.'); return; }
             const id = parseInt(this.getAttribute('data-lesson-id'));
             loadLesson(id);
         };

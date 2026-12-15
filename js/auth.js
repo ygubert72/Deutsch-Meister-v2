@@ -45,6 +45,11 @@ function initFirebase() {
         if (user) {
             if (window.Logger) Logger.info('Пользователь в системе:', user.email);
             
+            // ===== НОВОЕ: сохраняем email в localStorage =====
+            try {
+                localStorage.setItem('dm_user_email', user.email || '');
+            } catch(e) {}
+            
             if (window.ActivityTracker) {
                 await window.ActivityTracker.logUserActivity(user);
             }
@@ -59,6 +64,10 @@ function initFirebase() {
             await checkIfBlocked(user);
         } else {
             currentUserData = null;
+            // ===== НОВОЕ: удаляем email из localStorage =====
+            try {
+                localStorage.removeItem('dm_user_email');
+            } catch(e) {}
             if (typeof window.clearAppState === 'function') {
                 window.clearAppState();
             }
@@ -100,22 +109,18 @@ window.hasAccessToLevel = function(level) {
         return false;
     }
     
-    // Если пользователь не авторизован — доступа нет ни к чему
     if (!auth.currentUser) {
         return false;
     }
     
-    // Администратор имеет доступ ко всем уровням
     if (auth.currentUser && auth.currentUser.email === ADMIN_EMAIL) {
         return true;
     }
     
-    // A1 — любой авторизованный
     if (level === 'A1') {
         return auth.currentUser !== null;
     }
     
-    // A2, B1, B2, C1 — только с премиумом
     if (level === 'A2' || level === 'B1' || level === 'B2' || level === 'C1') {
         return currentUserData && currentUserData.hasPremiumAccess === true;
     }
@@ -237,6 +242,10 @@ async function login(email, password) {
         if (window.loadUserProgressFromFirebase) {
             await window.loadUserProgressFromFirebase();
         }
+        // ===== НОВОЕ: сохраняем email =====
+        try {
+            localStorage.setItem('dm_user_email', email || '');
+        } catch(e) {}
         if (window.Logger) Logger.info('Вход выполнен:', email);
         return { success: true };
     } catch(error) {
@@ -267,6 +276,10 @@ async function register(email, password) {
                     created: new Date().toISOString()
                 });
         }
+        // ===== НОВОЕ: сохраняем email =====
+        try {
+            localStorage.setItem('dm_user_email', email || '');
+        } catch(e) {}
         if (window.Logger) Logger.info('Регистрация выполнена:', email);
         return { success: true };
     } catch(error) {
@@ -281,6 +294,10 @@ window.logout = async function() {
         await auth.signOut();
         if (window.Logger) Logger.info('Выход выполнен');
     }
+    // ===== НОВОЕ: удаляем email =====
+    try {
+        localStorage.removeItem('dm_user_email');
+    } catch(e) {}
     if (typeof window.clearAppState === 'function') {
         window.clearAppState();
     }

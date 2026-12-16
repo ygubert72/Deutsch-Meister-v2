@@ -26,8 +26,8 @@ function showInstruction() {
                     <li><strong>Выберите уровень</strong> — A1, A2, B1, B2 или C1 в меню слева</li>
                     <li><strong>Откройте урок</strong> — нажмите на нужный урок в списке</li>
                     <li><strong>Изучайте грамматику</strong> <span style="font-size:20px;">📘</span> — теория, примеры, словарь и упражнения</li>
-                    <li><strong>Тренируйте слова</strong> <span style="font-size:20px;">🎯</span> — режим «Тест» с карточками и контейнером</li>
-                    <li><strong>Собирайте фразы</strong> <span style="font-size:20px;">🧩</span> — режим «Тренажёр» из слов</li>
+                    <li><strong>Тренируйте слова</strong> <span style="font-size:20px;">📇</span> — режим «Слова» (выбор перевода из вариантов)</li>
+                    <li><strong>Собирайте фразы</strong> <span style="font-size:20px;">🧩</span> — режим «Тест» (сборка предложения из слов)</li>
                     <li><strong>Пишите диктанты</strong> <span style="font-size:20px;">✏️</span> — проверяйте правописание</li>
                     <li><strong>Слушайте аудирование</strong> <span style="font-size:20px;">🎧</span> — развивайте навыки восприятия на слух</li>
                     <li><strong>Работайте с карточками</strong> <span style="font-size:20px;">📚</span> — заучивайте все слова уровня</li>
@@ -37,7 +37,7 @@ function showInstruction() {
             
             <div style="background:#FFF8E1; border-radius:12px; padding:15px 20px; margin-bottom:15px; border-left:4px solid #FFC107;">
                 <p style="margin:0; font-size:14px; color:#1A1A1A;">
-                    💡 <strong>Прогресс сохраняется автоматически</strong> — слова и фразы, отмеченные как «Изучено», попадают в контейнер и не повторяются.
+                    💡 <strong>Прогресс сохраняется автоматически</strong> — в режимах «Все слова уровня» и «Все фразы уровня» слова и фразы, отмеченные как «Изучено», попадают в контейнер и не повторяются.
                 </p>
             </div>
             

@@ -222,10 +222,10 @@ function showInstruction() {
                     <li><strong>Выберите уровень</strong> — A1, A2, B1, B2 или C1 в меню слева</li>
                     <li><strong>Откройте урок</strong> — нажмите на нужный урок в списке</li>
                     <li><strong>Изучайте грамматику</strong> <span style="font-size:20px;">📘</span> — теория, примеры, словарь и упражнения</li>
-                    <li><strong>Тренируйте слова</strong> <span style="font-size:20px;">🎯</span> — режим «Тест» с карточками и контейнером</li>
-                    <li><strong>Собирайте фразы</strong> <span style="font-size:20px;">🧩</span> — режим «Тренажёр» из слов</li>
+                    <li><strong>Запоминайте слова</strong> <span style="font-size:20px;">📇</span> — выбирайте перевод из вариантов</li>
+                    <li><strong>Тренируйте фразы</strong> <span style="font-size:20px;">🧩</span> — собирайте предложения из слов</li>
                     <li><strong>Пишите диктанты</strong> <span style="font-size:20px;">✏️</span> — проверяйте правописание</li>
-                    <li><strong>Слушайте аудирование</strong> <span style="font-size:20px;">🎧</span> — развивайте навыки восприятия на слух</li>
+                    <li><strong>Слушайте речь</strong> <span style="font-size:20px;">🎧</span> — развивайте навыки восприятия на слух</li>
                     <li><strong>Работайте с карточками</strong> <span style="font-size:20px;">📚</span> — заучивайте все слова уровня</li>
                     <li><strong>Составляйте предложения</strong> <span style="font-size:20px;">🧩</span> — тренируйте все фразы уровня</li>
                 </ul>

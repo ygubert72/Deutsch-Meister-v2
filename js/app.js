@@ -46,7 +46,7 @@ function isLessonCompleted(lessonId) {
 // ========== ПРОВЕРКА, ОТКРЫТ ЛИ УРОК (для ученика) ==========
 function isLessonUnlocked(lessonId) {
     if (isAdminUser()) return true;
-    if (lessonId === 1) return true;
+    if ([1, 20, 32, 43, 52].includes(lessonId)) return true;
     const prevId = lessonId - 1;
     if (isLessonCompleted(prevId)) return true;
     if (isLessonCompleted(lessonId)) return true;

@@ -19,6 +19,9 @@ function renderListening(container, lesson) {
     const hoerenId = `${level}_${String(lessonId).padStart(2, '0')}`;
     console.log('🎧 Загрузка аудирования из Firestore:', hoerenId);
 
+    // ===== НОВОЕ: сохраняем контейнер =====
+    window._listeningContainer = container;
+
     firebase.firestore().collection('hoeren').doc(hoerenId).get()
         .then(doc => {
             if (!doc.exists) {
@@ -107,7 +110,6 @@ function speakCurrentDialog(speed, buttonId) {
         if (utterance) {
             currentUtterance = utterance;
         } else {
-            // ===== НОВОЕ: если utterance не вернулся — сбрасываем флаг =====
             isSpeaking = false;
             activeButton = null;
             updateButtons();
@@ -169,6 +171,7 @@ window._stopSpeaking = stopSpeaking;
 
 // ========== ОТОБРАЖЕНИЕ МОНОЛОГА ==========
 function renderDialog(container) {
+    // ===== НОВОЕ: защита от отсутствия dialogs =====
     if (!listeningData || !listeningData.dialogs || listeningData.dialogs.length === 0) {
         container.innerHTML = '<div style="text-align:center;padding:40px;color:#999;">📭 Нет монологов для этого урока</div>';
         return;
@@ -177,6 +180,12 @@ function renderDialog(container) {
     const dialogs = listeningData.dialogs;
     const dialog = dialogs[currentDialogIndex];
     const total = dialogs.length;
+
+    // ===== НОВОЕ: защита от отсутствия questions =====
+    if (!dialog.questions || !Array.isArray(dialog.questions)) {
+        container.innerHTML = '<div style="text-align:center;padding:40px;color:#999;">📭 Нет вопросов для этого монолога</div>';
+        return;
+    }
 
     function toggleText() {
         isTextVisible = !isTextVisible;
@@ -216,10 +225,8 @@ function renderDialog(container) {
         </div>
     `;
 
-    // ВОПРОСЫ (с перемешиванием вариантов)
     html += `<div style="margin-bottom: 20px;">`;
     dialog.questions.forEach((q, qIndex) => {
-        // ===== НОВОЕ: защита от кривых данных =====
         if (!q.options || !Array.isArray(q.options)) return;
         const selected = selectedAnswers[dialog.id]?.[qIndex];
         const shuffledOptions = [...q.options].sort(() => Math.random() - 0.5);
@@ -286,7 +293,7 @@ function prevListeningDialog() {
         currentDialogIndex--;
         selectedAnswers = {};
         isTextVisible = false;
-        const container = document.getElementById('modeContent');
+        const container = window._listeningContainer || document.getElementById('modeContent');
         if (container) renderDialog(container);
     }
 }
@@ -297,7 +304,7 @@ function nextListeningDialog() {
         currentDialogIndex++;
         selectedAnswers = {};
         isTextVisible = false;
-        const container = document.getElementById('modeContent');
+        const container = window._listeningContainer || document.getElementById('modeContent');
         if (container) renderDialog(container);
     }
 }
@@ -319,7 +326,6 @@ function checkListeningAnswers() {
         const isCorrect = userAnswer !== undefined && userAnswer === correctText;
         const isAnswered = userAnswer !== undefined;
 
-        // Снимаем старые стили
         questionDiv.style.borderColor = '#E0E0E0';
         questionDiv.style.backgroundColor = 'white';
         const oldStatus = questionDiv.querySelector('.question-status');

@@ -211,22 +211,24 @@ function renderDialog(container) {
         </div>
     `;
 
-    // ВОПРОСЫ (с уникальными ID для подсветки)
+    // ВОПРОСЫ (с перемешиванием вариантов)
     html += `<div style="margin-bottom: 20px;">`;
     dialog.questions.forEach((q, qIndex) => {
         const selected = selectedAnswers[dialog.id]?.[qIndex];
+        // ===== ПЕРЕМЕШИВАЕМ ВАРИАНТЫ =====
+        const shuffledOptions = [...q.options].sort(() => Math.random() - 0.5);
         html += `
             <div id="question-${dialog.id}-${qIndex}" style="background: white; border-radius: 8px; padding: 15px; margin-bottom: 12px; border: 2px solid #E0E0E0;">
                 <div style="font-weight: bold; margin-bottom: 8px;">${qIndex + 1}. ${q.question}</div>
                 <div style="display: flex; flex-direction: column; gap: 6px;">
         `;
-        q.options.forEach((option, oIndex) => {
-            const isSelected = selected === oIndex;
+        shuffledOptions.forEach((option, oIndex) => {
+            const isSelected = selected === option;
             html += `
                 <label style="display: flex; align-items: center; gap: 10px; padding: 6px 12px; background: ${isSelected ? '#E3F2FD' : '#f5f5f5'}; border-radius: 6px; cursor: pointer;">
-                    <input type="radio" name="q_${dialog.id}_${qIndex}" value="${oIndex}" 
+                    <input type="radio" name="q_${dialog.id}_${qIndex}" value="${option.replace(/"/g, '&quot;')}" 
                            ${isSelected ? 'checked' : ''}
-                           onchange="window.selectListeningAnswer('${dialog.id}', ${qIndex}, ${oIndex})">
+                           onchange="window.selectListeningAnswer('${dialog.id}', ${qIndex}, this.value)">
                     ${option}
                 </label>
             `;
@@ -307,7 +309,8 @@ function checkListeningAnswers() {
         if (!questionDiv) return;
 
         const userAnswer = selectedAnswers[dialog.id]?.[qIndex];
-        const isCorrect = userAnswer !== undefined && userAnswer === q.answer;
+        const correctText = q.options[q.answer];
+        const isCorrect = userAnswer !== undefined && userAnswer === correctText;
         const isAnswered = userAnswer !== undefined;
 
         // Снимаем старые стили

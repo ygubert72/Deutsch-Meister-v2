@@ -106,6 +106,11 @@ function speakCurrentDialog(speed, buttonId) {
         });
         if (utterance) {
             currentUtterance = utterance;
+        } else {
+            // ===== НОВОЕ: если utterance не вернулся — сбрасываем флаг =====
+            isSpeaking = false;
+            activeButton = null;
+            updateButtons();
         }
     } else if (typeof window.speak === 'function') {
         window.speak(cleanText);
@@ -214,8 +219,9 @@ function renderDialog(container) {
     // ВОПРОСЫ (с перемешиванием вариантов)
     html += `<div style="margin-bottom: 20px;">`;
     dialog.questions.forEach((q, qIndex) => {
+        // ===== НОВОЕ: защита от кривых данных =====
+        if (!q.options || !Array.isArray(q.options)) return;
         const selected = selectedAnswers[dialog.id]?.[qIndex];
-        // ===== ПЕРЕМЕШИВАЕМ ВАРИАНТЫ =====
         const shuffledOptions = [...q.options].sort(() => Math.random() - 0.5);
         html += `
             <div id="question-${dialog.id}-${qIndex}" style="background: white; border-radius: 8px; padding: 15px; margin-bottom: 12px; border: 2px solid #E0E0E0;">

@@ -2,7 +2,7 @@
 // listeningMode.js — Аудирование (Hörverstehen) — монологи
 // ====================================================================
 
-let listeningData = null;
+let listeningData = null;.
 let currentDialogIndex = 0;
 let selectedAnswers = {};
 let isTextVisible = false;

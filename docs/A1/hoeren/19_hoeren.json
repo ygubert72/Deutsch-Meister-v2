@@ -1,12 +1,12 @@
 {
   "lesson": 19,
   "level": "A1",
-  "title": "Письменная коммуникация",
+  "title": "Здоровье и тело",
   "dialogs": [
     {
       "id": "monolog_1",
-      "title": "Eine Einladung",
-      "text": "Guten Tag! Ich bin Anna. Ich schreibe eine Einladung. Ich schreibe: 'Liebe Maria, ich lade dich zu meinem Geburtstag ein'. Der Geburtstag ist am Samstag. Ich schreibe die Adresse und die Zeit.",
+      "title": "Ich bin krank",
+      "text": "Guten Tag! Ich bin Anna. Ich bin heute krank. Ich habe Kopfschmerzen und Fieber. Ich muss zu Hause bleiben. Ich trinke viel Wasser und schlafe.",
       "questions": [
         {
           "question": "Wie heißt die Frau?",
@@ -14,26 +14,26 @@
           "answer": 0
         },
         {
-          "question": "Was schreibt Anna?",
-          "options": ["Eine Einladung", "Einen Brief", "Eine E-Mail"],
+          "question": "Was hat Anna?",
+          "options": ["Kopfschmerzen und Fieber", "Bauchschmerzen", "Husten"],
           "answer": 0
         },
         {
-          "question": "Wann ist der Geburtstag?",
-          "options": ["Am Samstag", "Am Sonntag", "Am Freitag"],
+          "question": "Was muss Anna machen?",
+          "options": ["Zu Hause bleiben", "Zur Arbeit gehen", "Sport machen"],
           "answer": 0
         },
         {
-          "question": "Was schreibt Anna in die Einladung?",
-          "options": ["Die Adresse und die Zeit", "Die Geschenke", "Das Essen"],
+          "question": "Was trinkt Anna?",
+          "options": ["Viel Wasser", "Kaffee", "Tee"],
           "answer": 0
         }
       ]
     },
     {
       "id": "monolog_2",
-      "title": "Meine Adresse",
-      "text": "Hallo! Ich bin Maria. Ich wohne in der Hauptstraße 15. Meine Postleitzahl ist 50667. Ich wohne in Köln. Meine Telefonnummer ist 0176 1234567.",
+      "title": "Beim Arzt",
+      "text": "Hallo! Ich bin Maria. Ich habe Halsschmerzen. Ich gehe zum Arzt. Der Arzt sagt: 'Sie haben eine Erkältung.' Ich muss Medizin nehmen. Ich bleibe zwei Tage zu Hause.",
       "questions": [
         {
           "question": "Wie heißt die Frau?",
@@ -41,26 +41,26 @@
           "answer": 1
         },
         {
-          "question": "Wie lautet Marias Straße?",
-          "options": ["Hauptstraße 15", "Hauptstraße 10", "Berliner Straße 5"],
+          "question": "Was hat Maria?",
+          "options": ["Halsschmerzen", "Kopfschmerzen", "Fieber"],
           "answer": 0
         },
         {
-          "question": "Wie lautet Marias Postleitzahl?",
-          "options": ["50667", "50668", "50669"],
+          "question": "Was sagt der Arzt?",
+          "options": ["Sie haben eine Erkältung", "Sie sind gesund", "Sie müssen ins Krankenhaus"],
           "answer": 0
         },
         {
-          "question": "Wo wohnt Maria?",
-          "options": ["In Köln", "In Berlin", "In Hamburg"],
+          "question": "Was muss Maria machen?",
+          "options": ["Medizin nehmen", "Sport machen", "Zur Arbeit gehen"],
           "answer": 0
         }
       ]
     },
     {
       "id": "monolog_3",
-      "title": "Eine Antwort",
-      "text": "Guten Morgen! Ich bin Julia. Ich bekomme eine Einladung. Ich schreibe eine Antwort: 'Liebe Anna, ich komme gern.' Ich schreibe auch: 'Was kann ich mitbringen?' Ich freue mich auf den Geburtstag.",
+      "title": "Gesund leben",
+      "text": "Guten Morgen! Ich bin Julia. Ich bin gesund. Ich mache Sport und esse viel Obst und Gemüse. Ich schlafe acht Stunden. Ich trinke Wasser und keinen Alkohol. Ich fühle mich gut.",
       "questions": [
         {
           "question": "Wie heißt die Frau?",
@@ -68,18 +68,18 @@
           "answer": 2
         },
         {
-          "question": "Was bekommt Julia?",
-          "options": ["Eine Einladung", "Einen Brief", "Eine E-Mail"],
+          "question": "Was macht Julia?",
+          "options": ["Sie macht Sport", "Sie schläft nur", "Sie trinkt Alkohol"],
           "answer": 0
         },
         {
-          "question": "Was schreibt Julia in der Antwort?",
-          "options": ["'Ich komme gern'", "'Ich komme nicht'", "'Ich weiß nicht'"],
+          "question": "Was isst Julia?",
+          "options": ["Viel Obst und Gemüse", "Nur Fleisch", "Nur Süßigkeiten"],
           "answer": 0
         },
         {
-          "question": "Was fragt Julia?",
-          "options": ["Was kann ich mitbringen?", "Wann ist der Geburtstag?", "Wo ist der Geburtstag?"],
+          "question": "Wie viele Stunden schläft Julia?",
+          "options": ["Acht Stunden", "Sechs Stunden", "Zehn Stunden"],
           "answer": 0
         }
       ]

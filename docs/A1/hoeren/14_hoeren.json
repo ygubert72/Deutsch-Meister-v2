@@ -14,18 +14,13 @@
           "answer": 0
         },
         {
-          "question": "Wann steht Anna auf?",
+          "question": "Wann steht die Frau auf?",
           "options": ["Um 7 Uhr", "Um 8 Uhr", "Um 6 Uhr"],
           "answer": 0
         },
         {
-          "question": "Was macht Anna nach dem Aufstehen?",
+          "question": "Was macht sie nach dem Aufstehen?",
           "options": ["Sie duscht sich", "Sie frühstückt", "Sie geht zur Arbeit"],
-          "answer": 0
-        },
-        {
-          "question": "Wann geht Anna aus dem Haus?",
-          "options": ["Um 8 Uhr", "Um 9 Uhr", "Um 7 Uhr"],
           "answer": 0
         }
       ]
@@ -41,18 +36,13 @@
           "answer": 1
         },
         {
-          "question": "Wann beginnt Marias Arbeit?",
+          "question": "Wann beginnt die Arbeit?",
           "options": ["Um 9 Uhr", "Um 8 Uhr", "Um 10 Uhr"],
           "answer": 0
         },
         {
-          "question": "Was macht Maria um 12 Uhr?",
+          "question": "Was macht die Frau um 12 Uhr?",
           "options": ["Sie macht Mittagspause", "Sie arbeitet weiter", "Sie schläft"],
-          "answer": 0
-        },
-        {
-          "question": "Wann kommt Maria nach Hause?",
-          "options": ["Um 18 Uhr", "Um 17 Uhr", "Um 19 Uhr"],
           "answer": 0
         }
       ]
@@ -68,17 +58,12 @@
           "answer": 2
         },
         {
-          "question": "Was macht Julia zuerst, wenn sie nach Hause kommt?",
+          "question": "Was macht die Frau zuerst, wenn sie nach Hause kommt?",
           "options": ["Sie macht sich etwas zu essen", "Sie sieht fern", "Sie ruft ihre Mutter an"],
           "answer": 0
         },
         {
-          "question": "Was macht Julia oft am Abend?",
-          "options": ["Sie sieht fern", "Sie liest", "Sie arbeitet"],
-          "answer": 0
-        },
-        {
-          "question": "Wann geht Julia schlafen?",
+          "question": "Wann geht sie schlafen?",
           "options": ["Um 23 Uhr", "Um 22 Uhr", "Um 24 Uhr"],
           "answer": 0
         }

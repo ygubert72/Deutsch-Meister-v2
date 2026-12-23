@@ -9,11 +9,6 @@
       "text": "Guten Tag! Ich bin Lena. Ich komme aus Polen. Ich spreche Polnisch und Deutsch. Ich wohne in Berlin. Ich bin 24 Jahre alt.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Lena", "Anna", "Maria"],
-          "answer": 0
-        },
-        {
           "question": "Woher kommt die Frau?",
           "options": ["Aus Polen", "Aus Deutschland", "Aus Russland"],
           "answer": 0
@@ -31,11 +26,6 @@
       "text": "Hallo! Ich bin Clara. Meine Mutter kommt aus Italien. Mein Vater kommt aus Deutschland. Ich spreche Italienisch und Deutsch. Ich wohne in München.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Clara", "Lena", "Sophie"],
-          "answer": 0
-        },
-        {
           "question": "Woher kommt die Mutter?",
           "options": ["Aus Italien", "Aus Deutschland", "Aus Russland"],
           "answer": 0
@@ -52,11 +42,6 @@
       "title": "Meine Sprachkenntnisse",
       "text": "Guten Morgen! Ich bin Nina. Ich komme aus der Türkei. Ich spreche Türkisch und Deutsch. Ich lerne Englisch in der Schule. Ich bin 22 Jahre alt.",
       "questions": [
-        {
-          "question": "Wie heißt die Frau?",
-          "options": ["Nina", "Clara", "Lena"],
-          "answer": 0
-        },
         {
           "question": "Woher kommt die Frau?",
           "options": ["Aus der Türkei", "Aus Deutschland", "Aus Italien"],

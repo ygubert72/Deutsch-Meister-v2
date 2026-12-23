@@ -14,18 +14,13 @@
           "answer": 0
         },
         {
-          "question": "Wie ist Anna?",
+          "question": "Wie ist die Frau?",
           "options": ["Groß und schlank", "Klein und dick", "Mittelgroß und schlank"],
           "answer": 0
         },
         {
-          "question": "Welche Haarfarbe hat Anna?",
+          "question": "Welche Haarfarbe hat sie?",
           "options": ["Blonde Haare", "Braune Haare", "Schwarze Haare"],
-          "answer": 1
-        },
-        {
-          "question": "Welche Augenfarbe hat Anna?",
-          "options": ["Grüne Augen", "Blaue Augen", "Braune Augen"],
           "answer": 1
         }
       ]
@@ -41,19 +36,14 @@
           "answer": 1
         },
         {
-          "question": "Wie heißt der Bruder von Maria?",
+          "question": "Wie heißt der Bruder?",
           "options": ["Paul", "Tom", "Max"],
           "answer": 0
         },
         {
-          "question": "Wie sieht der Bruder von Maria aus?",
+          "question": "Wie sieht der Bruder aus?",
           "options": ["Groß und sportlich", "Klein und dick", "Groß und dünn"],
           "answer": 0
-        },
-        {
-          "question": "Welche Augenfarbe hat der Bruder?",
-          "options": ["Grüne Augen", "Blaue Augen", "Braune Augen"],
-          "answer": 1
         }
       ]
     },
@@ -68,18 +58,13 @@
           "answer": 2
         },
         {
-          "question": "Wie heißt Julias beste Freundin?",
+          "question": "Wie heißt die beste Freundin?",
           "options": ["Laura", "Lisa", "Anna"],
           "answer": 0
         },
         {
-          "question": "Wie ist Laura?",
+          "question": "Wie ist die Freundin?",
           "options": ["Klein und hübsch", "Groß und schlank", "Klein und dick"],
-          "answer": 0
-        },
-        {
-          "question": "Welche Haarfarbe hat Laura?",
-          "options": ["Blonde Haare", "Braune Haare", "Schwarze Haare"],
           "answer": 0
         }
       ]

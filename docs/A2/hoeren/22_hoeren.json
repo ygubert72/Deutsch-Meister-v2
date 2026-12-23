@@ -14,23 +14,13 @@
           "answer": 0
         },
         {
-          "question": "Wann ist Anna aufgestanden?",
+          "question": "Wann ist die Frau aufgestanden?",
           "options": ["Um 7 Uhr", "Um 8 Uhr", "Um 6 Uhr"],
           "answer": 0
         },
         {
-          "question": "Was hat Anna am Morgen gemacht?",
+          "question": "Was hat sie am Morgen gemacht?",
           "options": ["Ein Buch gelesen und Kaffee getrunken", "Geschlafen", "Sport gemacht"],
-          "answer": 0
-        },
-        {
-          "question": "Was hat Anna im Büro gemacht?",
-          "options": ["Einen Brief geschrieben", "E-Mails gelesen", "Telefoniert"],
-          "answer": 0
-        },
-        {
-          "question": "Wann ist Anna nach Hause gekommen?",
-          "options": ["Am Abend", "Am Mittag", "Am Morgen"],
           "answer": 0
         }
       ]
@@ -46,23 +36,13 @@
           "answer": 1
         },
         {
-          "question": "Wo ist Maria als Kind oft gegangen?",
+          "question": "Wo ist die Frau als Kind oft gegangen?",
           "options": ["In den Wald", "In die Stadt", "Ans Meer"],
           "answer": 0
         },
         {
-          "question": "Mit wem hat Maria gespielt?",
+          "question": "Mit wem hat sie gespielt?",
           "options": ["Mit ihrer Schwester", "Mit ihrer Mutter", "Mit Freunden"],
-          "answer": 0
-        },
-        {
-          "question": "Was hat Marias Mutter gemacht?",
-          "options": ["Kuchen gebacken", "Gearbeitet", "Gelesen"],
-          "answer": 0
-        },
-        {
-          "question": "Wohin ist Maria später gezogen?",
-          "options": ["Nach Berlin", "Nach München", "Nach Hamburg"],
           "answer": 0
         }
       ]
@@ -78,18 +58,13 @@
           "answer": 2
         },
         {
-          "question": "Wohin ist Julia gegangen?",
+          "question": "Wohin ist die Frau gegangen?",
           "options": ["Zu einem Konzert", "Ins Kino", "Ins Restaurant"],
           "answer": 0
         },
         {
-          "question": "Was hat Julia auf dem Konzert gemacht?",
+          "question": "Was hat sie auf dem Konzert gemacht?",
           "options": ["Neue Leute kennengelernt und gesungen", "Geschlafen", "Gearbeitet"],
-          "answer": 0
-        },
-        {
-          "question": "Wann ist Julia nach Hause gekommen?",
-          "options": ["Um 2 Uhr", "Um 24 Uhr", "Um 1 Uhr"],
           "answer": 0
         }
       ]

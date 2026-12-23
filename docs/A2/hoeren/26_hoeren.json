@@ -14,18 +14,13 @@
           "answer": 0
         },
         {
-          "question": "Was muss Anna in ihrem Beruf machen?",
+          "question": "Was muss die Frau in ihrem Beruf machen?",
           "options": ["E-Mails schreiben und telefonieren", "Kochen", "Auto fahren"],
           "answer": 0
         },
         {
-          "question": "Was organisiert Anna?",
+          "question": "Was organisiert sie?",
           "options": ["Termine", "Reisen", "Partys"],
-          "answer": 0
-        },
-        {
-          "question": "Was kann Anna gut?",
-          "options": ["Mit Menschen umgehen", "Kochen", "Programmieren"],
           "answer": 0
         }
       ]
@@ -41,18 +36,13 @@
           "answer": 1
         },
         {
-          "question": "Wie viele Sprachen kann Maria sprechen?",
+          "question": "Wie viele Sprachen kann die Frau sprechen?",
           "options": ["Drei", "Zwei", "Vier"],
           "answer": 0
         },
         {
-          "question": "Welche Sprachen kann Maria?",
+          "question": "Welche Sprachen kann sie?",
           "options": ["Deutsch, Englisch und Französisch", "Nur Deutsch", "Deutsch und Englisch"],
-          "answer": 0
-        },
-        {
-          "question": "Was kann Maria mit Computern machen?",
-          "options": ["Gut arbeiten", "Nichts", "Spiele spielen"],
           "answer": 0
         }
       ]
@@ -68,23 +58,13 @@
           "answer": 2
         },
         {
-          "question": "Wann beginnt Julias Arbeit?",
+          "question": "Wann beginnt die Arbeit?",
           "options": ["Um 8 Uhr", "Um 9 Uhr", "Um 7 Uhr"],
           "answer": 0
         },
         {
-          "question": "Was macht Julia um 10 Uhr?",
+          "question": "Was macht die Frau um 10 Uhr?",
           "options": ["Sie hat eine Besprechung", "Sie schreibt E-Mails", "Sie macht Pause"],
-          "answer": 0
-        },
-        {
-          "question": "Wo isst Julia zu Mittag?",
-          "options": ["In der Kantine", "Zu Hause", "Im Restaurant"],
-          "answer": 0
-        },
-        {
-          "question": "Wann beendet Julia ihre Arbeit?",
-          "options": ["Um 17 Uhr", "Um 18 Uhr", "Um 16 Uhr"],
           "answer": 0
         }
       ]

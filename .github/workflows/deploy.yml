@@ -51,3 +51,10 @@ jobs:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           projectId: deutsch-meister-248cf
           channelId: live
+
+           # ===== НОВЫЙ ШАГ =====
+      - name: Import data to Firestore
+        run: |
+          echo '${{ secrets.FIREBASE_SERVICE_ACCOUNT }}' > /tmp/firebase-key.json
+          export GOOGLE_APPLICATION_CREDENTIALS=/tmp/firebase-key.json
+          node import-data.js

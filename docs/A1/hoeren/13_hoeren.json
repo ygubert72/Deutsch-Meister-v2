@@ -14,18 +14,13 @@
           "answer": 0
         },
         {
-          "question": "Was bestellt Anna im Café?",
+          "question": "Was bestellt die Frau im Café?",
           "options": ["Einen Kaffee und einen Kuchen", "Einen Tee und ein Brötchen", "Einen Saft und eine Pizza"],
           "answer": 0
         },
         {
-          "question": "Was macht Anna im Café?",
+          "question": "Was macht sie im Café?",
           "options": ["Sie liest eine Zeitung", "Sie arbeitet", "Sie trifft Freunde"],
-          "answer": 0
-        },
-        {
-          "question": "Wie ist das Café?",
-          "options": ["Gemütlich", "Laut", "Teuer"],
           "answer": 0
         }
       ]
@@ -41,18 +36,13 @@
           "answer": 1
         },
         {
-          "question": "Was hätte Maria gern?",
+          "question": "Was hätte die Frau gern?",
           "options": ["Eine Pizza", "Eine Suppe", "Einen Salat"],
           "answer": 0
         },
         {
-          "question": "Was trinkt Maria?",
+          "question": "Was trinkt sie?",
           "options": ["Ein Glas Wasser", "Ein Glas Wein", "Eine Tasse Kaffee"],
-          "answer": 0
-        },
-        {
-          "question": "Was isst Maria zum Nachtisch?",
-          "options": ["Ein Eis", "Einen Kuchen", "Ein Stück Schokolade"],
           "answer": 0
         }
       ]
@@ -68,18 +58,13 @@
           "answer": 2
         },
         {
-          "question": "Was bestellt Julia?",
+          "question": "Was bestellt die Frau?",
           "options": ["Ein Steak mit Pommes", "Einen Fisch", "Eine Pizza"],
           "answer": 0
         },
         {
-          "question": "Was sagt Julia nach dem Essen?",
+          "question": "Was sagt sie nach dem Essen?",
           "options": ["Die Rechnung, bitte", "Ich hätte gern einen Kaffee", "Alles ist gut"],
-          "answer": 0
-        },
-        {
-          "question": "Wie bezahlt Julia?",
-          "options": ["Mit Karte", "Mit Bargeld", "Mit Scheck"],
           "answer": 0
         }
       ]

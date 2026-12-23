@@ -14,18 +14,13 @@
           "answer": 0
         },
         {
-          "question": "Was spielt Anna gern?",
+          "question": "Was spielt die Frau gern?",
           "options": ["Fußball", "Tennis", "Schach"],
           "answer": 1
         },
         {
-          "question": "Wohin geht Anna am Wochenende?",
+          "question": "Wohin geht sie am Wochenende?",
           "options": ["Ins Kino", "Ins Konzert", "Ins Museum"],
-          "answer": 0
-        },
-        {
-          "question": "Was macht Anna auch gern?",
-          "options": ["Sie liest Bücher", "Sie schwimmt", "Sie tanzt"],
           "answer": 0
         }
       ]
@@ -41,19 +36,14 @@
           "answer": 1
         },
         {
-          "question": "Was macht Maria im Sommer?",
+          "question": "Was macht die Frau im Sommer?",
           "options": ["Sie läuft", "Sie schwimmt", "Sie spielt Tennis"],
           "answer": 1
         },
         {
-          "question": "Was macht Marias Bruder?",
+          "question": "Was macht der Bruder?",
           "options": ["Er schwimmt", "Er spielt Fußball", "Er tanzt"],
           "answer": 1
-        },
-        {
-          "question": "Was macht Marias Schwester?",
-          "options": ["Sie tanzt", "Sie läuft", "Sie schwimmt"],
-          "answer": 0
         }
       ]
     },
@@ -68,18 +58,13 @@
           "answer": 2
         },
         {
-          "question": "Was macht Julia gern?",
+          "question": "Was macht die Frau gern?",
           "options": ["Sie geht spazieren", "Sie schwimmt", "Sie tanzt"],
           "answer": 0
         },
         {
-          "question": "Mit wem trifft sich Julia?",
+          "question": "Mit wem trifft sie sich?",
           "options": ["Mit Freunden", "Mit ihrer Familie", "Mit Kollegen"],
-          "answer": 0
-        },
-        {
-          "question": "Macht Julia gern?",
-          "options": ["Kochen", "Tanzen", "Lesen"],
           "answer": 0
         }
       ]

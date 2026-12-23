@@ -14,18 +14,13 @@
           "answer": 0
         },
         {
-          "question": "Was ist für Anna das Wichtigste?",
+          "question": "Was ist für die Frau das Wichtigste?",
           "options": ["Familie", "Arbeit", "Freunde"],
           "answer": 0
         },
         {
-          "question": "Was unterstützt Anna immer?",
+          "question": "Was unterstützt sie immer?",
           "options": ["Ihre Familie", "Ihre Arbeit", "Ihre Freunde"],
-          "answer": 0
-        },
-        {
-          "question": "Was findet Anna auch wichtig?",
-          "options": ["Freunde", "Reisen", "Geld"],
           "answer": 0
         }
       ]
@@ -41,18 +36,13 @@
           "answer": 1
         },
         {
-          "question": "Wie viel Fernsehen schaut Maria am Tag?",
+          "question": "Wie viel Fernsehen schaut die Frau am Tag?",
           "options": ["Etwa eine Stunde", "Drei Stunden", "Keine Stunde"],
           "answer": 0
         },
         {
-          "question": "Was macht Maria auch gern?",
+          "question": "Was macht sie auch gern?",
           "options": ["Ein Buch lesen", "Sport machen", "Musik hören"],
-          "answer": 0
-        },
-        {
-          "question": "Was findet Maria besser für den Kopf?",
-          "options": ["Lesen", "Fernsehen", "Radio hören"],
           "answer": 0
         }
       ]
@@ -68,17 +58,12 @@
           "answer": 2
         },
         {
-          "question": "Was findet Julia wichtig?",
+          "question": "Was findet die Frau wichtig?",
           "options": ["Gesunde Ernährung", "Fernsehen", "Arbeit"],
           "answer": 0
         },
         {
-          "question": "Was sollte man laut Julia essen?",
-          "options": ["Obst und Gemüse", "Nur Fleisch", "Viel Zucker"],
-          "answer": 0
-        },
-        {
-          "question": "Was trinkt Julia?",
+          "question": "Was trinkt sie?",
           "options": ["Viel Wasser", "Viel Saft", "Viel Kaffee"],
           "answer": 0
         }

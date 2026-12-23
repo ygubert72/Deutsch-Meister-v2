@@ -5,8 +5,8 @@
   "dialogs": [
     {
       "id": "monolog_1",
-      "title": "Begrüßung am Morgen",
-      "text": "Guten Morgen! Ich bin Anna. Ich sage 'Guten Morgen' bis 10 Uhr. Am Tag sage ich 'Guten Tag'. Am Abend sage ich 'Guten Abend'.",
+      "title": "Begrüßung",
+      "text": "Guten Morgen! Ich bin Anna. Am Morgen sage ich 'Guten Morgen'. Am Tag sage ich 'Guten Tag'.",
       "questions": [
         {
           "question": "Wie heißt die Frau?",
@@ -17,18 +17,13 @@
           "question": "Was sagt die Frau am Morgen?",
           "options": ["Guten Morgen", "Guten Tag", "Guten Abend"],
           "answer": 0
-        },
-        {
-          "question": "Was sagt sie am Tag?",
-          "options": ["Guten Abend", "Guten Tag", "Guten Morgen"],
-          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_2",
       "title": "Verabschiedung",
-      "text": "Hallo! Ich bin Maria. Wenn ich gehe, sage ich 'Auf Wiedersehen'. Wenn ich mit Freunden spreche, sage ich 'Tschüss'. Wenn ich jemanden treffe, sage ich 'Hallo'.",
+      "text": "Hallo! Ich bin Maria. Ich sage 'Tschüss' zu Freunden. Ich sage 'Auf Wiedersehen' zu Lehrern.",
       "questions": [
         {
           "question": "Wie heißt die Frau?",
@@ -36,36 +31,9 @@
           "answer": 1
         },
         {
-          "question": "Was sagt die Frau, wenn sie geht?",
+          "question": "Was sagt die Frau zu Freunden?",
           "options": ["Hallo", "Tschüss", "Auf Wiedersehen"],
-          "answer": 2
-        },
-        {
-          "question": "Was sagt sie zu Freunden?",
-          "options": ["Auf Wiedersehen", "Tschüss", "Guten Tag"],
           "answer": 1
-        }
-      ]
-    },
-    {
-      "id": "monolog_3",
-      "title": "Höflichkeit",
-      "text": "Guten Tag! Ich bin Julia. Wenn ich etwas möchte, sage ich 'Bitte'. Wenn ich etwas bekomme, sage ich 'Danke'. Wenn ich einen Fehler mache, sage ich 'Entschuldigung'.",
-      "questions": [
-        {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 2
-        },
-        {
-          "question": "Was sagt die Frau, wenn sie etwas möchte?",
-          "options": ["Danke", "Bitte", "Entschuldigung"],
-          "answer": 1
-        },
-        {
-          "question": "Was sagt sie, wenn sie etwas bekommt?",
-          "options": ["Bitte", "Entschuldigung", "Danke"],
-          "answer": 2
         }
       ]
     }

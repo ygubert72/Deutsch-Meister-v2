@@ -9,11 +9,6 @@
       "text": "Guten Tag! Ich bin Anna. Ich arbeite als Lehrerin. Ich arbeite in einer Schule. Ich unterrichte Deutsch. Meine Arbeit macht mir Spaß. Die Schüler sind nett.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 0
-        },
-        {
           "question": "Was ist die Frau von Beruf?",
           "options": ["Lehrerin", "Ärztin", "Ingenieurin"],
           "answer": 0
@@ -21,6 +16,11 @@
         {
           "question": "Wo arbeitet sie?",
           "options": ["In einer Schule", "In einem Krankenhaus", "In einem Büro"],
+          "answer": 0
+        },
+        {
+          "question": "Was unterrichtet sie?",
+          "options": ["Deutsch", "Mathematik", "Englisch"],
           "answer": 0
         }
       ]
@@ -31,11 +31,6 @@
       "text": "Hallo! Ich bin Maria. Mein Vater ist Arzt. Er arbeitet in einem Krankenhaus. Er hilft kranken Menschen. Mein Vater mag seinen Job. Er arbeitet oft am Wochenende.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 1
-        },
-        {
           "question": "Was ist der Vater von Beruf?",
           "options": ["Arzt", "Lehrer", "Ingenieur"],
           "answer": 0
@@ -43,6 +38,11 @@
         {
           "question": "Wo arbeitet der Vater?",
           "options": ["In einem Krankenhaus", "In einer Schule", "In einem Büro"],
+          "answer": 0
+        },
+        {
+          "question": "Arbeitet der Vater oft am Wochenende?",
+          "options": ["Ja", "Nein", "Manchmal"],
           "answer": 0
         }
       ]
@@ -53,11 +53,6 @@
       "text": "Guten Morgen! Ich bin Julia. Meine Mutter ist Verkäuferin. Sie arbeitet in einem Supermarkt. Sie verkauft Lebensmittel. Meine Mutter arbeitet viel. Sie ist immer freundlich zu den Kunden.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 2
-        },
-        {
           "question": "Was ist die Mutter von Beruf?",
           "options": ["Verkäuferin", "Lehrerin", "Sekretärin"],
           "answer": 0
@@ -65,6 +60,11 @@
         {
           "question": "Wo arbeitet die Mutter?",
           "options": ["In einem Supermarkt", "In einer Schule", "In einem Büro"],
+          "answer": 0
+        },
+        {
+          "question": "Wie ist die Mutter zu den Kunden?",
+          "options": ["Freundlich", "Strenge", "Laut"],
           "answer": 0
         }
       ]

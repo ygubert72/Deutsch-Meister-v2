@@ -14,18 +14,13 @@
           "answer": 0
         },
         {
-          "question": "Was macht Anna am Morgen?",
+          "question": "Was macht die Frau am Morgen?",
           "options": ["Sie liest die Zeitung", "Sie sieht fern", "Sie hört Radio"],
           "answer": 0
         },
         {
-          "question": "Was macht Anna am Abend?",
+          "question": "Was macht sie am Abend?",
           "options": ["Sie sieht die Nachrichten", "Sie liest ein Buch", "Sie geht schlafen"],
-          "answer": 0
-        },
-        {
-          "question": "Was hört Anna manchmal?",
-          "options": ["Radio", "Musik", "Podcasts"],
           "answer": 0
         }
       ]
@@ -41,18 +36,13 @@
           "answer": 1
         },
         {
-          "question": "Was macht Maria jeden Abend?",
+          "question": "Was macht die Frau jeden Abend?",
           "options": ["Sie sieht die Nachrichten", "Sie liest die Zeitung", "Sie hört Radio"],
           "answer": 0
         },
         {
           "question": "Wie lange dauern die Nachrichten?",
           "options": ["30 Minuten", "Eine Stunde", "15 Minuten"],
-          "answer": 0
-        },
-        {
-          "question": "Worüber geht es oft in den Nachrichten?",
-          "options": ["Politik oder Wirtschaft", "Nur über Sport", "Nur über Wetter"],
           "answer": 0
         }
       ]
@@ -68,18 +58,13 @@
           "answer": 2
         },
         {
-          "question": "Was kauft Julia jeden Samstag?",
+          "question": "Was kauft die Frau jeden Samstag?",
           "options": ["Eine Zeitung", "Ein Magazin", "Ein Buch"],
           "answer": 0
         },
         {
-          "question": "Was ist Julias Lieblingsmagazin?",
+          "question": "Was ist ihr Lieblingsmagazin?",
           "options": ["Über Reisen", "Über Mode", "Über Sport"],
-          "answer": 0
-        },
-        {
-          "question": "Was helfen Julia die Artikel?",
-          "options": ["Sie geben Ideen für Reisen", "Sie sind schön", "Sie sind praktisch"],
           "answer": 0
         }
       ]

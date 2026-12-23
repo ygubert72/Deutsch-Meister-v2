@@ -9,13 +9,13 @@
       "text": "Guten Tag! Ich bin Anna. Ich bin 25 Jahre alt. Ich komme aus Russland. Ich wohne in Berlin.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
+          "question": "Woher kommt die Frau?",
+          "options": ["Aus Russland", "Aus Deutschland", "Aus Italien"],
           "answer": 0
         },
         {
-          "question": "Woher kommt die Frau?",
-          "options": ["Aus Russland", "Aus Deutschland", "Aus Italien"],
+          "question": "Wo wohnt sie?",
+          "options": ["In Berlin", "In München", "In Hamburg"],
           "answer": 0
         }
       ]
@@ -26,13 +26,13 @@
       "text": "Hallo! Ich bin Sophie. Das ist meine Freundin Laura. Sie ist 30 Jahre alt. Sie kommt aus Deutschland.",
       "questions": [
         {
-          "question": "Wie heißt die Freundin?",
-          "options": ["Sophie", "Laura", "Anna"],
-          "answer": 1
-        },
-        {
           "question": "Woher kommt die Freundin?",
           "options": ["Aus Deutschland", "Aus Russland", "Aus Italien"],
+          "answer": 0
+        },
+        {
+          "question": "Wie alt ist die Freundin?",
+          "options": ["30 Jahre", "25 Jahre", "28 Jahre"],
           "answer": 0
         }
       ]
@@ -43,12 +43,12 @@
       "text": "Guten Morgen! Ich bin Maria. Ich bin 28 Jahre alt. Ich komme aus Österreich. Ich wohne in Wien.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 1
+          "question": "Woher kommt die Frau?",
+          "options": ["Aus Österreich", "Aus Deutschland", "Aus Russland"],
+          "answer": 0
         },
         {
-          "question": "Wo wohnt die Frau?",
+          "question": "Wo wohnt sie?",
           "options": ["In Wien", "In Berlin", "In München"],
           "answer": 0
         }

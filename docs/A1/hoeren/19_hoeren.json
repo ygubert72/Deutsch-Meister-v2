@@ -9,11 +9,6 @@
       "text": "Guten Tag! Ich bin Anna. Ich bin heute krank. Ich habe Kopfschmerzen und Fieber. Ich muss zu Hause bleiben. Ich trinke viel Wasser und schlafe.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 0
-        },
-        {
           "question": "Was hat die Frau?",
           "options": ["Kopfschmerzen und Fieber", "Bauchschmerzen", "Husten"],
           "answer": 0
@@ -21,6 +16,11 @@
         {
           "question": "Was muss sie machen?",
           "options": ["Zu Hause bleiben", "Zur Arbeit gehen", "Sport machen"],
+          "answer": 0
+        },
+        {
+          "question": "Was trinkt sie?",
+          "options": ["Viel Wasser", "Kaffee", "Tee"],
           "answer": 0
         }
       ]
@@ -31,11 +31,6 @@
       "text": "Hallo! Ich bin Maria. Ich habe Halsschmerzen. Ich gehe zum Arzt. Der Arzt sagt: 'Sie haben eine Erkältung.' Ich muss Medizin nehmen. Ich bleibe zwei Tage zu Hause.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 1
-        },
-        {
           "question": "Was hat die Frau?",
           "options": ["Halsschmerzen", "Kopfschmerzen", "Fieber"],
           "answer": 0
@@ -43,6 +38,11 @@
         {
           "question": "Was sagt der Arzt?",
           "options": ["Sie haben eine Erkältung", "Sie sind gesund", "Sie müssen ins Krankenhaus"],
+          "answer": 0
+        },
+        {
+          "question": "Was muss sie machen?",
+          "options": ["Medizin nehmen", "Sport machen", "Zur Arbeit gehen"],
           "answer": 0
         }
       ]
@@ -53,11 +53,6 @@
       "text": "Guten Morgen! Ich bin Julia. Ich bin gesund. Ich mache Sport und esse viel Obst und Gemüse. Ich schlafe acht Stunden. Ich trinke Wasser und keinen Alkohol. Ich fühle mich gut.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 2
-        },
-        {
           "question": "Was macht die Frau?",
           "options": ["Sie macht Sport", "Sie schläft nur", "Sie trinkt Alkohol"],
           "answer": 0
@@ -65,6 +60,11 @@
         {
           "question": "Was isst sie?",
           "options": ["Viel Obst und Gemüse", "Nur Fleisch", "Nur Süßigkeiten"],
+          "answer": 0
+        },
+        {
+          "question": "Wie viele Stunden schläft sie?",
+          "options": ["Acht Stunden", "Sechs Stunden", "Zehn Stunden"],
           "answer": 0
         }
       ]

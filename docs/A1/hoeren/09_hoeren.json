@@ -9,11 +9,6 @@
       "text": "Guten Tag! Ich bin Anna. Ich wohne in einer Wohnung in Berlin. Meine Wohnung hat drei Zimmer: ein Wohnzimmer, ein Schlafzimmer und eine Küche. Die Küche ist klein, aber schön.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 0
-        },
-        {
           "question": "Wo wohnt die Frau?",
           "options": ["In einer Wohnung", "In einem Haus", "In einem Hotel"],
           "answer": 0
@@ -22,6 +17,11 @@
           "question": "Wie viele Zimmer hat die Wohnung?",
           "options": ["Zwei Zimmer", "Drei Zimmer", "Vier Zimmer"],
           "answer": 1
+        },
+        {
+          "question": "Wie ist die Küche?",
+          "options": ["Klein, aber schön", "Groß und schön", "Groß, aber alt"],
+          "answer": 0
         }
       ]
     },
@@ -31,11 +31,6 @@
       "text": "Hallo! Ich bin Maria. Im Wohnzimmer gibt es ein Sofa, einen Tisch und einen Fernseher. Das Sofa ist bequem. Der Tisch ist aus Holz. Das Wohnzimmer ist mein Lieblingszimmer.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 1
-        },
-        {
           "question": "Was gibt es im Wohnzimmer?",
           "options": ["Ein Sofa, einen Tisch und einen Fernseher", "Ein Bett und einen Schrank", "Nur einen Fernseher"],
           "answer": 0
@@ -43,6 +38,11 @@
         {
           "question": "Wie ist das Sofa?",
           "options": ["Es ist bequem", "Es ist hart", "Es ist alt"],
+          "answer": 0
+        },
+        {
+          "question": "Was ist das Lieblingszimmer?",
+          "options": ["Das Wohnzimmer", "Das Schlafzimmer", "Die Küche"],
           "answer": 0
         }
       ]
@@ -53,11 +53,6 @@
       "text": "Guten Morgen! Ich bin Julia. Mein Schlafzimmer ist nicht groß. Es gibt ein Bett, einen Schrank und einen Spiegel. Das Bett ist neu. Ich schlafe gern in meinem Schlafzimmer.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 2
-        },
-        {
           "question": "Wie ist das Schlafzimmer?",
           "options": ["Es ist groß", "Es ist nicht groß", "Es ist sehr klein"],
           "answer": 1
@@ -65,6 +60,11 @@
         {
           "question": "Was gibt es im Schlafzimmer?",
           "options": ["Ein Bett, einen Schrank und einen Spiegel", "Nur ein Bett", "Ein Bett und ein Sofa"],
+          "answer": 0
+        },
+        {
+          "question": "Wie ist das Bett?",
+          "options": ["Es ist neu", "Es ist alt", "Es ist kaputt"],
           "answer": 0
         }
       ]

@@ -6,21 +6,21 @@
     {
       "id": "monolog_1",
       "title": "Ein Kinobesuch",
-      "text": "Hallo! Ich freue mich, dass ihr da seid! Ich bin Anna. Letztes Wochenende war ich im Kino. Ich habe einen neuen Film gesehen. Der Film war sehr spannend. Nach dem Film habe ich mit meiner Freundin noch geredet. Der Film war großartig!",
+      "text": "Hallo zusammen! Ich bin Anna. Letzten Freitag war ich mit meiner Schwester im Kino. Wir haben uns einen französischen Film angesehen — mit Untertiteln, denn mein Deutsch ist noch nicht so gut. Ich habe kaum den Atem angehalten, so spannend war es. Danach sind wir noch durch die leere Stadt gelaufen und haben über das Ende gestritten. So ein Abend bleibt hängen.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
+          "question": "Mit wem war die Frau im Kino?",
+          "options": ["Mit ihrer Schwester", "Mit ihrer Freundin", "Alleine"],
           "answer": 0
         },
         {
-          "question": "Wo war die Frau letztes Wochenende?",
-          "options": ["Im Kino", "Im Theater", "Im Museum"],
+          "question": "Warum hat sie den Film mit Untertiteln gesehen?",
+          "options": ["Ihr Deutsch ist noch nicht so gut", "Sie hört schlecht", "Der Film war zu leise"],
           "answer": 0
         },
         {
-          "question": "Wie war der Film?",
-          "options": ["Spannend", "Langweilig", "Schlecht"],
+          "question": "Was haben die beiden nach dem Film gemacht?",
+          "options": ["Durch die Stadt gelaufen und gestritten", "Gleich nach Hause gefahren", "Noch etwas essen gegangen"],
           "answer": 0
         }
       ]
@@ -28,21 +28,21 @@
     {
       "id": "monolog_2",
       "title": "Ein Konzertbesuch",
-      "text": "Schön, dass ihr zuhört! Ich bin Maria. Ich war gestern auf einem Konzert. Es war eine deutsche Band. Die Band hat sehr gut gespielt. Die Musik war laut. Ich habe mitgesungen und getanzt. Es war ein unvergesslicher Abend.",
+      "text": "Schön, dass ihr heute zuhört! Ich bin Maria. Gestern Abend war ich in der Halle am Fluss — da spielte eine deutsche Band, die ich schon lange mag. Die Musik war laut, aber nicht zu laut: man konnte noch mitsingen. Ich habe getanzt, bis die Füße wehtaten, und zweimal falsch gesungen, das macht nichts. Beim letzten Lied hat die Sängerin gesagt: „Danke, dass ihr da seid." Das war der Punkt, an dem ich alles vergaß.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 1
-        },
-        {
-          "question": "Wo war die Frau gestern?",
-          "options": ["Auf einem Konzert", "Im Kino", "Im Theater"],
+          "question": "Wo war die Frau gestern Abend?",
+          "options": ["In der Halle am Fluss", "Im Kino", "Im Theater"],
           "answer": 0
         },
         {
-          "question": "Was hat sie auf dem Konzert gemacht?",
-          "options": ["Mitgesungen und getanzt", "Nur zugehört", "Geschlafen"],
+          "question": "Warum war die Musik für sie gerade richtig?",
+          "options": ["Laut, aber man konnte noch mitsingen", "Ganz leise und ruhig", "Nur Instrumental, kein Gesang"],
+          "answer": 0
+        },
+        {
+          "question": "Wann hat sie alles vergessen?",
+          "options": ["Beim letzten Lied", "Gleich am Anfang", "Erst zu Hause"],
           "answer": 0
         }
       ]
@@ -50,21 +50,21 @@
     {
       "id": "monolog_3",
       "title": "Ein Besuch im Museum",
-      "text": "Heute erzähle ich euch über meinen Besuch im Museum. Ich bin Julia. Ich war letzte Woche im Museum. Ich habe eine Ausstellung über alte Kunst gesehen. Die Führung war sehr interessant. Ich habe viel Neues gelernt.",
+      "text": "Guten Tag! Ich bin Julia. Letzte Woche nahm ich mir einen Vormittag frei und ging ins Museum für alte Kunst — allein, und das war gut so. Eine Führung gab es nicht, dafür ein blaues Blatt mit Hinweisen, das ich am Eingang bekam. Vor einem Bild von der See habe ich lange gestanden und einfach zugehört: es war still, nur ein paar Schritte hinter mir. Ich habe nichts gekauft und nichts mitgenommen. Aber auf dem Heimweg habe ich das erste Mal seit Wochen wieder an etwas anderes gedacht als an die Arbeit.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 2
-        },
-        {
-          "question": "Wo war die Frau letzte Woche?",
-          "options": ["Im Museum", "Im Kino", "Im Konzert"],
+          "question": "Was hat sie am Eingang bekommen?",
+          "options": ["Ein blaues Blatt mit Hinweisen", "Eine Führung", "Eine Eintrittskarte für Freunde"],
           "answer": 0
         },
         {
-          "question": "Wie war die Führung?",
-          "options": ["Sehr interessant", "Langweilig", "Zu lang"],
+          "question": "Wie war es vor dem Bild von der See?",
+          "options": ["Still, nur ein paar Schritte hinter ihr", "Voll von Besuchern", "Mit lauter Musik"],
+          "answer": 0
+        },
+        {
+          "question": "Was war auf dem Heimweg anders als sonst?",
+          "options": ["Sie dachte wieder an etwas anderes als die Arbeit", "Sie kaufte noch ein", "Sie rief gleich ihre Mutter an"],
           "answer": 0
         }
       ]

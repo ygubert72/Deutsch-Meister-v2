@@ -9,14 +9,14 @@
       "text": "Guten Morgen! Ich bin Anna. Am Morgen sage ich 'Guten Morgen'. Am Tag sage ich 'Guten Tag'.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
+          "question": "Was sagt Anna am Morgen?",
+          "options": ["Guten Morgen", "Guten Tag", "Guten Abend"],
           "answer": 0
         },
         {
-          "question": "Was sagt die Frau am Morgen?",
-          "options": ["Guten Morgen", "Guten Tag", "Guten Abend"],
-          "answer": 0
+          "question": "Was sagt sie am Tag?",
+          "options": ["Guten Abend", "Guten Tag", "Guten Morgen"],
+          "answer": 1
         }
       ]
     },
@@ -26,13 +26,13 @@
       "text": "Hallo! Ich bin Maria. Ich sage 'Tschüss' zu Freunden. Ich sage 'Auf Wiedersehen' zu Lehrern.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
+          "question": "Was sagt Maria zu Freunden?",
+          "options": ["Hallo", "Tschüss", "Auf Wiedersehen"],
           "answer": 1
         },
         {
-          "question": "Was sagt die Frau zu Freunden?",
-          "options": ["Hallo", "Tschüss", "Auf Wiedersehen"],
+          "question": "Was sagt sie zu Lehrern?",
+          "options": ["Tschüss", "Auf Wiedersehen", "Guten Tag"],
           "answer": 1
         }
       ]

@@ -22,16 +22,6 @@
           "question": "Wie sind die Straßen in Berlin?",
           "options": ["Breiter", "Schmaler", "Kürzer"],
           "answer": 0
-        },
-        {
-          "question": "Wie ist das Leben in Berlin?",
-          "options": ["Aufregender", "Langweiliger", "Ruhiger"],
-          "answer": 0
-        },
-        {
-          "question": "Was ist in Berlin negativ?",
-          "options": ["Es ist lauter", "Es ist teurer", "Es ist kälter"],
-          "answer": 0
         }
       ]
     },
@@ -46,18 +36,13 @@
           "answer": 1
         },
         {
-          "question": "Wer ist älter: Maria oder ihre Schwester?",
-          "options": ["Maria", "Ihre Schwester", "Beide sind gleich alt"],
+          "question": "Wer ist älter: die Frau oder ihre Schwester?",
+          "options": ["Die Frau", "Ihre Schwester", "Beide sind gleich alt"],
           "answer": 1
         },
         {
-          "question": "Wie ist Marias Mutter im Vergleich zu ihrer Tante?",
+          "question": "Wie ist die Mutter im Vergleich zur Tante?",
           "options": ["Freundlicher", "Strenge", "Lauter"],
-          "answer": 0
-        },
-        {
-          "question": "Wer ist in der Familie am größten?",
-          "options": ["Marias Bruder", "Marias Vater", "Maria selbst"],
           "answer": 0
         }
       ]
@@ -75,11 +60,6 @@
         {
           "question": "Wie ist die neue Wohnung im Vergleich zur alten?",
           "options": ["Größer", "Kleiner", "Gleich groß"],
-          "answer": 0
-        },
-        {
-          "question": "Wie ist die Küche in der neuen Wohnung?",
-          "options": ["Moderner", "Älter", "Kleiner"],
           "answer": 0
         },
         {

@@ -415,7 +415,8 @@ async function loadLesson(lessonId) {
                 lesson.dictation = [];
             }
             
-            if (lesson.grammar || lesson.vocabulary.length > 0 || lesson.quiz.length > 0) {
+            // ===== ИСПРАВЛЕНО: учитываем trainer и dictation =====
+            if (lesson.grammar || lesson.vocabulary.length > 0 || lesson.quiz.length > 0 || lesson.trainer.length > 0 || lesson.dictation.length > 0) {
                 cacheLesson(currentLevel, lessonId, lesson);
             }
         }
@@ -683,8 +684,7 @@ function renderLesson(lesson) {
     isWelcomePageVisible = false;
     saveState();
 
-    buildLessonHTML(lesson, true);
-    
+    // ===== ИСПРАВЛЕНО: сначала проверяем hoeren, потом строим HTML =====
     const lessonId = lesson.id || 1;
     const level = lesson.level || 'A1';
     const hoerenId = `${level}_${String(lessonId).padStart(2, '0')}`;
@@ -694,35 +694,11 @@ function renderLesson(lesson) {
             const hasDialogs = doc.exists 
                 && doc.data().dialogs 
                 && doc.data().dialogs.length > 0;
-            
-            if (hasDialogs) {
-                const listeningBtn = document.querySelector('.mode-btn[data-mode="listening"]');
-                if (!listeningBtn) {
-                    const modeButtons = document.querySelector('.mode-buttons');
-                    if (modeButtons) {
-                        const btn = document.createElement('button');
-                        btn.className = 'mode-btn';
-                        btn.setAttribute('data-mode', 'listening');
-                        btn.textContent = '🎧 Аудирование';
-                        btn.style.transition = 'all 0.08s ease';
-                        
-                        btn.onclick = function() {
-                            document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
-                            this.classList.add('active');
-                            const mode = this.getAttribute('data-mode');
-                            window.currentMode = mode;
-                            currentMode = mode;
-                            saveState();
-                            renderMode(mode, lesson);
-                            setTimeout(updateCounter, 50);
-                        };
-                        
-                        modeButtons.appendChild(btn);
-                    }
-                }
-            }
+            buildLessonHTML(lesson, hasDialogs);
         })
-        .catch(() => {});
+        .catch(() => {
+            buildLessonHTML(lesson, false);
+        });
 }
 
 function buildLessonHTML(lesson, hasListening) {

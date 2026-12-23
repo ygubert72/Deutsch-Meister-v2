@@ -14,12 +14,12 @@
           "answer": 0
         },
         {
-          "question": "Was hat Anna am Wochenende gemacht?",
+          "question": "Was hat die Frau am Wochenende gemacht?",
           "options": ["Tennis gespielt und geputzt", "Gearbeitet", "Geschlafen"],
           "answer": 0
         },
         {
-          "question": "Warum hat Anna einen Film gesehen?",
+          "question": "Warum hat sie einen Film gesehen?",
           "options": ["Weil das Wetter schlecht war", "Weil sie müde war", "Weil sie keine Zeit hatte"],
           "answer": 0
         }
@@ -36,12 +36,12 @@
           "answer": 1
         },
         {
-          "question": "Was hat Maria gemacht?",
+          "question": "Was hat die Frau gemacht?",
           "options": ["E-Mails geschrieben und telefoniert", "Gekocht", "Geschlafen"],
           "answer": 0
         },
         {
-          "question": "Warum hat Maria E-Mails geschrieben?",
+          "question": "Warum hat sie E-Mails geschrieben?",
           "options": ["Weil sie wichtige Kunden hat", "Weil sie langweilig war", "Weil sie keine Zeit hatte"],
           "answer": 0
         }
@@ -58,12 +58,12 @@
           "answer": 2
         },
         {
-          "question": "Warum hat Julia Deutsch gelernt?",
+          "question": "Warum hat die Frau Deutsch gelernt?",
           "options": ["Weil sie in Deutschland arbeiten möchte", "Weil sie Urlaub macht", "Weil sie Freunde hat"],
           "answer": 0
         },
         {
-          "question": "Was hat Julia im Deutschkurs gemacht?",
+          "question": "Was hat sie im Deutschkurs gemacht?",
           "options": ["Wörter gelernt und Grammatik geübt", "Nur geschlafen", "Nur gesprochen"],
           "answer": 0
         }

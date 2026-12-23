@@ -14,18 +14,13 @@
           "answer": 0
         },
         {
-          "question": "Was muss Anna jeden Tag machen?",
+          "question": "Was muss die Frau jeden Tag machen?",
           "options": ["Um 7 Uhr aufstehen", "Um 8 Uhr aufstehen", "Um 6 Uhr aufstehen"],
           "answer": 0
         },
         {
-          "question": "Welche Sprache kann Anna gut sprechen?",
+          "question": "Welche Sprache kann sie gut sprechen?",
           "options": ["Deutsch", "Englisch", "Französisch"],
-          "answer": 0
-        },
-        {
-          "question": "Was will Anna machen?",
-          "options": ["Mehr lernen", "Mehr arbeiten", "Mehr schlafen"],
           "answer": 0
         }
       ]
@@ -41,18 +36,13 @@
           "answer": 1
         },
         {
-          "question": "Was kann Maria gut?",
+          "question": "Was kann die Frau gut?",
           "options": ["Mit Menschen arbeiten", "Kochen", "Malerei"],
           "answer": 0
         },
         {
-          "question": "Was will Maria machen?",
+          "question": "Was will sie machen?",
           "options": ["Sich weiterbilden", "In Rente gehen", "In eine andere Stadt ziehen"],
-          "answer": 0
-        },
-        {
-          "question": "Was möchte Maria?",
-          "options": ["Einen neuen Job finden", "Reisen", "Studieren"],
           "answer": 0
         }
       ]
@@ -68,18 +58,13 @@
           "answer": 2
         },
         {
-          "question": "Was will Julia werden?",
+          "question": "Was will die Frau werden?",
           "options": ["Ärztin", "Lehrerin", "Anwältin"],
           "answer": 0
         },
         {
-          "question": "Was muss Julia für ihren Beruf tun?",
+          "question": "Was muss sie für ihren Beruf tun?",
           "options": ["Medizin studieren", "Eine Lehre machen", "Praktikum machen"],
-          "answer": 0
-        },
-        {
-          "question": "Wo will Julia arbeiten?",
-          "options": ["In einer großen Klinik", "In einer kleinen Praxis", "In einem Krankenhaus"],
           "answer": 0
         }
       ]

@@ -9,11 +9,6 @@
       "text": "Guten Tag! Ich bin Anna. Ich habe eine kleine Familie. Mein Vater heißt Thomas. Meine Mutter heißt Sabine. Ich habe einen Bruder. Sein Name ist Max.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 0
-        },
-        {
           "question": "Wie heißt der Vater?",
           "options": ["Thomas", "Tom", "Max"],
           "answer": 0
@@ -31,11 +26,6 @@
       "text": "Hallo! Ich bin Maria. Mein Vater ist Arzt. Meine Mutter ist Lehrerin. Meine Schwester heißt Laura. Sie ist Studentin. Wir wohnen in München.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 1
-        },
-        {
           "question": "Was ist der Vater von Beruf?",
           "options": ["Arzt", "Lehrer", "Ingenieur"],
           "answer": 0
@@ -52,11 +42,6 @@
       "title": "Meine Großeltern",
       "text": "Guten Morgen! Ich bin Julia. Meine Großeltern wohnen in Hamburg. Mein Opa heißt Klaus. Meine Oma heißt Ilse. Sie sind 70 Jahre alt. Ich besuche sie oft.",
       "questions": [
-        {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 2
-        },
         {
           "question": "Wo wohnen die Großeltern?",
           "options": ["In Berlin", "In Hamburg", "In München"],

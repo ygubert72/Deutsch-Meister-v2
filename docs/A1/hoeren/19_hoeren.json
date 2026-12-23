@@ -14,18 +14,13 @@
           "answer": 0
         },
         {
-          "question": "Was hat Anna?",
+          "question": "Was hat die Frau?",
           "options": ["Kopfschmerzen und Fieber", "Bauchschmerzen", "Husten"],
           "answer": 0
         },
         {
-          "question": "Was muss Anna machen?",
+          "question": "Was muss sie machen?",
           "options": ["Zu Hause bleiben", "Zur Arbeit gehen", "Sport machen"],
-          "answer": 0
-        },
-        {
-          "question": "Was trinkt Anna?",
-          "options": ["Viel Wasser", "Kaffee", "Tee"],
           "answer": 0
         }
       ]
@@ -41,18 +36,13 @@
           "answer": 1
         },
         {
-          "question": "Was hat Maria?",
+          "question": "Was hat die Frau?",
           "options": ["Halsschmerzen", "Kopfschmerzen", "Fieber"],
           "answer": 0
         },
         {
           "question": "Was sagt der Arzt?",
           "options": ["Sie haben eine Erkältung", "Sie sind gesund", "Sie müssen ins Krankenhaus"],
-          "answer": 0
-        },
-        {
-          "question": "Was muss Maria machen?",
-          "options": ["Medizin nehmen", "Sport machen", "Zur Arbeit gehen"],
           "answer": 0
         }
       ]
@@ -68,18 +58,13 @@
           "answer": 2
         },
         {
-          "question": "Was macht Julia?",
+          "question": "Was macht die Frau?",
           "options": ["Sie macht Sport", "Sie schläft nur", "Sie trinkt Alkohol"],
           "answer": 0
         },
         {
-          "question": "Was isst Julia?",
+          "question": "Was isst sie?",
           "options": ["Viel Obst und Gemüse", "Nur Fleisch", "Nur Süßigkeiten"],
-          "answer": 0
-        },
-        {
-          "question": "Wie viele Stunden schläft Julia?",
-          "options": ["Acht Stunden", "Sechs Stunden", "Zehn Stunden"],
           "answer": 0
         }
       ]

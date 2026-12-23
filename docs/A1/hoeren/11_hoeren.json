@@ -9,11 +9,6 @@
       "text": "Guten Tag! Ich bin Anna. Heute räume ich mein Zimmer auf. Ich lege das Buch auf den Tisch. Ich stelle die Lampe neben das Bett. Ich hänge das Bild an die Wand.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 0
-        },
-        {
           "question": "Wo legt die Frau das Buch hin?",
           "options": ["Auf den Tisch", "Auf das Bett", "Auf den Stuhl"],
           "answer": 0
@@ -21,6 +16,11 @@
         {
           "question": "Wo stellt sie die Lampe hin?",
           "options": ["Neben das Bett", "Auf den Tisch", "Unter das Bett"],
+          "answer": 0
+        },
+        {
+          "question": "Wo hängt sie das Bild hin?",
+          "options": ["An die Wand", "An die Tür", "An den Schrank"],
           "answer": 0
         }
       ]
@@ -31,11 +31,6 @@
       "text": "Hallo! Ich bin Maria. Ich gehe in den Supermarkt. Ich stelle den Einkaufswagen neben die Kasse. Ich lege das Brot in den Einkaufswagen. Ich stelle die Milch in den Kühlschrank.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 1
-        },
-        {
           "question": "Wohin geht die Frau?",
           "options": ["In den Supermarkt", "In die Schule", "In das Kino"],
           "answer": 0
@@ -43,6 +38,11 @@
         {
           "question": "Wo stellt sie den Einkaufswagen hin?",
           "options": ["Neben die Kasse", "Vor die Kasse", "Hinter die Kasse"],
+          "answer": 0
+        },
+        {
+          "question": "Wohin legt sie das Brot?",
+          "options": ["In den Einkaufswagen", "In den Korb", "In den Kühlschrank"],
           "answer": 0
         }
       ]
@@ -53,11 +53,6 @@
       "text": "Guten Morgen! Ich bin Julia. Ich fahre nach Berlin. Ich gehe in den Bahnhof. Ich setze mich auf einen Stuhl. Ich lege meine Tasche auf den Boden. Dann steige ich in den Zug.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 2
-        },
-        {
           "question": "Wohin fährt die Frau?",
           "options": ["Nach Berlin", "Nach München", "Nach Hamburg"],
           "answer": 0
@@ -65,6 +60,11 @@
         {
           "question": "Wohin geht sie zuerst?",
           "options": ["In den Bahnhof", "In das Kino", "In die Schule"],
+          "answer": 0
+        },
+        {
+          "question": "Wohin steigt sie dann?",
+          "options": ["In den Zug", "In den Bus", "In das Auto"],
           "answer": 0
         }
       ]

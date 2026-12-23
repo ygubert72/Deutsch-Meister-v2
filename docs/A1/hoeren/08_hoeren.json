@@ -9,11 +9,6 @@
       "text": "Guten Tag! Ich bin Anna. Ich bin 25 Jahre alt. Ich bin groß und schlank. Ich habe lange braune Haare. Ich habe blaue Augen. Ich bin freundlich und nett.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 0
-        },
-        {
           "question": "Wie ist die Frau?",
           "options": ["Groß und schlank", "Klein und dick", "Mittelgroß und schlank"],
           "answer": 0
@@ -22,6 +17,11 @@
           "question": "Welche Haarfarbe hat sie?",
           "options": ["Blonde Haare", "Braune Haare", "Schwarze Haare"],
           "answer": 1
+        },
+        {
+          "question": "Wie ist sie?",
+          "options": ["Freundlich und nett", "Traurig", "Müde"],
+          "answer": 0
         }
       ]
     },
@@ -31,11 +31,6 @@
       "text": "Hallo! Ich bin Maria. Mein Bruder heißt Paul. Er ist 22 Jahre alt. Er ist groß und sportlich. Er hat kurze blonde Haare. Er ist sehr freundlich und hilfsbereit.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 1
-        },
-        {
           "question": "Wie heißt der Bruder?",
           "options": ["Paul", "Tom", "Max"],
           "answer": 0
@@ -43,6 +38,11 @@
         {
           "question": "Wie sieht der Bruder aus?",
           "options": ["Groß und sportlich", "Klein und dick", "Groß und dünn"],
+          "answer": 0
+        },
+        {
+          "question": "Welche Haarfarbe hat er?",
+          "options": ["Blonde Haare", "Braune Haare", "Schwarze Haare"],
           "answer": 0
         }
       ]
@@ -53,11 +53,6 @@
       "text": "Guten Morgen! Ich bin Julia. Meine beste Freundin heißt Laura. Sie ist 24 Jahre alt. Sie ist klein und hübsch. Sie hat lange blonde Haare. Sie ist sehr lustig und intelligent.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 2
-        },
-        {
           "question": "Wie heißt die beste Freundin?",
           "options": ["Laura", "Lisa", "Anna"],
           "answer": 0
@@ -65,6 +60,11 @@
         {
           "question": "Wie ist die Freundin?",
           "options": ["Klein und hübsch", "Groß und schlank", "Klein und dick"],
+          "answer": 0
+        },
+        {
+          "question": "Welche Haarfarbe hat sie?",
+          "options": ["Blonde Haare", "Braune Haare", "Schwarze Haare"],
           "answer": 0
         }
       ]

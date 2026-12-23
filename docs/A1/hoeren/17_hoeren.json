@@ -14,18 +14,13 @@
           "answer": 0
         },
         {
-          "question": "An wen schreibt Anna einen Brief?",
+          "question": "An wen schreibt die Frau einen Brief?",
           "options": ["An ihre Freundin", "An ihre Mutter", "An ihren Bruder"],
           "answer": 0
         },
         {
-          "question": "Was schreibt Anna in den Brief?",
+          "question": "Was schreibt sie in den Brief?",
           "options": ["Über ihre Familie und Arbeit", "Über ihre Reise", "Über ihr Hobby"],
-          "answer": 0
-        },
-        {
-          "question": "Was schreibt Anna am Ende des Briefes?",
-          "options": ["Viele Grüße", "Liebe Grüße", "Tschüss"],
           "answer": 0
         }
       ]
@@ -41,18 +36,13 @@
           "answer": 1
         },
         {
-          "question": "Was macht Maria oft?",
+          "question": "Was macht die Frau oft?",
           "options": ["Sie schreibt E-Mails", "Sie liest Briefe", "Sie telefoniert"],
           "answer": 0
         },
         {
-          "question": "Was schreibt Maria in der E-Mail?",
+          "question": "Was schreibt sie in der E-Mail?",
           "options": ["Über ihren neuen Job", "Über ihre Reise", "Über ihre Familie"],
-          "answer": 0
-        },
-        {
-          "question": "Was schreibt Maria am Ende der E-Mail?",
-          "options": ["Liebe Grüße", "Viele Grüße", "Tschüss"],
           "answer": 0
         }
       ]
@@ -68,18 +58,13 @@
           "answer": 2
         },
         {
-          "question": "Was möchte Julia machen?",
+          "question": "Was möchte die Frau machen?",
           "options": ["Einen Deutschkurs", "Einen Englischkurs", "Einen Französischkurs"],
           "answer": 0
         },
         {
-          "question": "Was schreibt Julia im Formular?",
+          "question": "Was schreibt sie im Formular?",
           "options": ["Vorname, Nachname, Adresse, Telefonnummer", "Nur Name und Adresse", "Name, Beruf und Hobby"],
-          "answer": 0
-        },
-        {
-          "question": "Was unterschreibt Julia?",
-          "options": ["Das Formular", "Den Brief", "Die E-Mail"],
           "answer": 0
         }
       ]

@@ -14,18 +14,13 @@
           "answer": 0
         },
         {
-          "question": "Was ist Annas Lieblingsjahreszeit?",
+          "question": "Was ist die Lieblingsjahreszeit der Frau?",
           "options": ["Der Sommer", "Der Winter", "Der Frühling"],
           "answer": 0
         },
         {
-          "question": "Warum mag Anna den Sommer?",
+          "question": "Warum mag sie den Sommer?",
           "options": ["Weil es warm ist", "Weil es schneit", "Weil es kalt ist"],
-          "answer": 0
-        },
-        {
-          "question": "Wie sind die Tage im Sommer?",
-          "options": ["Lang", "Kurz", "Kalt"],
           "answer": 0
         }
       ]
@@ -46,13 +41,8 @@
           "answer": 0
         },
         {
-          "question": "Was trägt Maria im Winter?",
+          "question": "Was trägt die Frau im Winter?",
           "options": ["Eine warme Jacke und Handschuhe", "Ein T-Shirt", "Einen Schal"],
-          "answer": 0
-        },
-        {
-          "question": "Was macht Maria im Winter gern zu Hause?",
-          "options": ["Heißen Tee trinken und lesen", "Fernsehen", "Schlafen"],
           "answer": 0
         }
       ]
@@ -73,12 +63,7 @@
           "answer": 0
         },
         {
-          "question": "Wie sind die Temperaturen im Frühling?",
-          "options": ["Angenehm", "Unter null Grad", "Über 30 Grad"],
-          "answer": 0
-        },
-        {
-          "question": "Was macht Julia im Frühling gern?",
+          "question": "Was macht die Frau im Frühling gern?",
           "options": ["Sie geht spazieren", "Sie schwimmt", "Sie fährt Ski"],
           "answer": 0
         }

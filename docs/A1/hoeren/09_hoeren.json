@@ -14,18 +14,13 @@
           "answer": 0
         },
         {
-          "question": "Wo wohnt Anna?",
+          "question": "Wo wohnt die Frau?",
           "options": ["In einer Wohnung", "In einem Haus", "In einem Hotel"],
           "answer": 0
         },
         {
-          "question": "Wie viele Zimmer hat Annas Wohnung?",
+          "question": "Wie viele Zimmer hat die Wohnung?",
           "options": ["Zwei Zimmer", "Drei Zimmer", "Vier Zimmer"],
-          "answer": 1
-        },
-        {
-          "question": "Wie ist Annas Küche?",
-          "options": ["Groß und schön", "Klein, aber schön", "Groß, aber alt"],
           "answer": 1
         }
       ]
@@ -41,18 +36,13 @@
           "answer": 1
         },
         {
-          "question": "Was gibt es im Wohnzimmer von Maria?",
+          "question": "Was gibt es im Wohnzimmer?",
           "options": ["Ein Sofa, einen Tisch und einen Fernseher", "Ein Bett und einen Schrank", "Nur einen Fernseher"],
           "answer": 0
         },
         {
           "question": "Wie ist das Sofa?",
           "options": ["Es ist bequem", "Es ist hart", "Es ist alt"],
-          "answer": 0
-        },
-        {
-          "question": "Was ist Marias Lieblingszimmer?",
-          "options": ["Das Wohnzimmer", "Das Schlafzimmer", "Die Küche"],
           "answer": 0
         }
       ]
@@ -68,18 +58,13 @@
           "answer": 2
         },
         {
-          "question": "Wie ist Julias Schlafzimmer?",
+          "question": "Wie ist das Schlafzimmer?",
           "options": ["Es ist groß", "Es ist nicht groß", "Es ist sehr klein"],
           "answer": 1
         },
         {
-          "question": "Was gibt es in Julias Schlafzimmer?",
+          "question": "Was gibt es im Schlafzimmer?",
           "options": ["Ein Bett, einen Schrank und einen Spiegel", "Nur ein Bett", "Ein Bett und ein Sofa"],
-          "answer": 0
-        },
-        {
-          "question": "Wie ist Julias Bett?",
-          "options": ["Es ist neu", "Es ist alt", "Es ist kaputt"],
           "answer": 0
         }
       ]

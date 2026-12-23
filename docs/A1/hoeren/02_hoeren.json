@@ -14,12 +14,12 @@
           "answer": 0
         },
         {
-          "question": "Was sagt Anna am Morgen?",
+          "question": "Was sagt die Frau am Morgen?",
           "options": ["Guten Morgen", "Guten Tag", "Guten Abend"],
           "answer": 0
         },
         {
-          "question": "Was sagt Anna am Tag?",
+          "question": "Was sagt sie am Tag?",
           "options": ["Guten Abend", "Guten Tag", "Guten Morgen"],
           "answer": 1
         }
@@ -36,12 +36,12 @@
           "answer": 1
         },
         {
-          "question": "Was sagt Maria, wenn sie geht?",
+          "question": "Was sagt die Frau, wenn sie geht?",
           "options": ["Hallo", "Tschüss", "Auf Wiedersehen"],
           "answer": 2
         },
         {
-          "question": "Was sagt Maria zu Freunden?",
+          "question": "Was sagt sie zu Freunden?",
           "options": ["Auf Wiedersehen", "Tschüss", "Guten Tag"],
           "answer": 1
         }
@@ -58,12 +58,12 @@
           "answer": 2
         },
         {
-          "question": "Was sagt Julia, wenn sie etwas möchte?",
+          "question": "Was sagt die Frau, wenn sie etwas möchte?",
           "options": ["Danke", "Bitte", "Entschuldigung"],
           "answer": 1
         },
         {
-          "question": "Was sagt Julia, wenn sie etwas bekommt?",
+          "question": "Was sagt sie, wenn sie etwas bekommt?",
           "options": ["Bitte", "Entschuldigung", "Danke"],
           "answer": 2
         }

@@ -14,12 +14,12 @@
           "answer": 0
         },
         {
-          "question": "Woher kommt Anna?",
+          "question": "Woher kommt die Frau?",
           "options": ["Aus Russland", "Aus Deutschland", "Aus Italien"],
           "answer": 0
         },
         {
-          "question": "Wo wohnt Anna?",
+          "question": "Wo wohnt sie?",
           "options": ["In Berlin", "In München", "In Hamburg"],
           "answer": 0
         }
@@ -36,12 +36,12 @@
           "answer": 1
         },
         {
-          "question": "Woher kommt Laura?",
+          "question": "Woher kommt die Freundin?",
           "options": ["Aus Deutschland", "Aus Russland", "Aus Italien"],
           "answer": 0
         },
         {
-          "question": "Wo wohnt Laura?",
+          "question": "Wo wohnt sie?",
           "options": ["In Köln", "In Berlin", "In Hamburg"],
           "answer": 0
         }
@@ -58,12 +58,12 @@
           "answer": 1
         },
         {
-          "question": "Woher kommt Maria?",
+          "question": "Woher kommt die Frau?",
           "options": ["Aus Österreich", "Aus Deutschland", "Aus Russland"],
           "answer": 0
         },
         {
-          "question": "Wo wohnt Maria?",
+          "question": "Wo wohnt sie?",
           "options": ["In Wien", "In Berlin", "In München"],
           "answer": 0
         }
@@ -80,12 +80,12 @@
           "answer": 2
         },
         {
-          "question": "Woher kommt Julia?",
+          "question": "Woher kommt die Frau?",
           "options": ["Aus der Schweiz", "Aus Deutschland", "Aus Österreich"],
           "answer": 0
         },
         {
-          "question": "Was ist Julia von Beruf?",
+          "question": "Was ist sie von Beruf?",
           "options": ["Ärztin", "Lehrerin", "Ingenieurin"],
           "answer": 0
         }
@@ -102,12 +102,12 @@
           "answer": 1
         },
         {
-          "question": "Woher kommt Emma?",
+          "question": "Woher kommt die Frau?",
           "options": ["Aus Deutschland", "Aus Österreich", "Aus der Schweiz"],
           "answer": 0
         },
         {
-          "question": "Welche Sprachen spricht Emma?",
+          "question": "Welche Sprachen spricht sie?",
           "options": ["Deutsch und Englisch", "Deutsch und Spanisch", "Nur Deutsch"],
           "answer": 0
         }

@@ -14,18 +14,13 @@
           "answer": 0
         },
         {
-          "question": "Woher kommt Lena?",
+          "question": "Woher kommt die Frau?",
           "options": ["Aus Polen", "Aus Deutschland", "Aus Russland"],
           "answer": 0
         },
         {
-          "question": "Welche Sprachen spricht Lena?",
+          "question": "Welche Sprachen spricht sie?",
           "options": ["Polnisch und Deutsch", "Deutsch und Englisch", "Nur Deutsch"],
-          "answer": 0
-        },
-        {
-          "question": "Wie alt ist Lena?",
-          "options": ["24 Jahre", "25 Jahre", "30 Jahre"],
           "answer": 0
         }
       ]
@@ -41,18 +36,13 @@
           "answer": 0
         },
         {
-          "question": "Woher kommt Claras Mutter?",
+          "question": "Woher kommt die Mutter?",
           "options": ["Aus Italien", "Aus Deutschland", "Aus Russland"],
           "answer": 0
         },
         {
-          "question": "Welche Sprachen spricht Clara?",
+          "question": "Welche Sprachen spricht die Frau?",
           "options": ["Italienisch und Deutsch", "Nur Deutsch", "Deutsch und Englisch"],
-          "answer": 0
-        },
-        {
-          "question": "Wo wohnt Clara?",
-          "options": ["In München", "In Berlin", "In Köln"],
           "answer": 0
         }
       ]
@@ -68,18 +58,13 @@
           "answer": 0
         },
         {
-          "question": "Woher kommt Nina?",
+          "question": "Woher kommt die Frau?",
           "options": ["Aus der Türkei", "Aus Deutschland", "Aus Italien"],
           "answer": 0
         },
         {
-          "question": "Welche Sprache lernt Nina in der Schule?",
+          "question": "Welche Sprache lernt sie in der Schule?",
           "options": ["Englisch", "Französisch", "Spanisch"],
-          "answer": 0
-        },
-        {
-          "question": "Wie alt ist Nina?",
-          "options": ["22 Jahre", "24 Jahre", "26 Jahre"],
           "answer": 0
         }
       ]

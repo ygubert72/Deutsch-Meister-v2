@@ -9,11 +9,6 @@
       "text": "Guten Tag! Ich bin Anna. Ich stehe um 7 Uhr auf. Am Morgen trinke ich Kaffee. Am Abend sehe ich fern. Ich gehe um 22 Uhr schlafen.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 0
-        },
-        {
           "question": "Wann steht die Frau auf?",
           "options": ["Um 6 Uhr", "Um 7 Uhr", "Um 8 Uhr"],
           "answer": 1
@@ -31,11 +26,6 @@
       "text": "Hallo! Ich bin Maria. Am Montag gehe ich zur Arbeit. Am Mittwoch habe ich Deutschkurs. Am Samstag gehe ich einkaufen. Am Sonntag räume ich meine Wohnung auf.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 1
-        },
-        {
           "question": "Was macht die Frau am Montag?",
           "options": ["Sie geht zur Arbeit", "Sie geht zum Deutschkurs", "Sie geht einkaufen"],
           "answer": 0
@@ -52,11 +42,6 @@
       "title": "Jahreszeiten",
       "text": "Guten Morgen! Ich bin Julia. Ich mag den Sommer. Im Sommer ist es warm. Im Winter ist es kalt. Im Frühling blühen die Blumen. Im Herbst fallen die Blätter.",
       "questions": [
-        {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 2
-        },
         {
           "question": "Welche Jahreszeit mag die Frau?",
           "options": ["Den Frühling", "Den Sommer", "Den Winter"],

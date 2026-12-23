@@ -14,18 +14,13 @@
           "answer": 0
         },
         {
-          "question": "Was isst Anna zum Frühstück?",
+          "question": "Was isst die Frau zum Frühstück?",
           "options": ["Brot", "Suppe", "Salat"],
           "answer": 0
         },
         {
-          "question": "Was trinkt Anna?",
+          "question": "Was trinkt sie?",
           "options": ["Kaffee mit Milch", "Tee", "Saft"],
-          "answer": 0
-        },
-        {
-          "question": "Mit wem frühstückt Anna am Wochenende?",
-          "options": ["Mit ihrer Familie", "Mit Freunden", "Alleine"],
           "answer": 0
         }
       ]
@@ -41,18 +36,13 @@
           "answer": 1
         },
         {
-          "question": "Was isst Maria gern zum Mittagessen?",
+          "question": "Was isst die Frau gern zum Mittagessen?",
           "options": ["Suppe", "Salat", "Brot"],
           "answer": 0
         },
         {
-          "question": "Was mag Marias Bruder?",
+          "question": "Was mag der Bruder?",
           "options": ["Fleisch mit Kartoffeln", "Nudeln", "Suppe"],
-          "answer": 0
-        },
-        {
-          "question": "Wie ist das Essen?",
-          "options": ["Lecker", "Schlecht", "Langweilig"],
           "answer": 0
         }
       ]
@@ -68,18 +58,13 @@
           "answer": 2
         },
         {
-          "question": "Was isst Julia gern?",
+          "question": "Was isst die Frau gern?",
           "options": ["Obst", "Gemüse", "Fleisch"],
           "answer": 0
         },
         {
-          "question": "Welches Obst mag Julia?",
+          "question": "Welches Obst mag sie?",
           "options": ["Äpfel und Bananen", "Nur Äpfel", "Nur Bananen"],
-          "answer": 0
-        },
-        {
-          "question": "Wo kauft Julia Obst?",
-          "options": ["Auf dem Markt", "Im Supermarkt", "Im Garten"],
           "answer": 0
         }
       ]

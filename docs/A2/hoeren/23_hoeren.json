@@ -14,23 +14,13 @@
           "answer": 0
         },
         {
-          "question": "Wohin ist Anna gefahren?",
+          "question": "Wohin ist die Frau gefahren?",
           "options": ["Nach Hamburg", "Nach Berlin", "Nach München"],
           "answer": 0
         },
         {
-          "question": "Womit ist Anna gefahren?",
+          "question": "Womit ist sie gefahren?",
           "options": ["Mit dem Zug", "Mit dem Auto", "Mit dem Flugzeug"],
-          "answer": 0
-        },
-        {
-          "question": "Wie lange hat die Fahrt gedauert?",
-          "options": ["Vier Stunden", "Drei Stunden", "Fünf Stunden"],
-          "answer": 0
-        },
-        {
-          "question": "Wo hat Anna das Ticket gekauft?",
-          "options": ["Im Internet", "Am Bahnhof", "Im Reisebüro"],
           "answer": 0
         }
       ]
@@ -46,23 +36,13 @@
           "answer": 1
         },
         {
-          "question": "Wohin ist Maria geflogen?",
+          "question": "Wohin ist die Frau geflogen?",
           "options": ["Nach London", "Nach Paris", "Nach Rom"],
           "answer": 0
         },
         {
-          "question": "Wie lange vor dem Abflug war Maria am Flughafen?",
+          "question": "Wie lange vor dem Abflug war sie am Flughafen?",
           "options": ["Zwei Stunden", "Eine Stunde", "Drei Stunden"],
-          "answer": 0
-        },
-        {
-          "question": "Was hatte der Flug?",
-          "options": ["Eine Stunde Verspätung", "Keine Verspätung", "Zwei Stunden Verspätung"],
-          "answer": 0
-        },
-        {
-          "question": "Wer hat Maria in London abgeholt?",
-          "options": ["Ihre Freundin", "Ihre Mutter", "Ein Taxifahrer"],
           "answer": 0
         }
       ]
@@ -78,23 +58,13 @@
           "answer": 2
         },
         {
-          "question": "Was hat Julia gestern gemacht?",
+          "question": "Was hat die Frau gestern gemacht?",
           "options": ["Ein Hotel gebucht", "Eine Reise gemacht", "Gearbeitet"],
           "answer": 0
         },
         {
-          "question": "Was für ein Zimmer hat Julia genommen?",
+          "question": "Was für ein Zimmer hat sie genommen?",
           "options": ["Ein Zimmer mit Balkon", "Ein Zimmer ohne Balkon", "Ein Dreibettzimmer"],
-          "answer": 0
-        },
-        {
-          "question": "Wie viel hat das Zimmer pro Nacht gekostet?",
-          "options": ["80 Euro", "70 Euro", "90 Euro"],
-          "answer": 0
-        },
-        {
-          "question": "Wie hat Julia die Buchung bekommen?",
-          "options": ["Per E-Mail", "Per Telefon", "Per Post"],
           "answer": 0
         }
       ]

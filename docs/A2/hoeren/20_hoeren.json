@@ -9,11 +9,6 @@
       "text": "Hallo! Ich bin Anna. Am Wochenende habe ich viel gemacht. Ich habe Tennis gespielt. Ich habe meine Wohnung geputzt. Ich habe einen Film gesehen, weil das Wetter schlecht war.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 0
-        },
-        {
           "question": "Was hat die Frau am Wochenende gemacht?",
           "options": ["Tennis gespielt und geputzt", "Gearbeitet", "Geschlafen"],
           "answer": 0
@@ -21,6 +16,11 @@
         {
           "question": "Warum hat sie einen Film gesehen?",
           "options": ["Weil das Wetter schlecht war", "Weil sie müde war", "Weil sie keine Zeit hatte"],
+          "answer": 0
+        },
+        {
+          "question": "Was hat sie noch gemacht?",
+          "options": ["Ihre Wohnung geputzt", "Gekocht", "Einkaufen"],
           "answer": 0
         }
       ]
@@ -31,11 +31,6 @@
       "text": "Grüß dich! Ich bin Maria. Ich habe gestern gearbeitet. Ich habe viele E-Mails geschrieben, weil ich wichtige Kunden habe. Ich habe mit Kunden telefoniert. Die Arbeit war anstrengend, aber ich habe alles geschafft.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 1
-        },
-        {
           "question": "Was hat die Frau gemacht?",
           "options": ["E-Mails geschrieben und telefoniert", "Gekocht", "Geschlafen"],
           "answer": 0
@@ -43,6 +38,11 @@
         {
           "question": "Warum hat sie E-Mails geschrieben?",
           "options": ["Weil sie wichtige Kunden hat", "Weil sie langweilig war", "Weil sie keine Zeit hatte"],
+          "answer": 0
+        },
+        {
+          "question": "Wie war die Arbeit?",
+          "options": ["Anstrengend", "Leicht", "Langweilig"],
           "answer": 0
         }
       ]
@@ -53,11 +53,6 @@
       "text": "Guten Tag! Ich bin Julia. Ich habe Deutsch gelernt, weil ich in Deutschland arbeiten möchte. Ich habe viele neue Wörter gelernt. Ich habe Grammatik geübt. Der Kurs war interessant und ich habe viel verstanden.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 2
-        },
-        {
           "question": "Warum hat die Frau Deutsch gelernt?",
           "options": ["Weil sie in Deutschland arbeiten möchte", "Weil sie Urlaub macht", "Weil sie Freunde hat"],
           "answer": 0
@@ -65,6 +60,11 @@
         {
           "question": "Was hat sie im Deutschkurs gemacht?",
           "options": ["Wörter gelernt und Grammatik geübt", "Nur geschlafen", "Nur gesprochen"],
+          "answer": 0
+        },
+        {
+          "question": "Wie war der Kurs?",
+          "options": ["Interessant", "Langweilig", "Schwer"],
           "answer": 0
         }
       ]

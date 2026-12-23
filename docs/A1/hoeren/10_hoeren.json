@@ -9,11 +9,6 @@
       "text": "Guten Tag! Ich bin Anna. Mein Zimmer ist nicht groß. Das Bett steht an der Wand. Der Tisch steht vor dem Fenster. Der Stuhl steht neben dem Tisch. Das Bild hängt über dem Bett.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 0
-        },
-        {
           "question": "Wo steht das Bett?",
           "options": ["An der Wand", "Vor dem Fenster", "Neben dem Tisch"],
           "answer": 0
@@ -21,6 +16,11 @@
         {
           "question": "Wo steht der Tisch?",
           "options": ["Vor dem Fenster", "An der Wand", "Neben dem Bett"],
+          "answer": 0
+        },
+        {
+          "question": "Wo hängt das Bild?",
+          "options": ["Über dem Bett", "An der Wand", "Vor dem Fenster"],
           "answer": 0
         }
       ]
@@ -31,11 +31,6 @@
       "text": "Hallo! Ich bin Maria. Meine Wohnung ist gemütlich. Im Wohnzimmer steht ein Sofa. Der Tisch steht in der Mitte. Der Teppich liegt auf dem Boden. Die Lampe hängt über dem Tisch.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 1
-        },
-        {
           "question": "Wo steht das Sofa?",
           "options": ["Im Wohnzimmer", "In der Küche", "Im Schlafzimmer"],
           "answer": 0
@@ -43,6 +38,11 @@
         {
           "question": "Wo liegt der Teppich?",
           "options": ["Auf dem Boden", "Auf dem Sofa", "An der Wand"],
+          "answer": 0
+        },
+        {
+          "question": "Wo hängt die Lampe?",
+          "options": ["Über dem Tisch", "An der Wand", "Über dem Sofa"],
           "answer": 0
         }
       ]
@@ -53,18 +53,18 @@
       "text": "Guten Morgen! Ich bin Julia. Mein Hund heißt Max. Er ist sehr aktiv. Jetzt schläft er unter dem Tisch. Manchmal sitzt er auf dem Sofa. Oder er liegt neben der Tür.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 2
-        },
-        {
-          "question": "Wie heißt der Hund?",
-          "options": ["Max", "Paul", "Tom"],
+          "question": "Wo schläft der Hund jetzt?",
+          "options": ["Unter dem Tisch", "Auf dem Sofa", "Neben der Tür"],
           "answer": 0
         },
         {
-          "question": "Wo schläft der Hund jetzt?",
-          "options": ["Unter dem Tisch", "Auf dem Sofa", "Neben der Tür"],
+          "question": "Wo sitzt der Hund manchmal?",
+          "options": ["Auf dem Sofa", "Unter dem Tisch", "Neben der Tür"],
+          "answer": 0
+        },
+        {
+          "question": "Wo liegt der Hund manchmal?",
+          "options": ["Neben der Tür", "Auf dem Sofa", "Unter dem Tisch"],
           "answer": 0
         }
       ]

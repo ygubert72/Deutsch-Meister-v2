@@ -6,17 +6,17 @@
     {
       "id": "monolog_1",
       "title": "Mein Frühstück",
-      "text": "Guten Tag! Ich bin Anna. Ich esse gern Brot zum Frühstück. Ich trinke Kaffee mit Milch. Ich esse auch manchmal Müsli. Am Wochenende frühstücke ich mit meiner Familie.",
+      "text": "Guten Tag! Ich bin Nina. Ich esse gern Brot zum Frühstück. Ich trinke Kaffee mit Milch. Ich esse auch manchmal Müsli. Am Wochenende frühstücke ich mit meiner Familie. Wir essen dann zusammen.",
       "questions": [
         {
           "question": "Was isst die Frau zum Frühstück?",
-          "options": ["Brot", "Suppe", "Salat"],
-          "answer": 0
+          "options": ["Suppe", "Brot", "Salat"],
+          "answer": 1
         },
         {
           "question": "Was trinkt sie?",
-          "options": ["Kaffee mit Milch", "Tee", "Saft"],
-          "answer": 0
+          "options": ["Tee", "Saft", "Kaffee mit Milch"],
+          "answer": 2
         },
         {
           "question": "Was isst sie auch manchmal?",
@@ -28,12 +28,12 @@
     {
       "id": "monolog_2",
       "title": "Mittagessen",
-      "text": "Hallo! Ich bin Maria. Ich esse gern Suppe zum Mittagessen. Ich mag auch Nudeln mit Tomatensauce. Mein Bruder isst gern Fleisch mit Kartoffeln. Das Essen ist immer lecker.",
+      "text": "Hallo! Ich bin Clara. Ich esse gern Suppe zum Mittagessen. Ich mag auch Nudeln mit Tomatensauce. Mein Bruder heißt Paul. Er isst gern Fleisch mit Kartoffeln. Das Essen ist immer lecker.",
       "questions": [
         {
           "question": "Was isst die Frau gern zum Mittagessen?",
-          "options": ["Suppe", "Salat", "Brot"],
-          "answer": 0
+          "options": ["Salat", "Brot", "Suppe"],
+          "answer": 2
         },
         {
           "question": "Was mag sie auch?",
@@ -42,25 +42,25 @@
         },
         {
           "question": "Was isst der Bruder gern?",
-          "options": ["Fleisch mit Kartoffeln", "Nudeln", "Suppe"],
-          "answer": 0
+          "options": ["Nudeln", "Fleisch mit Kartoffeln", "Suppe"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_3",
-      "title": "Ich mag Obst",
-      "text": "Guten Morgen! Ich bin Julia. Ich esse gern Obst. Ich mag Äpfel und Bananen sehr. Ich esse auch Orangen. Obst ist gesund und lecker. Ich kaufe Obst auf dem Markt.",
+      "title": "Meine Freundin mag Obst",
+      "text": "Guten Morgen! Ich bin Lena. Meine Freundin Julia isst gern Obst. Sie mag Äpfel und Bananen sehr. Sie isst auch Orangen. Obst ist gesund und lecker. Sie kauft Obst auf dem Markt.",
       "questions": [
         {
-          "question": "Was isst die Frau gern?",
-          "options": ["Obst", "Gemüse", "Fleisch"],
-          "answer": 0
+          "question": "Was isst Julia gern?",
+          "options": ["Gemüse", "Obst", "Fleisch"],
+          "answer": 1
         },
         {
           "question": "Welches Obst mag sie?",
-          "options": ["Äpfel und Bananen", "Nur Äpfel", "Nur Bananen"],
-          "answer": 0
+          "options": ["Nur Äpfel", "Nur Bananen", "Äpfel und Bananen"],
+          "answer": 2
         },
         {
           "question": "Wo kauft sie Obst?",

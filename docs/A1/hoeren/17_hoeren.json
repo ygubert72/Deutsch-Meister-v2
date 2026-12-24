@@ -6,17 +6,17 @@
     {
       "id": "monolog_1",
       "title": "Ein Brief",
-      "text": "Guten Tag! Ich bin Anna. Ich schreibe einen Brief an meine Freundin. Ich schreibe: 'Liebe Maria'. Ich schreibe über meine Familie und meine Arbeit. Am Ende schreibe ich 'Viele Grüße'.",
+      "text": "Guten Tag! Ich bin Laura. Ich schreibe einen Brief an meine Freundin. Ich schreibe: 'Liebe Maria'. Ich schreibe über meine Familie und meine Arbeit. Am Ende schreibe ich 'Viele Grüße'.",
       "questions": [
         {
           "question": "An wen schreibt die Frau einen Brief?",
-          "options": ["An ihre Freundin", "An ihre Mutter", "An ihren Bruder"],
-          "answer": 0
+          "options": ["An ihre Mutter", "An ihre Freundin", "An ihren Bruder"],
+          "answer": 1
         },
         {
           "question": "Was schreibt sie in den Brief?",
-          "options": ["Über ihre Familie und Arbeit", "Über ihre Reise", "Über ihr Hobby"],
-          "answer": 0
+          "options": ["Über ihre Reise", "Über ihr Hobby", "Über ihre Familie und Arbeit"],
+          "answer": 2
         },
         {
           "question": "Was schreibt sie am Ende?",
@@ -27,13 +27,13 @@
     },
     {
       "id": "monolog_2",
-      "title": "Eine E-Mail",
-      "text": "Hallo! Ich bin Maria. Ich schreibe oft E-Mails. Ich schreibe: 'Lieber Tom' am Anfang. Ich schreibe über meinen neuen Job. Am Ende schreibe ich 'Liebe Grüße'.",
+      "title": "Meine Freundin schreibt eine E-Mail",
+      "text": "Hallo! Ich bin Sophie. Meine Freundin Clara schreibt oft E-Mails. Sie schreibt: 'Lieber Tom' am Anfang. Sie schreibt über ihren neuen Job. Am Ende schreibt sie 'Liebe Grüße'.",
       "questions": [
         {
-          "question": "Was macht die Frau oft?",
-          "options": ["Sie schreibt E-Mails", "Sie liest Briefe", "Sie telefoniert"],
-          "answer": 0
+          "question": "Was macht Clara oft?",
+          "options": ["Sie liest Briefe", "Sie telefoniert", "Sie schreibt E-Mails"],
+          "answer": 2
         },
         {
           "question": "Was schreibt sie in der E-Mail?",
@@ -42,30 +42,30 @@
         },
         {
           "question": "Was schreibt sie am Ende?",
-          "options": ["Liebe Grüße", "Viele Grüße", "Tschüss"],
-          "answer": 0
+          "options": ["Viele Grüße", "Liebe Grüße", "Tschüss"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_3",
-      "title": "Ein Formular",
-      "text": "Guten Morgen! Ich bin Julia. Ich möchte einen Deutschkurs machen. Ich fülle ein Formular aus: Vorname, Nachname, Adresse, Telefonnummer. Ich unterschreibe das Formular.",
+      "title": "Mein Bruder füllt ein Formular aus",
+      "text": "Guten Morgen! Ich bin Emma. Mein Bruder heißt Max. Er möchte einen Deutschkurs machen. Er füllt ein Formular aus: Vorname, Nachname, Adresse, Telefonnummer. Er unterschreibt das Formular.",
       "questions": [
         {
-          "question": "Was möchte die Frau machen?",
+          "question": "Was möchte Max machen?",
           "options": ["Einen Deutschkurs", "Einen Englischkurs", "Einen Französischkurs"],
           "answer": 0
         },
         {
-          "question": "Was schreibt sie im Formular?",
-          "options": ["Vorname, Nachname, Adresse, Telefonnummer", "Nur Name und Adresse", "Name, Beruf und Hobby"],
-          "answer": 0
+          "question": "Was schreibt er im Formular?",
+          "options": ["Nur Name und Adresse", "Name, Beruf und Hobby", "Vorname, Nachname, Adresse, Telefonnummer"],
+          "answer": 2
         },
         {
-          "question": "Was unterschreibt sie?",
-          "options": ["Das Formular", "Den Brief", "Die E-Mail"],
-          "answer": 0
+          "question": "Was unterschreibt er?",
+          "options": ["Den Brief", "Das Formular", "Die E-Mail"],
+          "answer": 1
         }
       ]
     }

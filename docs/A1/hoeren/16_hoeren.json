@@ -6,17 +6,17 @@
     {
       "id": "monolog_1",
       "title": "Mein Arbeitstag",
-      "text": "Guten Tag! Ich bin Anna. Ich muss jeden Tag um 7 Uhr aufstehen. Ich kann gut Deutsch sprechen. Ich will mehr lernen. Ich möchte eine gute Arbeit machen.",
+      "text": "Guten Tag! Ich bin Clara. Ich muss jeden Tag um 7 Uhr aufstehen. Ich kann gut Deutsch sprechen. Ich will mehr lernen. Ich möchte eine gute Arbeit machen.",
       "questions": [
         {
           "question": "Was muss die Frau jeden Tag machen?",
-          "options": ["Um 7 Uhr aufstehen", "Um 8 Uhr aufstehen", "Um 6 Uhr aufstehen"],
-          "answer": 0
+          "options": ["Um 8 Uhr aufstehen", "Um 6 Uhr aufstehen", "Um 7 Uhr aufstehen"],
+          "answer": 2
         },
         {
           "question": "Welche Sprache kann sie gut sprechen?",
-          "options": ["Deutsch", "Englisch", "Französisch"],
-          "answer": 0
+          "options": ["Englisch", "Deutsch", "Französisch"],
+          "answer": 1
         },
         {
           "question": "Was will sie machen?",
@@ -27,45 +27,45 @@
     },
     {
       "id": "monolog_2",
-      "title": "Mein Beruf",
-      "text": "Hallo! Ich bin Maria. Ich kann gut mit Menschen arbeiten. Ich will mich weiterbilden. Ich möchte einen neuen Job finden. Ich muss mich bewerben.",
+      "title": "Meine Freundin sucht einen Job",
+      "text": "Hallo! Ich bin Lena. Meine Freundin Julia kann gut mit Menschen arbeiten. Sie will sich weiterbilden. Sie möchte einen neuen Job finden. Sie muss sich bewerben.",
       "questions": [
         {
-          "question": "Was kann die Frau gut?",
+          "question": "Was kann Julia gut?",
           "options": ["Mit Menschen arbeiten", "Kochen", "Malerei"],
           "answer": 0
         },
         {
           "question": "Was will sie machen?",
-          "options": ["Sich weiterbilden", "In Rente gehen", "In eine andere Stadt ziehen"],
-          "answer": 0
+          "options": ["In Rente gehen", "In eine andere Stadt ziehen", "Sich weiterbilden"],
+          "answer": 2
         },
         {
           "question": "Was möchte sie?",
-          "options": ["Einen neuen Job finden", "Reisen", "Studieren"],
-          "answer": 0
+          "options": ["Reisen", "Einen neuen Job finden", "Studieren"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_3",
-      "title": "Meine Pläne",
-      "text": "Guten Morgen! Ich bin Julia. Ich will Ärztin werden. Ich muss Medizin studieren. Ich kann gut mit Menschen umgehen. Ich will in einer großen Klinik arbeiten.",
+      "title": "Die Pläne meines Bruders",
+      "text": "Guten Morgen! Ich bin Nina. Mein Bruder heißt Max. Er will Arzt werden. Er muss Medizin studieren. Er kann gut mit Menschen umgehen. Er will in einer großen Klinik arbeiten.",
       "questions": [
         {
-          "question": "Was will die Frau werden?",
-          "options": ["Ärztin", "Lehrerin", "Anwältin"],
-          "answer": 0
+          "question": "Was will Max werden?",
+          "options": ["Lehrer", "Arzt", "Anwalt"],
+          "answer": 1
         },
         {
-          "question": "Was muss sie für ihren Beruf tun?",
+          "question": "Was muss er für seinen Beruf tun?",
           "options": ["Medizin studieren", "Eine Lehre machen", "Praktikum machen"],
           "answer": 0
         },
         {
-          "question": "Wo will sie arbeiten?",
-          "options": ["In einer großen Klinik", "In einer kleinen Praxis", "In einem Krankenhaus"],
-          "answer": 0
+          "question": "Wo will er arbeiten?",
+          "options": ["In einer kleinen Praxis", "In einem Krankenhaus", "In einer großen Klinik"],
+          "answer": 2
         }
       ]
     }

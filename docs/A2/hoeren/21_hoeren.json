@@ -6,17 +6,17 @@
     {
       "id": "monolog_1",
       "title": "Meine Reise nach Berlin",
-      "text": "Hallo! Ich bin Laura. Ich bin nach Berlin gefahren, weil ich meine Freundin besuchen wollte. Ich bin mit dem Zug gefahren. Wir sind in ein Restaurant gegangen. Es war ein schöner Tag.",
+      "text": "Hallo! Ich bin Sophie. Ich bin nach Berlin gefahren, weil ich meine Freundin besuchen wollte. Ich bin mit dem Zug gefahren. Wir sind in ein Restaurant gegangen. Es war ein schöner Tag.",
       "questions": [
         {
           "question": "Warum ist die Frau nach Berlin gefahren?",
-          "options": ["Weil sie ihre Freundin besuchen wollte", "Weil sie arbeiten musste", "Weil sie Urlaub machte"],
-          "answer": 0
+          "options": ["Weil sie arbeiten musste", "Weil sie ihre Freundin besuchen wollte", "Weil sie Urlaub machte"],
+          "answer": 1
         },
         {
           "question": "Womit ist sie gefahren?",
-          "options": ["Mit dem Zug", "Mit dem Auto", "Mit dem Flugzeug"],
-          "answer": 0
+          "options": ["Mit dem Auto", "Mit dem Flugzeug", "Mit dem Zug"],
+          "answer": 2
         },
         {
           "question": "Wohin sind sie gegangen?",
@@ -27,13 +27,13 @@
     },
     {
       "id": "monolog_2",
-      "title": "Mein Umzug",
-      "text": "Grüß dich! Ich bin Lisa. Ich bin umgezogen, weil ich eine neue Wohnung gefunden habe. Ich bin von Berlin nach München gezogen. Meine Freundin hat mir geholfen. Wir sind mit dem Auto gefahren. Jetzt wohne ich in München.",
+      "title": "Meine Freundin ist umgezogen",
+      "text": "Grüß dich! Ich bin Clara. Meine Freundin Julia ist umgezogen, weil sie eine neue Wohnung gefunden hat. Sie ist von Berlin nach München gezogen. Ihre Freundin hat ihr geholfen. Sie sind mit dem Auto gefahren. Jetzt wohnt Julia in München.",
       "questions": [
         {
-          "question": "Warum ist die Frau umgezogen?",
-          "options": ["Weil sie eine neue Wohnung gefunden hat", "Weil sie Arbeit gefunden hat", "Weil sie keine Freunde hatte"],
-          "answer": 0
+          "question": "Warum ist Julia umgezogen?",
+          "options": ["Weil sie Arbeit gefunden hat", "Weil sie keine Freunde hatte", "Weil sie eine neue Wohnung gefunden hat"],
+          "answer": 2
         },
         {
           "question": "Wer hat ihr geholfen?",
@@ -42,30 +42,30 @@
         },
         {
           "question": "Womit sind sie gefahren?",
-          "options": ["Mit dem Auto", "Mit dem Zug", "Mit dem Flugzeug"],
-          "answer": 0
+          "options": ["Mit dem Zug", "Mit dem Auto", "Mit dem Flugzeug"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_3",
-      "title": "Mein Ausflug",
-      "text": "Guten Tag! Ich bin Emma. Ich bin in die Berge gefahren, weil ich die Natur liebe. Ich bin mit meinen Freunden gewandert. Wir sind auf den Gipfel gestiegen. Die Aussicht war wunderschön. Wir sind am Abend nach Hause gekommen.",
+      "title": "Mein Bruder im Gebirge",
+      "text": "Guten Tag! Ich bin Nina. Mein Bruder heißt Max. Er ist in die Berge gefahren, weil er die Natur liebt. Er ist mit seinen Freunden gewandert. Sie sind auf den Gipfel gestiegen. Die Aussicht war wunderschön. Sie sind am Abend nach Hause gekommen.",
       "questions": [
         {
-          "question": "Warum ist die Frau in die Berge gefahren?",
-          "options": ["Weil sie die Natur liebt", "Weil sie arbeiten musste", "Weil sie Urlaub machte"],
+          "question": "Warum ist Max in die Berge gefahren?",
+          "options": ["Weil er die Natur liebt", "Weil er arbeiten musste", "Weil er Urlaub machte"],
           "answer": 0
         },
         {
-          "question": "Mit wem ist sie gewandert?",
-          "options": ["Mit ihren Freunden", "Mit ihrer Familie", "Alleine"],
-          "answer": 0
+          "question": "Mit wem ist er gewandert?",
+          "options": ["Mit seiner Familie", "Alleine", "Mit seinen Freunden"],
+          "answer": 2
         },
         {
           "question": "Wie war die Aussicht?",
-          "options": ["Wunderschön", "Schlecht", "Nicht gut"],
-          "answer": 0
+          "options": ["Schlecht", "Wunderschön", "Nicht gut"],
+          "answer": 1
         }
       ]
     }

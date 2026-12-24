@@ -6,12 +6,12 @@
     {
       "id": "monolog_1",
       "title": "Meine Wohnung",
-      "text": "Guten Tag! Ich bin Anna. Ich wohne in einer Wohnung in Berlin. Meine Wohnung hat drei Zimmer: ein Wohnzimmer, ein Schlafzimmer und eine Küche. Die Küche ist klein, aber schön.",
+      "text": "Guten Tag! Ich bin Lena. Ich wohne in einer kleinen Wohnung in Berlin. Meine Wohnung hat drei Zimmer: ein Wohnzimmer, ein Schlafzimmer und eine Küche. Die Küche ist klein, aber gemütlich. Ich koche dort jeden Abend.",
       "questions": [
         {
           "question": "Wo wohnt die Frau?",
-          "options": ["In einer Wohnung", "In einem Haus", "In einem Hotel"],
-          "answer": 0
+          "options": ["In einem Haus", "In einem Hotel", "In einer Wohnung"],
+          "answer": 2
         },
         {
           "question": "Wie viele Zimmer hat die Wohnung?",
@@ -19,53 +19,53 @@
           "answer": 1
         },
         {
-          "question": "Wie ist die Küche?",
-          "options": ["Klein, aber schön", "Groß und schön", "Groß, aber alt"],
-          "answer": 0
+          "question": "Was macht sie in der Küche?",
+          "options": ["Sie schläft", "Sie kocht", "Sie liest"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_2",
-      "title": "Im Wohnzimmer",
-      "text": "Hallo! Ich bin Maria. Im Wohnzimmer gibt es ein Sofa, einen Tisch und einen Fernseher. Das Sofa ist bequem. Der Tisch ist aus Holz. Das Wohnzimmer ist mein Lieblingszimmer.",
+      "title": "Das Zimmer meines Bruders",
+      "text": "Hallo! Ich bin Sophie. Mein Bruder heißt Paul. Sein Zimmer ist klein und dunkel. In seinem Zimmer gibt es ein Bett, einen Schreibtisch und einen Stuhl. Er hat auch viele Bücher. Sein Zimmer ist immer unordentlich.",
       "questions": [
         {
-          "question": "Was gibt es im Wohnzimmer?",
-          "options": ["Ein Sofa, einen Tisch und einen Fernseher", "Ein Bett und einen Schrank", "Nur einen Fernseher"],
+          "question": "Wie ist das Zimmer von Paul?",
+          "options": ["Groß und hell", "Klein und dunkel", "Groß und dunkel"],
+          "answer": 1
+        },
+        {
+          "question": "Was gibt es in seinem Zimmer?",
+          "options": ["Ein Bett, einen Schreibtisch und einen Stuhl", "Ein Sofa und einen Fernseher", "Nur ein Bett"],
           "answer": 0
         },
         {
-          "question": "Wie ist das Sofa?",
-          "options": ["Es ist bequem", "Es ist hart", "Es ist alt"],
-          "answer": 0
-        },
-        {
-          "question": "Was ist das Lieblingszimmer?",
-          "options": ["Das Wohnzimmer", "Das Schlafzimmer", "Die Küche"],
-          "answer": 0
+          "question": "Wie ist sein Zimmer?",
+          "options": ["Immer sauber", "Sehr ordentlich", "Immer unordentlich"],
+          "answer": 2
         }
       ]
     },
     {
       "id": "monolog_3",
-      "title": "Mein Schlafzimmer",
-      "text": "Guten Morgen! Ich bin Julia. Mein Schlafzimmer ist nicht groß. Es gibt ein Bett, einen Schrank und einen Spiegel. Das Bett ist neu. Ich schlafe gern in meinem Schlafzimmer.",
+      "title": "Meine Küche",
+      "text": "Guten Morgen! Ich bin Nina. Meine Küche ist mein Lieblingszimmer. Sie ist nicht groß, aber sehr hell. Es gibt einen Tisch und vier Stühle. Am Morgen trinke ich hier Kaffee und lese die Zeitung.",
       "questions": [
         {
-          "question": "Wie ist das Schlafzimmer?",
-          "options": ["Es ist groß", "Es ist nicht groß", "Es ist sehr klein"],
+          "question": "Welches Zimmer mag die Frau am liebsten?",
+          "options": ["Die Küche", "Das Schlafzimmer", "Das Wohnzimmer"],
+          "answer": 0
+        },
+        {
+          "question": "Wie ist die Küche?",
+          "options": ["Groß und dunkel", "Klein und dunkel", "Nicht groß, aber sehr hell"],
+          "answer": 2
+        },
+        {
+          "question": "Was macht sie am Morgen in der Küche?",
+          "options": ["Sie kocht das Abendessen", "Sie trinkt Kaffee und liest die Zeitung", "Sie schläft"],
           "answer": 1
-        },
-        {
-          "question": "Was gibt es im Schlafzimmer?",
-          "options": ["Ein Bett, einen Schrank und einen Spiegel", "Nur ein Bett", "Ein Bett und ein Sofa"],
-          "answer": 0
-        },
-        {
-          "question": "Wie ist das Bett?",
-          "options": ["Es ist neu", "Es ist alt", "Es ist kaputt"],
-          "answer": 0
         }
       ]
     }

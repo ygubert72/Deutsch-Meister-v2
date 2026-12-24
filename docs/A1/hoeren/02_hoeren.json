@@ -6,33 +6,65 @@
     {
       "id": "monolog_1",
       "title": "Begrüßung",
-      "text": "Guten Morgen! Ich bin Anna. Am Morgen sage ich 'Guten Morgen'. Am Tag sage ich 'Guten Tag'.",
+      "text": "Guten Morgen! Ich bin Anna. Am Morgen sage ich 'Guten Morgen'. Am Tag sage ich 'Guten Tag'. Am Abend sage ich 'Guten Abend'.",
       "questions": [
         {
           "question": "Was sagt Anna am Morgen?",
-          "options": ["Guten Morgen", "Guten Tag", "Guten Abend"],
-          "answer": 0
+          "options": ["Guten Tag", "Guten Morgen", "Guten Abend"],
+          "answer": 1
         },
         {
           "question": "Was sagt sie am Tag?",
+          "options": ["Guten Abend", "Guten Morgen", "Guten Tag"],
+          "answer": 2
+        },
+        {
+          "question": "Was sagt sie am Abend?",
           "options": ["Guten Abend", "Guten Tag", "Guten Morgen"],
-          "answer": 1
+          "answer": 0
         }
       ]
     },
     {
       "id": "monolog_2",
       "title": "Verabschiedung",
-      "text": "Hallo! Ich bin Maria. Ich sage 'Tschüss' zu Freunden. Ich sage 'Auf Wiedersehen' zu Lehrern.",
+      "text": "Hallo! Ich bin Maria. Ich sage 'Tschüss' zu Freunden. Ich sage 'Auf Wiedersehen' zu Lehrern. Ich sage 'Bis bald' zu meiner Familie.",
       "questions": [
         {
           "question": "Was sagt Maria zu Freunden?",
-          "options": ["Hallo", "Tschüss", "Auf Wiedersehen"],
+          "options": ["Auf Wiedersehen", "Tschüss", "Bis bald"],
           "answer": 1
         },
         {
           "question": "Was sagt sie zu Lehrern?",
-          "options": ["Tschüss", "Auf Wiedersehen", "Guten Tag"],
+          "options": ["Tschüss", "Bis bald", "Auf Wiedersehen"],
+          "answer": 2
+        },
+        {
+          "question": "Was sagt sie zu ihrer Familie?",
+          "options": ["Bis bald", "Tschüss", "Auf Wiedersehen"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "monolog_3",
+      "title": "Ein Gespräch",
+      "text": "Guten Tag! Ich bin Julia. Ich treffe meine Freundin. Ich sage 'Hallo'. Sie sagt 'Guten Tag'. Wir sagen 'Bis später'.",
+      "questions": [
+        {
+          "question": "Was sagt Julia zu ihrer Freundin?",
+          "options": ["Guten Tag", "Hallo", "Bis später"],
+          "answer": 1
+        },
+        {
+          "question": "Was sagt die Freundin?",
+          "options": ["Guten Tag", "Hallo", "Tschüss"],
+          "answer": 0
+        },
+        {
+          "question": "Was sagen sie am Ende?",
+          "options": ["Auf Wiedersehen", "Bis später", "Gute Nacht"],
           "answer": 1
         }
       ]

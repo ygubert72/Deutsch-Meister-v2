@@ -6,17 +6,17 @@
     {
       "id": "monolog_1",
       "title": "Im Café",
-      "text": "Guten Tag! Ich bin Anna. Ich gehe gern ins Café. Ich bestelle einen Kaffee und einen Kuchen. Ich sitze am Tisch und lese eine Zeitung. Das Café ist gemütlich.",
+      "text": "Guten Tag! Ich bin Laura. Ich gehe gern ins Café. Ich bestelle einen Kaffee und einen Kuchen. Ich sitze am Tisch und lese eine Zeitung. Das Café ist gemütlich. Ich komme oft hierher.",
       "questions": [
         {
           "question": "Was bestellt die Frau im Café?",
-          "options": ["Einen Kaffee und einen Kuchen", "Einen Tee und ein Brötchen", "Einen Saft und eine Pizza"],
-          "answer": 0
+          "options": ["Einen Tee und ein Brötchen", "Einen Saft und eine Pizza", "Einen Kaffee und einen Kuchen"],
+          "answer": 2
         },
         {
           "question": "Was macht sie im Café?",
           "options": ["Sie liest eine Zeitung", "Sie arbeitet", "Sie trifft Freunde"],
-          "answer": 0
+          "answer": 1
         },
         {
           "question": "Wie ist das Café?",
@@ -27,45 +27,45 @@
     },
     {
       "id": "monolog_2",
-      "title": "Im Restaurant",
-      "text": "Hallo! Ich bin Maria. Ich gehe heute ins Restaurant. Ich hätte gern eine Pizza. Ich bestelle auch einen Salat. Ich trinke ein Glas Wasser. Zum Nachtisch esse ich ein Eis.",
+      "title": "Meine Freundin im Restaurant",
+      "text": "Hallo! Ich bin Sophie. Meine Freundin Clara geht heute ins Restaurant. Sie hätte gern eine Pizza. Sie bestellt auch einen Salat. Sie trinkt ein Glas Wasser. Zum Nachtisch isst sie ein Eis.",
       "questions": [
         {
-          "question": "Was hätte die Frau gern?",
+          "question": "Was hätte Clara gern?",
           "options": ["Eine Pizza", "Eine Suppe", "Einen Salat"],
           "answer": 0
         },
         {
           "question": "Was trinkt sie?",
-          "options": ["Ein Glas Wasser", "Ein Glas Wein", "Eine Tasse Kaffee"],
-          "answer": 0
+          "options": ["Ein Glas Wein", "Eine Tasse Kaffee", "Ein Glas Wasser"],
+          "answer": 2
         },
         {
           "question": "Was isst sie zum Nachtisch?",
-          "options": ["Ein Eis", "Einen Kuchen", "Ein Stück Schokolade"],
-          "answer": 0
+          "options": ["Einen Kuchen", "Ein Eis", "Ein Stück Schokolade"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_3",
-      "title": "Die Rechnung",
-      "text": "Guten Morgen! Ich bin Julia. Ich esse im Restaurant. Ich bestelle ein Steak mit Pommes. Ich trinke ein Bier. Nach dem Essen sage ich: 'Die Rechnung, bitte.' Ich bezahle mit Karte.",
+      "title": "Mein Bruder bezahlt",
+      "text": "Guten Morgen! Ich bin Emma. Mein Bruder heißt Max. Er isst im Restaurant. Er bestellt ein Steak mit Pommes. Er trinkt ein Bier. Nach dem Essen sagt er: 'Die Rechnung, bitte.' Er bezahlt mit Karte.",
       "questions": [
         {
-          "question": "Was bestellt die Frau?",
-          "options": ["Ein Steak mit Pommes", "Einen Fisch", "Eine Pizza"],
-          "answer": 0
+          "question": "Was bestellt Max?",
+          "options": ["Einen Fisch", "Ein Steak mit Pommes", "Eine Pizza"],
+          "answer": 1
         },
         {
-          "question": "Was sagt sie nach dem Essen?",
+          "question": "Was sagt er nach dem Essen?",
           "options": ["Die Rechnung, bitte", "Ich hätte gern einen Kaffee", "Alles ist gut"],
           "answer": 0
         },
         {
-          "question": "Wie bezahlt sie?",
-          "options": ["Mit Karte", "Mit Bargeld", "Mit Scheck"],
-          "answer": 0
+          "question": "Wie bezahlt er?",
+          "options": ["Mit Bargeld", "Mit Scheck", "Mit Karte"],
+          "answer": 2
         }
       ]
     }

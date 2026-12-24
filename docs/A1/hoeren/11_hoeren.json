@@ -6,12 +6,12 @@
     {
       "id": "monolog_1",
       "title": "Ich räume auf",
-      "text": "Guten Tag! Ich bin Anna. Heute räume ich mein Zimmer auf. Ich lege das Buch auf den Tisch. Ich stelle die Lampe neben das Bett. Ich hänge das Bild an die Wand.",
+      "text": "Guten Tag! Ich bin Sophie. Heute räume ich mein Zimmer auf. Ich lege das Buch auf den Tisch. Ich stelle die Lampe neben das Bett. Ich hänge das Bild an die Wand. Danach ist mein Zimmer schön.",
       "questions": [
         {
           "question": "Wo legt die Frau das Buch hin?",
-          "options": ["Auf den Tisch", "Auf das Bett", "Auf den Stuhl"],
-          "answer": 0
+          "options": ["Auf das Bett", "Auf den Stuhl", "Auf den Tisch"],
+          "answer": 2
         },
         {
           "question": "Wo stellt sie die Lampe hin?",
@@ -20,28 +20,28 @@
         },
         {
           "question": "Wo hängt sie das Bild hin?",
-          "options": ["An die Wand", "An die Tür", "An den Schrank"],
-          "answer": 0
+          "options": ["An die Tür", "An die Wand", "An den Schrank"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_2",
-      "title": "Ich gehe einkaufen",
-      "text": "Hallo! Ich bin Maria. Ich gehe in den Supermarkt. Ich stelle den Einkaufswagen neben die Kasse. Ich lege das Brot in den Einkaufswagen. Ich stelle die Milch in den Kühlschrank.",
+      "title": "Mein Bruder geht einkaufen",
+      "text": "Hallo! Ich bin Laura. Mein Bruder heißt Felix. Er geht in den Supermarkt. Er stellt den Einkaufswagen neben die Kasse. Er legt das Brot in den Einkaufswagen. Dann stellt er die Milch in den Kühlschrank.",
       "questions": [
         {
-          "question": "Wohin geht die Frau?",
-          "options": ["In den Supermarkt", "In die Schule", "In das Kino"],
-          "answer": 0
+          "question": "Wohin geht Felix?",
+          "options": ["In die Schule", "In den Supermarkt", "In das Kino"],
+          "answer": 1
         },
         {
-          "question": "Wo stellt sie den Einkaufswagen hin?",
-          "options": ["Neben die Kasse", "Vor die Kasse", "Hinter die Kasse"],
-          "answer": 0
+          "question": "Wo stellt er den Einkaufswagen hin?",
+          "options": ["Vor die Kasse", "Hinter die Kasse", "Neben die Kasse"],
+          "answer": 2
         },
         {
-          "question": "Wohin legt sie das Brot?",
+          "question": "Wohin legt er das Brot?",
           "options": ["In den Einkaufswagen", "In den Korb", "In den Kühlschrank"],
           "answer": 0
         }
@@ -49,23 +49,23 @@
     },
     {
       "id": "monolog_3",
-      "title": "Ich fahre nach Berlin",
-      "text": "Guten Morgen! Ich bin Julia. Ich fahre nach Berlin. Ich gehe in den Bahnhof. Ich setze mich auf einen Stuhl. Ich lege meine Tasche auf den Boden. Dann steige ich in den Zug.",
+      "title": "Meine Freundin fährt nach Berlin",
+      "text": "Guten Morgen! Ich bin Emma. Meine Freundin Clara fährt nach Berlin. Sie geht in den Bahnhof. Sie setzt sich auf einen Stuhl. Sie legt ihre Tasche auf den Boden. Dann steigt sie in den Zug.",
       "questions": [
         {
-          "question": "Wohin fährt die Frau?",
+          "question": "Wohin fährt Clara?",
           "options": ["Nach Berlin", "Nach München", "Nach Hamburg"],
           "answer": 0
         },
         {
           "question": "Wohin geht sie zuerst?",
-          "options": ["In den Bahnhof", "In das Kino", "In die Schule"],
-          "answer": 0
+          "options": ["In das Kino", "In die Schule", "In den Bahnhof"],
+          "answer": 2
         },
         {
           "question": "Wohin steigt sie dann?",
-          "options": ["In den Zug", "In den Bus", "In das Auto"],
-          "answer": 0
+          "options": ["In den Bus", "In den Zug", "In das Auto"],
+          "answer": 1
         }
       ]
     }

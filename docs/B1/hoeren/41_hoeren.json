@@ -6,96 +6,81 @@
     {
       "id": "monolog_1",
       "title": "Meine Zukunftspläne",
-      "text": "Guten Tag! Ich bin Anna. Wenn ich genug Geld habe, werde ich eine Weltreise machen. Wenn ich in Asien bin, werde ich die Tempel besuchen. Wenn ich nach Australien komme, werde ich am Strand liegen. Wenn ich zurückkomme, werde ich ein Buch darüber schreiben. Das ist mein großer Traum.",
+      "text": "Guten Tag! Ich bin Clara. Wenn ich genug Geld habe, werde ich eine Weltreise machen. Wenn ich in Asien bin, werde ich die Tempel besuchen. Wenn ich nach Australien komme, werde ich am Strand liegen. Wenn ich zurückkomme, werde ich ein Buch darüber schreiben. Das ist mein großer Traum.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
+          "question": "Was wird Clara machen, wenn sie genug Geld hat?",
+          "options": ["Ein Haus kaufen", "Eine Weltreise machen", "Ein Auto kaufen", "Ein Studium beginnen"],
+          "answer": 1
+        },
+        {
+          "question": "Was wird sie in Asien machen?",
+          "options": ["Am Strand liegen", "Arbeiten", "Die Tempel besuchen", "Die Berge besteigen"],
+          "answer": 2
+        },
+        {
+          "question": "Was wird sie machen, wenn sie nach Australien kommt?",
+          "options": ["Am Strand liegen", "Die Tempel besuchen", "Ein Buch schreiben", "Arbeiten"],
           "answer": 0
         },
         {
-          "question": "Was wird Anna machen, wenn sie genug Geld hat?",
-          "options": ["Eine Weltreise machen", "Ein Haus kaufen", "Ein Auto kaufen"],
-          "answer": 0
-        },
-        {
-          "question": "Was wird Anna in Asien machen?",
-          "options": ["Die Tempel besuchen", "Am Strand liegen", "Arbeiten"],
-          "answer": 0
-        },
-        {
-          "question": "Was wird Anna machen, wenn sie in Australien ist?",
-          "options": ["Am Strand liegen", "Die Berge besteigen", "Die Stadt besichtigen"],
-          "answer": 0
-        },
-        {
-          "question": "Was wird Anna nach der Reise machen?",
-          "options": ["Ein Buch schreiben", "Weiterreisen", "Arbeiten"],
-          "answer": 0
+          "question": "Was wird sie nach der Reise machen?",
+          "options": ["Weiterreisen", "Arbeiten", "Ein Buch schreiben", "Ein Haus kaufen"],
+          "answer": 2
         }
       ]
     },
     {
       "id": "monolog_2",
-      "title": "Berufliche Perspektiven",
-      "text": "Hallo zusammen! Ich bin Maria. Wenn ich meine Weiterbildung abschließe, werde ich eine bessere Stelle bekommen. Wenn ich die Prüfung bestehe, werde ich mehr Verantwortung haben. Wenn ich genug Erfahrung habe, werde ich mich selbstständig machen. Das ist mein langfristiger Plan.",
+      "title": "Meine Freundin und ihre beruflichen Perspektiven",
+      "text": "Hallo zusammen! Ich bin Lena. Meine Freundin Julia sagt: Wenn sie ihre Weiterbildung abschließt, wird sie eine bessere Stelle bekommen. Wenn sie die Prüfung besteht, wird sie mehr Verantwortung haben. Wenn sie genug Erfahrung hat, wird sie sich selbstständig machen. Das ist ihr langfristiger Plan.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 1
+          "question": "Was wird Julia machen, wenn sie ihre Weiterbildung abschließt?",
+          "options": ["Reisen", "Aufhören zu arbeiten", "Eine bessere Stelle bekommen", "Umziehen"],
+          "answer": 2
         },
         {
-          "question": "Was wird Maria machen, wenn sie ihre Weiterbildung abschließt?",
-          "options": ["Eine bessere Stelle bekommen", "Reisen", "Aufhören zu arbeiten"],
+          "question": "Was wird passieren, wenn sie die Prüfung besteht?",
+          "options": ["Sie wird mehr Verantwortung haben", "Sie wird weniger arbeiten", "Sie wird kündigen", "Sie wird sich selbstständig machen"],
           "answer": 0
         },
         {
-          "question": "Was wird passieren, wenn Maria die Prüfung besteht?",
-          "options": ["Sie wird mehr Verantwortung haben", "Sie wird weniger arbeiten", "Sie wird kündigen"],
-          "answer": 0
+          "question": "Was wird sie machen, wenn sie genug Erfahrung hat?",
+          "options": ["In Rente gehen", "Umziehen", "Sich selbstständig machen", "Eine Weltreise machen"],
+          "answer": 2
         },
         {
-          "question": "Was wird Maria machen, wenn sie genug Erfahrung hat?",
-          "options": ["Sich selbstständig machen", "In Rente gehen", "Umziehen"],
-          "answer": 0
-        },
-        {
-          "question": "Wann wird Maria sich selbstständig machen?",
-          "options": ["In fünf Jahren", "In einem Jahr", "In zehn Jahren"],
+          "question": "Was ist ihr langfristiger Plan?",
+          "options": ["Sich selbstständig machen", "In Rente gehen", "Studieren", "Reisen"],
           "answer": 0
         }
       ]
     },
     {
       "id": "monolog_3",
-      "title": "Wenn das Wetter schön ist...",
-      "text": "Schön, dass ihr zuhört! Ich bin Julia. Wenn das Wetter am Wochenende schön ist, werde ich einen Ausflug machen. Ich werde mit dem Fahrrad in den Wald fahren. Wenn es regnet, werde ich zu Hause bleiben. Dann werde ich ein Buch lesen oder einen Film sehen. Wenn meine Freundin Zeit hat, werde ich sie einladen.",
+      "title": "Mein Bruder und das Wetter",
+      "text": "Schön, dass ihr zuhört! Ich bin Nina. Mein Bruder heißt Max. Wenn das Wetter am Wochenende schön ist, wird er einen Ausflug machen. Er wird mit dem Fahrrad in den Wald fahren. Wenn es regnet, wird er zu Hause bleiben. Dann wird er ein Buch lesen oder einen Film sehen. Wenn seine Freundin Zeit hat, wird er sie einladen.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
+          "question": "Was wird Max machen, wenn das Wetter schön ist?",
+          "options": ["Zu Hause bleiben", "Arbeiten", "Einen Ausflug machen", "Schlafen"],
           "answer": 2
         },
         {
-          "question": "Was wird Julia machen, wenn das Wetter schön ist?",
-          "options": ["Einen Ausflug machen", "Zu Hause bleiben", "Arbeiten"],
+          "question": "Wohin wird er fahren?",
+          "options": ["In die Stadt", "In den Wald", "Ans Meer", "In die Berge"],
+          "answer": 1
+        },
+        {
+          "question": "Was wird er machen, wenn es regnet?",
+          "options": ["Zu Hause bleiben", "Trotzdem rausgehen", "Schlafen", "Arbeiten"],
           "answer": 0
         },
         {
-          "question": "Wohin wird Julia fahren?",
-          "options": ["In den Wald", "In die Stadt", "Ans Meer"],
-          "answer": 0
-        },
-        {
-          "question": "Was wird Julia machen, wenn es regnet?",
-          "options": ["Zu Hause bleiben", "Trotzdem rausgehen", "Schlafen"],
-          "answer": 0
-        },
-        {
-          "question": "Was wird Julia machen, wenn ihre Freundin Zeit hat?",
-          "options": ["Sie einladen", "Alleine gehen", "Sie ignorieren"],
-          "answer": 0
+          "question": "Was wird er machen, wenn seine Freundin Zeit hat?",
+          "options": ["Alleine gehen", "Sie ignorieren", "Sie einladen", "Sie anrufen"],
+          "answer": 2
         }
       ]
     }

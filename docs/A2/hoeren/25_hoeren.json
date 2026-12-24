@@ -6,17 +6,17 @@
     {
       "id": "monolog_1",
       "title": "Meine Stadt",
-      "text": "Schönen guten Tag! Ich bin Anna. Ich wohne in Berlin. Berlin ist größer als Hamburg. Die Straßen sind breiter. Die Gebäude sind höher. Das Leben ist hier aufregender. Aber Berlin ist auch lauter.",
+      "text": "Schönen guten Tag! Ich bin Clara. Ich wohne in Berlin. Berlin ist größer als Hamburg. Die Straßen sind breiter. Die Gebäude sind höher. Das Leben ist hier aufregender. Aber Berlin ist auch lauter.",
       "questions": [
         {
           "question": "Welche Stadt ist größer: Berlin oder Hamburg?",
-          "options": ["Berlin", "Hamburg", "Beide sind gleich"],
-          "answer": 0
+          "options": ["Hamburg", "Berlin", "Beide sind gleich"],
+          "answer": 1
         },
         {
           "question": "Wie sind die Straßen in Berlin?",
-          "options": ["Breiter", "Schmaler", "Kürzer"],
-          "answer": 0
+          "options": ["Schmaler", "Kürzer", "Breiter"],
+          "answer": 2
         },
         {
           "question": "Was ist in Berlin negativ?",
@@ -27,35 +27,35 @@
     },
     {
       "id": "monolog_2",
-      "title": "Meine Familie",
-      "text": "Hallo zusammen! Ich bin Maria. Meine Schwester ist älter als ich. Sie ist 28 Jahre alt und ich bin 24. Meine Mutter ist freundlicher als meine Tante. Mein Vater ist ruhiger als meine Mutter. Mein Bruder ist größer als alle.",
+      "title": "Meine Freundin und ihre Familie",
+      "text": "Hallo zusammen! Ich bin Lena. Meine Freundin Julia ist älter als ich. Sie ist 28 Jahre alt und ich bin 24. Ihre Mutter ist freundlicher als ihre Tante. Ihr Vater ist ruhiger als ihre Mutter. Ihr Bruder ist größer als alle.",
       "questions": [
         {
-          "question": "Wer ist älter: die Frau oder ihre Schwester?",
-          "options": ["Die Frau", "Ihre Schwester", "Beide sind gleich alt"],
+          "question": "Wer ist älter: Lena oder Julia?",
+          "options": ["Lena", "Julia", "Beide sind gleich alt"],
           "answer": 1
         },
         {
           "question": "Wie ist die Mutter im Vergleich zur Tante?",
-          "options": ["Freundlicher", "Strenge", "Lauter"],
-          "answer": 0
+          "options": ["Strenge", "Lauter", "Freundlicher"],
+          "answer": 2
         },
         {
           "question": "Wer ist in der Familie am größten?",
-          "options": ["Der Bruder", "Der Vater", "Die Frau selbst"],
+          "options": ["Der Bruder", "Der Vater", "Julia selbst"],
           "answer": 0
         }
       ]
     },
     {
       "id": "monolog_3",
-      "title": "Meine Wohnung",
-      "text": "Guten Morgen! Ich bin Julia. Meine neue Wohnung ist größer als die alte. Das Wohnzimmer ist heller und die Küche ist moderner. Aber die alte Wohnung war billiger. Jetzt zahle ich mehr Miete. Die Lage ist aber besser.",
+      "title": "Mein Bruder ist umgezogen",
+      "text": "Guten Morgen! Ich bin Nina. Mein Bruder heißt Max. Er ist in eine neue Wohnung umgezogen. Die neue Wohnung ist größer als die alte. Das Wohnzimmer ist heller und die Küche ist moderner. Aber die alte Wohnung war billiger. Jetzt zahlt er mehr Miete. Die Lage ist aber besser.",
       "questions": [
         {
           "question": "Wie ist die neue Wohnung im Vergleich zur alten?",
-          "options": ["Größer", "Kleiner", "Gleich groß"],
-          "answer": 0
+          "options": ["Kleiner", "Gleich groß", "Größer"],
+          "answer": 2
         },
         {
           "question": "Wie ist die Küche in der neuen Wohnung?",
@@ -64,8 +64,8 @@
         },
         {
           "question": "Was war an der alten Wohnung besser?",
-          "options": ["Sie war billiger", "Sie war größer", "Sie war heller"],
-          "answer": 0
+          "options": ["Sie war größer", "Sie war billiger", "Sie war heller"],
+          "answer": 1
         }
       ]
     }

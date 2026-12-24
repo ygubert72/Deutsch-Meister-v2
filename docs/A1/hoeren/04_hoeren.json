@@ -10,12 +10,17 @@
       "questions": [
         {
           "question": "Woher kommt die Frau?",
-          "options": ["Aus Polen", "Aus Deutschland", "Aus Russland"],
-          "answer": 0
+          "options": ["Aus Deutschland", "Aus Polen", "Aus Russland"],
+          "answer": 1
         },
         {
           "question": "Welche Sprachen spricht sie?",
-          "options": ["Polnisch und Deutsch", "Deutsch und Englisch", "Nur Deutsch"],
+          "options": ["Deutsch und Englisch", "Nur Deutsch", "Polnisch und Deutsch"],
+          "answer": 2
+        },
+        {
+          "question": "Wo wohnt sie?",
+          "options": ["In Berlin", "In München", "In Hamburg"],
           "answer": 0
         }
       ]
@@ -27,13 +32,18 @@
       "questions": [
         {
           "question": "Woher kommt die Mutter?",
-          "options": ["Aus Italien", "Aus Deutschland", "Aus Russland"],
-          "answer": 0
+          "options": ["Aus Deutschland", "Aus Russland", "Aus Italien"],
+          "answer": 2
         },
         {
           "question": "Welche Sprachen spricht die Frau?",
           "options": ["Italienisch und Deutsch", "Nur Deutsch", "Deutsch und Englisch"],
           "answer": 0
+        },
+        {
+          "question": "Wo wohnt die Frau?",
+          "options": ["In Berlin", "In München", "In Köln"],
+          "answer": 1
         }
       ]
     },
@@ -44,12 +54,17 @@
       "questions": [
         {
           "question": "Woher kommt die Frau?",
-          "options": ["Aus der Türkei", "Aus Deutschland", "Aus Italien"],
-          "answer": 0
+          "options": ["Aus Deutschland", "Aus der Türkei", "Aus Italien"],
+          "answer": 1
         },
         {
           "question": "Welche Sprache lernt sie in der Schule?",
-          "options": ["Englisch", "Französisch", "Spanisch"],
+          "options": ["Französisch", "Spanisch", "Englisch"],
+          "answer": 2
+        },
+        {
+          "question": "Wie alt ist die Frau?",
+          "options": ["22 Jahre", "24 Jahre", "26 Jahre"],
           "answer": 0
         }
       ]

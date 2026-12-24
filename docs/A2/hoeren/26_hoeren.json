@@ -6,12 +6,12 @@
     {
       "id": "monolog_1",
       "title": "Meine Aufgaben im Büro",
-      "text": "Einen schönen Tag! Ich bin Anna. Ich arbeite in einem Büro. Ich muss E-Mails schreiben und telefonieren. Ich organisiere Termine für meine Chefin. Ich kann gut mit Menschen umgehen. Ich arbeite gern im Team.",
+      "text": "Einen schönen Tag! Ich bin Laura. Ich arbeite in einem Büro. Ich muss E-Mails schreiben und telefonieren. Ich organisiere Termine für meine Chefin. Ich kann gut mit Menschen umgehen. Ich arbeite gern im Team.",
       "questions": [
         {
           "question": "Was muss die Frau in ihrem Beruf machen?",
-          "options": ["E-Mails schreiben und telefonieren", "Kochen", "Auto fahren"],
-          "answer": 0
+          "options": ["Kochen", "Auto fahren", "E-Mails schreiben und telefonieren"],
+          "answer": 2
         },
         {
           "question": "Was organisiert sie?",
@@ -20,25 +20,25 @@
         },
         {
           "question": "Was kann sie gut?",
-          "options": ["Mit Menschen umgehen", "Kochen", "Programmieren"],
-          "answer": 0
+          "options": ["Kochen", "Mit Menschen umgehen", "Programmieren"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_2",
-      "title": "Meine Fähigkeiten",
-      "text": "Hallo, hier ist Maria! Ich kann drei Sprachen sprechen: Deutsch, Englisch und Französisch. Ich kann gut mit Computern arbeiten. Ich kann Projekte planen. Diese Fähigkeiten helfen mir in meinem Beruf.",
+      "title": "Meine Freundin und ihre Fähigkeiten",
+      "text": "Hallo, hier ist Sophie! Meine Freundin Clara kann drei Sprachen sprechen: Deutsch, Englisch und Französisch. Sie kann gut mit Computern arbeiten. Sie kann Projekte planen. Diese Fähigkeiten helfen ihr in ihrem Beruf.",
       "questions": [
         {
-          "question": "Wie viele Sprachen kann die Frau sprechen?",
-          "options": ["Drei", "Zwei", "Vier"],
-          "answer": 0
+          "question": "Wie viele Sprachen kann Clara sprechen?",
+          "options": ["Zwei", "Drei", "Vier"],
+          "answer": 1
         },
         {
           "question": "Welche Sprachen kann sie?",
-          "options": ["Deutsch, Englisch und Französisch", "Nur Deutsch", "Deutsch und Englisch"],
-          "answer": 0
+          "options": ["Nur Deutsch", "Deutsch und Englisch", "Deutsch, Englisch und Französisch"],
+          "answer": 2
         },
         {
           "question": "Was kann sie mit Computern machen?",
@@ -49,23 +49,23 @@
     },
     {
       "id": "monolog_3",
-      "title": "Ein typischer Arbeitstag",
-      "text": "Guten Morgen! Ich bin Julia. Mein Arbeitstag beginnt um 8 Uhr. Ich lese zuerst meine E-Mails. Um 10 Uhr habe ich eine Besprechung. Mittags esse ich in der Kantine. Am Nachmittag telefoniere ich mit Kunden. Um 17 Uhr beende ich meine Arbeit.",
+      "title": "Der Arbeitstag meines Bruders",
+      "text": "Guten Morgen! Ich bin Emma. Mein Bruder heißt Max. Sein Arbeitstag beginnt um 8 Uhr. Er liest zuerst seine E-Mails. Um 10 Uhr hat er eine Besprechung. Mittags isst er in der Kantine. Am Nachmittag telefoniert er mit Kunden. Um 17 Uhr beendet er seine Arbeit.",
       "questions": [
         {
-          "question": "Wann beginnt die Arbeit?",
+          "question": "Wann beginnt die Arbeit von Max?",
           "options": ["Um 8 Uhr", "Um 9 Uhr", "Um 7 Uhr"],
           "answer": 0
         },
         {
-          "question": "Was macht die Frau um 10 Uhr?",
-          "options": ["Sie hat eine Besprechung", "Sie schreibt E-Mails", "Sie macht Pause"],
-          "answer": 0
+          "question": "Was macht er um 10 Uhr?",
+          "options": ["Er schreibt E-Mails", "Er macht Pause", "Er hat eine Besprechung"],
+          "answer": 2
         },
         {
-          "question": "Wann beendet sie ihre Arbeit?",
-          "options": ["Um 17 Uhr", "Um 18 Uhr", "Um 16 Uhr"],
-          "answer": 0
+          "question": "Wann beendet er seine Arbeit?",
+          "options": ["Um 18 Uhr", "Um 17 Uhr", "Um 16 Uhr"],
+          "answer": 1
         }
       ]
     }

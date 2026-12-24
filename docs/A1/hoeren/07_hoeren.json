@@ -15,8 +15,8 @@
         },
         {
           "question": "Wohin geht sie am Wochenende?",
-          "options": ["Ins Kino", "Ins Konzert", "Ins Museum"],
-          "answer": 0
+          "options": ["Ins Konzert", "Ins Museum", "Ins Kino"],
+          "answer": 2
         },
         {
           "question": "Was macht sie auch gern?",
@@ -32,18 +32,18 @@
       "questions": [
         {
           "question": "Was macht die Frau im Sommer?",
-          "options": ["Sie läuft", "Sie schwimmt", "Sie spielt Tennis"],
-          "answer": 1
+          "options": ["Sie läuft", "Sie spielt Tennis", "Sie schwimmt"],
+          "answer": 2
         },
         {
           "question": "Was macht der Bruder?",
-          "options": ["Er schwimmt", "Er spielt Fußball", "Er tanzt"],
-          "answer": 1
+          "options": ["Er spielt Fußball", "Er schwimmt", "Er tanzt"],
+          "answer": 0
         },
         {
           "question": "Was macht die Schwester?",
-          "options": ["Sie tanzt", "Sie läuft", "Sie schwimmt"],
-          "answer": 0
+          "options": ["Sie läuft", "Sie schwimmt", "Sie tanzt"],
+          "answer": 2
         }
       ]
     },
@@ -54,18 +54,18 @@
       "questions": [
         {
           "question": "Was macht die Frau gern?",
-          "options": ["Sie geht spazieren", "Sie schwimmt", "Sie tanzt"],
-          "answer": 0
+          "options": ["Sie schwimmt", "Sie geht spazieren", "Sie tanzt"],
+          "answer": 1
         },
         {
           "question": "Mit wem trifft sie sich?",
-          "options": ["Mit Freunden", "Mit ihrer Familie", "Mit Kollegen"],
-          "answer": 0
+          "options": ["Mit ihrer Familie", "Mit Kollegen", "Mit Freunden"],
+          "answer": 2
         },
         {
           "question": "Was macht ihr Spaß?",
-          "options": ["Kochen", "Tanzen", "Lesen"],
-          "answer": 0
+          "options": ["Tanzen", "Kochen", "Lesen"],
+          "answer": 1
         }
       ]
     }

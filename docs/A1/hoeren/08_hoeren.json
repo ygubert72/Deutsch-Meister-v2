@@ -10,13 +10,13 @@
       "questions": [
         {
           "question": "Wie ist die Frau?",
-          "options": ["Groß und schlank", "Klein und dick", "Mittelgroß und schlank"],
-          "answer": 0
+          "options": ["Klein und dick", "Groß und schlank", "Mittelgroß und schlank"],
+          "answer": 1
         },
         {
           "question": "Welche Haarfarbe hat sie?",
-          "options": ["Blonde Haare", "Braune Haare", "Schwarze Haare"],
-          "answer": 1
+          "options": ["Blonde Haare", "Schwarze Haare", "Braune Haare"],
+          "answer": 2
         },
         {
           "question": "Wie ist sie?",
@@ -32,13 +32,13 @@
       "questions": [
         {
           "question": "Wie heißt der Bruder?",
-          "options": ["Paul", "Tom", "Max"],
-          "answer": 0
+          "options": ["Tom", "Max", "Paul"],
+          "answer": 2
         },
         {
           "question": "Wie sieht der Bruder aus?",
-          "options": ["Groß und sportlich", "Klein und dick", "Groß und dünn"],
-          "answer": 0
+          "options": ["Klein und dick", "Groß und dünn", "Groß und sportlich"],
+          "answer": 2
         },
         {
           "question": "Welche Haarfarbe hat er?",
@@ -54,8 +54,8 @@
       "questions": [
         {
           "question": "Wie heißt die beste Freundin?",
-          "options": ["Laura", "Lisa", "Anna"],
-          "answer": 0
+          "options": ["Lisa", "Anna", "Laura"],
+          "answer": 2
         },
         {
           "question": "Wie ist die Freundin?",
@@ -64,8 +64,8 @@
         },
         {
           "question": "Welche Haarfarbe hat sie?",
-          "options": ["Blonde Haare", "Braune Haare", "Schwarze Haare"],
-          "answer": 0
+          "options": ["Braune Haare", "Blonde Haare", "Schwarze Haare"],
+          "answer": 1
         }
       ]
     }

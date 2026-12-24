@@ -6,17 +6,17 @@
     {
       "id": "monolog_1",
       "title": "Meine Lieblingsjahreszeit",
-      "text": "Hallo! Ich bin Anna. Meine Lieblingsjahreszeit ist der Sommer. Ich liebe den Sommer, weil es warm ist. Ich kann draußen sein und schwimmen gehen. Die Tage sind lang und die Sonne scheint viel.",
+      "text": "Hallo! Ich bin Laura. Meine Lieblingsjahreszeit ist der Sommer. Ich liebe den Sommer, weil es warm ist. Ich kann draußen sein und schwimmen gehen. Die Tage sind lang und die Sonne scheint viel.",
       "questions": [
         {
           "question": "Was ist die Lieblingsjahreszeit der Frau?",
-          "options": ["Der Sommer", "Der Winter", "Der Frühling"],
-          "answer": 0
+          "options": ["Der Winter", "Der Frühling", "Der Sommer"],
+          "answer": 2
         },
         {
           "question": "Warum mag sie den Sommer?",
-          "options": ["Weil es warm ist", "Weil es schneit", "Weil es kalt ist"],
-          "answer": 0
+          "options": ["Weil es schneit", "Weil es warm ist", "Weil es kalt ist"],
+          "answer": 1
         },
         {
           "question": "Wie sind die Tage im Sommer?",
@@ -27,8 +27,8 @@
     },
     {
       "id": "monolog_2",
-      "title": "Das Wetter im Winter",
-      "text": "Grüß dich! Ich bin Maria. Der Winter ist bei uns sehr kalt. Es schneit oft. Ich trage immer eine warme Jacke und Handschuhe. Im Winter bleibe ich gern zu Hause. Ich trinke heißen Tee und lese ein Buch.",
+      "title": "Meine Freundin im Winter",
+      "text": "Grüß dich! Ich bin Sophie. Meine Freundin Clara sagt: Der Winter ist bei uns sehr kalt. Es schneit oft. Sie trägt immer eine warme Jacke und Handschuhe. Im Winter bleibt sie gern zu Hause. Sie trinkt heißen Tee und liest ein Buch.",
       "questions": [
         {
           "question": "Wie ist das Wetter im Winter?",
@@ -36,26 +36,26 @@
           "answer": 0
         },
         {
-          "question": "Was trägt die Frau im Winter?",
-          "options": ["Eine warme Jacke und Handschuhe", "Ein T-Shirt", "Einen Schal"],
-          "answer": 0
+          "question": "Was trägt Clara im Winter?",
+          "options": ["Ein T-Shirt", "Einen Schal", "Eine warme Jacke und Handschuhe"],
+          "answer": 2
         },
         {
           "question": "Was macht sie im Winter gern zu Hause?",
-          "options": ["Heißen Tee trinken und lesen", "Fernsehen", "Schlafen"],
-          "answer": 0
+          "options": ["Fernsehen", "Heißen Tee trinken und lesen", "Schlafen"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_3",
-      "title": "Der Frühling",
-      "text": "Guten Tag! Ich bin Julia. Der Frühling ist eine schöne Jahreszeit. Die Tage werden länger. Die Blumen blühen und die Vögel singen. Die Temperaturen sind angenehm. Ich gehe gern spazieren und genieße die Natur.",
+      "title": "Mein Bruder im Frühling",
+      "text": "Guten Tag! Ich bin Emma. Mein Bruder heißt Max. Er mag den Frühling. Der Frühling ist eine schöne Jahreszeit. Die Tage werden länger. Die Blumen blühen und die Vögel singen. Die Temperaturen sind angenehm. Er geht gern spazieren und genießt die Natur.",
       "questions": [
         {
           "question": "Was passiert im Frühling?",
-          "options": ["Die Blumen blühen", "Es schneit", "Es ist sehr heiß"],
-          "answer": 0
+          "options": ["Es schneit", "Die Blumen blühen", "Es ist sehr heiß"],
+          "answer": 1
         },
         {
           "question": "Wie sind die Temperaturen im Frühling?",
@@ -63,9 +63,9 @@
           "answer": 0
         },
         {
-          "question": "Was macht die Frau im Frühling gern?",
-          "options": ["Sie geht spazieren", "Sie schwimmt", "Sie fährt Ski"],
-          "answer": 0
+          "question": "Was macht Max im Frühling gern?",
+          "options": ["Er schwimmt", "Er fährt Ski", "Er geht spazieren"],
+          "answer": 2
         }
       ]
     }

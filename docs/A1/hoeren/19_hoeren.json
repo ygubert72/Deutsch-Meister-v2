@@ -6,17 +6,17 @@
     {
       "id": "monolog_1",
       "title": "Ich bin krank",
-      "text": "Guten Tag! Ich bin Anna. Ich bin heute krank. Ich habe Kopfschmerzen und Fieber. Ich muss zu Hause bleiben. Ich trinke viel Wasser und schlafe.",
+      "text": "Guten Tag! Ich bin Laura. Ich bin heute krank. Ich habe Kopfschmerzen und Fieber. Ich muss zu Hause bleiben. Ich trinke viel Wasser und schlafe.",
       "questions": [
         {
           "question": "Was hat die Frau?",
-          "options": ["Kopfschmerzen und Fieber", "Bauchschmerzen", "Husten"],
-          "answer": 0
+          "options": ["Bauchschmerzen", "Kopfschmerzen und Fieber", "Husten"],
+          "answer": 1
         },
         {
           "question": "Was muss sie machen?",
-          "options": ["Zu Hause bleiben", "Zur Arbeit gehen", "Sport machen"],
-          "answer": 0
+          "options": ["Zur Arbeit gehen", "Sport machen", "Zu Hause bleiben"],
+          "answer": 2
         },
         {
           "question": "Was trinkt sie?",
@@ -27,13 +27,13 @@
     },
     {
       "id": "monolog_2",
-      "title": "Beim Arzt",
-      "text": "Hallo! Ich bin Maria. Ich habe Halsschmerzen. Ich gehe zum Arzt. Der Arzt sagt: 'Sie haben eine Erkältung.' Ich muss Medizin nehmen. Ich bleibe zwei Tage zu Hause.",
+      "title": "Meine Freundin beim Arzt",
+      "text": "Hallo! Ich bin Sophie. Meine Freundin Clara hat Halsschmerzen. Sie geht zum Arzt. Der Arzt sagt: 'Sie haben eine Erkältung.' Sie muss Medizin nehmen. Sie bleibt zwei Tage zu Hause.",
       "questions": [
         {
-          "question": "Was hat die Frau?",
-          "options": ["Halsschmerzen", "Kopfschmerzen", "Fieber"],
-          "answer": 0
+          "question": "Was hat Clara?",
+          "options": ["Kopfschmerzen", "Fieber", "Halsschmerzen"],
+          "answer": 2
         },
         {
           "question": "Was sagt der Arzt?",
@@ -42,30 +42,30 @@
         },
         {
           "question": "Was muss sie machen?",
-          "options": ["Medizin nehmen", "Sport machen", "Zur Arbeit gehen"],
-          "answer": 0
+          "options": ["Sport machen", "Medizin nehmen", "Zur Arbeit gehen"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_3",
-      "title": "Gesund leben",
-      "text": "Guten Morgen! Ich bin Julia. Ich bin gesund. Ich mache Sport und esse viel Obst und Gemüse. Ich schlafe acht Stunden. Ich trinke Wasser und keinen Alkohol. Ich fühle mich gut.",
+      "title": "Mein Bruder lebt gesund",
+      "text": "Guten Morgen! Ich bin Emma. Mein Bruder heißt Max. Er ist gesund. Er macht Sport und isst viel Obst und Gemüse. Er schläft acht Stunden. Er trinkt Wasser und keinen Alkohol. Er fühlt sich gut.",
       "questions": [
         {
-          "question": "Was macht die Frau?",
-          "options": ["Sie macht Sport", "Sie schläft nur", "Sie trinkt Alkohol"],
+          "question": "Was macht Max?",
+          "options": ["Er macht Sport", "Er schläft nur", "Er trinkt Alkohol"],
           "answer": 0
         },
         {
-          "question": "Was isst sie?",
-          "options": ["Viel Obst und Gemüse", "Nur Fleisch", "Nur Süßigkeiten"],
-          "answer": 0
+          "question": "Was isst er?",
+          "options": ["Nur Fleisch", "Nur Süßigkeiten", "Viel Obst und Gemüse"],
+          "answer": 2
         },
         {
-          "question": "Wie viele Stunden schläft sie?",
-          "options": ["Acht Stunden", "Sechs Stunden", "Zehn Stunden"],
-          "answer": 0
+          "question": "Wie viele Stunden schläft er?",
+          "options": ["Sechs Stunden", "Acht Stunden", "Zehn Stunden"],
+          "answer": 1
         }
       ]
     }

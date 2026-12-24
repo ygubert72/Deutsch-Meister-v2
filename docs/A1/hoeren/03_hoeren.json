@@ -10,30 +10,40 @@
       "questions": [
         {
           "question": "Woher kommt die Frau?",
-          "options": ["Aus Russland", "Aus Deutschland", "Aus Italien"],
-          "answer": 0
+          "options": ["Aus Deutschland", "Aus Russland", "Aus Italien"],
+          "answer": 1
         },
         {
           "question": "Wo wohnt sie?",
           "options": ["In Berlin", "In München", "In Hamburg"],
           "answer": 0
+        },
+        {
+          "question": "Wie alt ist die Frau?",
+          "options": ["28 Jahre", "25 Jahre", "30 Jahre"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_2",
       "title": "Meine Freundin",
-      "text": "Hallo! Ich bin Sophie. Das ist meine Freundin Laura. Sie ist 30 Jahre alt. Sie kommt aus Deutschland.",
+      "text": "Hallo! Ich bin Sophie. Das ist meine Freundin Laura. Sie ist 30 Jahre alt. Sie kommt aus Deutschland. Sie wohnt in Köln.",
       "questions": [
         {
           "question": "Woher kommt die Freundin?",
-          "options": ["Aus Deutschland", "Aus Russland", "Aus Italien"],
-          "answer": 0
+          "options": ["Aus Russland", "Aus Italien", "Aus Deutschland"],
+          "answer": 2
         },
         {
           "question": "Wie alt ist die Freundin?",
           "options": ["30 Jahre", "25 Jahre", "28 Jahre"],
           "answer": 0
+        },
+        {
+          "question": "Wo wohnt die Freundin?",
+          "options": ["In Berlin", "In Köln", "In Hamburg"],
+          "answer": 1
         }
       ]
     },
@@ -49,8 +59,13 @@
         },
         {
           "question": "Wo wohnt sie?",
-          "options": ["In Wien", "In Berlin", "In München"],
-          "answer": 0
+          "options": ["In Berlin", "In München", "In Wien"],
+          "answer": 2
+        },
+        {
+          "question": "Wie alt ist die Frau?",
+          "options": ["25 Jahre", "28 Jahre", "30 Jahre"],
+          "answer": 1
         }
       ]
     }

@@ -6,12 +6,12 @@
     {
       "id": "monolog_1",
       "title": "Mein Beruf",
-      "text": "Guten Tag! Ich bin Anna. Ich arbeite als Lehrerin. Ich arbeite in einer Schule. Ich unterrichte Deutsch. Meine Arbeit macht mir Spaß. Die Schüler sind nett.",
+      "text": "Guten Tag! Ich bin Sophie. Ich arbeite als Lehrerin. Ich arbeite in einer Schule. Ich unterrichte Deutsch. Meine Arbeit macht mir Spaß. Die Schüler sind nett.",
       "questions": [
         {
           "question": "Was ist die Frau von Beruf?",
-          "options": ["Lehrerin", "Ärztin", "Ingenieurin"],
-          "answer": 0
+          "options": ["Ärztin", "Ingenieurin", "Lehrerin"],
+          "answer": 2
         },
         {
           "question": "Wo arbeitet sie?",
@@ -20,29 +20,29 @@
         },
         {
           "question": "Was unterrichtet sie?",
-          "options": ["Deutsch", "Mathematik", "Englisch"],
-          "answer": 0
+          "options": ["Mathematik", "Deutsch", "Englisch"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_2",
       "title": "Mein Vater",
-      "text": "Hallo! Ich bin Maria. Mein Vater ist Arzt. Er arbeitet in einem Krankenhaus. Er hilft kranken Menschen. Mein Vater mag seinen Job. Er arbeitet oft am Wochenende.",
+      "text": "Hallo! Ich bin Laura. Mein Vater ist Arzt. Er arbeitet in einem Krankenhaus. Er hilft kranken Menschen. Mein Vater mag seinen Job. Er arbeitet oft am Wochenende.",
       "questions": [
         {
           "question": "Was ist der Vater von Beruf?",
-          "options": ["Arzt", "Lehrer", "Ingenieur"],
-          "answer": 0
+          "options": ["Lehrer", "Arzt", "Ingenieur"],
+          "answer": 1
         },
         {
           "question": "Wo arbeitet der Vater?",
-          "options": ["In einem Krankenhaus", "In einer Schule", "In einem Büro"],
-          "answer": 0
+          "options": ["In einer Schule", "In einem Büro", "In einem Krankenhaus"],
+          "answer": 2
         },
         {
-          "question": "Arbeitet der Vater oft am Wochenende?",
-          "options": ["Ja", "Nein", "Manchmal"],
+          "question": "Was macht der Vater im Krankenhaus?",
+          "options": ["Er hilft kranken Menschen", "Er unterrichtet Deutsch", "Er verkauft Lebensmittel"],
           "answer": 0
         }
       ]
@@ -50,7 +50,7 @@
     {
       "id": "monolog_3",
       "title": "Meine Mutter",
-      "text": "Guten Morgen! Ich bin Julia. Meine Mutter ist Verkäuferin. Sie arbeitet in einem Supermarkt. Sie verkauft Lebensmittel. Meine Mutter arbeitet viel. Sie ist immer freundlich zu den Kunden.",
+      "text": "Guten Morgen! Ich bin Emma. Meine Mutter ist Verkäuferin. Sie arbeitet in einem Supermarkt. Sie verkauft Lebensmittel. Meine Mutter arbeitet viel. Sie ist immer freundlich zu den Kunden.",
       "questions": [
         {
           "question": "Was ist die Mutter von Beruf?",
@@ -59,13 +59,13 @@
         },
         {
           "question": "Wo arbeitet die Mutter?",
-          "options": ["In einem Supermarkt", "In einer Schule", "In einem Büro"],
-          "answer": 0
+          "options": ["In einer Schule", "In einem Büro", "In einem Supermarkt"],
+          "answer": 2
         },
         {
           "question": "Wie ist die Mutter zu den Kunden?",
-          "options": ["Freundlich", "Strenge", "Laut"],
-          "answer": 0
+          "options": ["Strenge", "Freundlich", "Laut"],
+          "answer": 1
         }
       ]
     }

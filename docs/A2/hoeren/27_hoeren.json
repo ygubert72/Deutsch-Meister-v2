@@ -6,17 +6,17 @@
     {
       "id": "monolog_1",
       "title": "Ich bin krank",
-      "text": "Hallo, liebe Zuhörer! Ich bin Anna. Ich fühle mich heute nicht gut. Ich habe Kopfschmerzen und Fieber. Mein Hals tut weh. Ich muss zum Arzt gehen. Ich bleibe heute zu Hause. Ich hoffe, es wird bald besser.",
+      "text": "Hallo, liebe Zuhörer! Ich bin Clara. Ich fühle mich heute nicht gut. Ich habe Kopfschmerzen und Fieber. Mein Hals tut weh. Ich muss zum Arzt gehen. Ich bleibe heute zu Hause. Ich hoffe, es wird bald besser.",
       "questions": [
         {
           "question": "Wie fühlt sich die Frau heute?",
-          "options": ["Nicht gut", "Sehr gut", "Okay"],
-          "answer": 0
+          "options": ["Sehr gut", "Nicht gut", "Okay"],
+          "answer": 1
         },
         {
           "question": "Was hat sie?",
-          "options": ["Kopfschmerzen und Fieber", "Nur Kopfschmerzen", "Bauchschmerzen"],
-          "answer": 0
+          "options": ["Nur Kopfschmerzen", "Bauchschmerzen", "Kopfschmerzen und Fieber"],
+          "answer": 2
         },
         {
           "question": "Was muss sie machen?",
@@ -27,13 +27,13 @@
     },
     {
       "id": "monolog_2",
-      "title": "Ein Besuch beim Arzt",
-      "text": "Guten Tag! Ich bin Maria. Ich war gestern beim Arzt. Ich hatte starke Halsschmerzen. Der Arzt hat mich untersucht. Er hat mir Medikamente verschrieben. Ich soll viel trinken und mich schonen. Ich muss drei Tage zu Hause bleiben.",
+      "title": "Meine Freundin beim Arzt",
+      "text": "Guten Tag! Ich bin Lena. Meine Freundin Julia war gestern beim Arzt. Sie hatte starke Halsschmerzen. Der Arzt hat sie untersucht. Er hat ihr Medikamente verschrieben. Sie soll viel trinken und sich schonen. Sie muss drei Tage zu Hause bleiben.",
       "questions": [
         {
-          "question": "Was hatte die Frau?",
-          "options": ["Starke Halsschmerzen", "Kopfschmerzen", "Bauchschmerzen"],
-          "answer": 0
+          "question": "Was hatte Julia?",
+          "options": ["Kopfschmerzen", "Bauchschmerzen", "Starke Halsschmerzen"],
+          "answer": 2
         },
         {
           "question": "Was hat der Arzt gemacht?",
@@ -42,30 +42,30 @@
         },
         {
           "question": "Wie lange muss sie zu Hause bleiben?",
-          "options": ["Drei Tage", "Eine Woche", "Einen Tag"],
-          "answer": 0
+          "options": ["Eine Woche", "Drei Tage", "Einen Tag"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_3",
-      "title": "Gesund leben",
-      "text": "Grüß dich! Ich bin Julia. Ich versuche, gesund zu leben. Ich esse viel Obst und Gemüse. Ich trinke viel Wasser. Ich mache regelmäßig Sport. Ich schlafe acht Stunden pro Nacht. Das hilft mir, fit zu bleiben.",
+      "title": "Mein Bruder lebt gesund",
+      "text": "Grüß dich! Ich bin Nina. Mein Bruder heißt Max. Er versucht, gesund zu leben. Er isst viel Obst und Gemüse. Er trinkt viel Wasser. Er macht regelmäßig Sport. Er schläft acht Stunden pro Nacht. Das hilft ihm, fit zu bleiben.",
       "questions": [
         {
-          "question": "Was isst die Frau viel?",
+          "question": "Was isst Max viel?",
           "options": ["Obst und Gemüse", "Nur Brot", "Viel Fleisch"],
           "answer": 0
         },
         {
-          "question": "Was trinkt sie?",
-          "options": ["Viel Wasser", "Viel Kaffee", "Viel Saft"],
-          "answer": 0
+          "question": "Was trinkt er?",
+          "options": ["Viel Kaffee", "Viel Saft", "Viel Wasser"],
+          "answer": 2
         },
         {
-          "question": "Wie viel schläft sie pro Nacht?",
-          "options": ["Acht Stunden", "Sechs Stunden", "Zehn Stunden"],
-          "answer": 0
+          "question": "Wie viel schläft er pro Nacht?",
+          "options": ["Sechs Stunden", "Acht Stunden", "Zehn Stunden"],
+          "answer": 1
         }
       ]
     }

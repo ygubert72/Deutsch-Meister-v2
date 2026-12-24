@@ -10,13 +10,18 @@
       "questions": [
         {
           "question": "Wie heißt der Vater?",
-          "options": ["Thomas", "Tom", "Max"],
-          "answer": 0
+          "options": ["Tom", "Max", "Thomas"],
+          "answer": 2
         },
         {
           "question": "Wie heißt der Bruder?",
-          "options": ["Thomas", "Max", "Peter"],
-          "answer": 1
+          "options": ["Thomas", "Peter", "Max"],
+          "answer": 2
+        },
+        {
+          "question": "Wie heißt die Mutter?",
+          "options": ["Sabine", "Anna", "Laura"],
+          "answer": 0
         }
       ]
     },
@@ -27,12 +32,17 @@
       "questions": [
         {
           "question": "Was ist der Vater von Beruf?",
-          "options": ["Arzt", "Lehrer", "Ingenieur"],
-          "answer": 0
+          "options": ["Lehrer", "Arzt", "Ingenieur"],
+          "answer": 1
         },
         {
           "question": "Was macht die Schwester?",
-          "options": ["Sie studiert", "Sie arbeitet", "Sie ist zu Hause"],
+          "options": ["Sie arbeitet", "Sie ist zu Hause", "Sie studiert"],
+          "answer": 2
+        },
+        {
+          "question": "Wo wohnt die Familie?",
+          "options": ["In München", "In Berlin", "In Hamburg"],
           "answer": 0
         }
       ]
@@ -44,13 +54,18 @@
       "questions": [
         {
           "question": "Wo wohnen die Großeltern?",
-          "options": ["In Berlin", "In Hamburg", "In München"],
-          "answer": 1
+          "options": ["In Berlin", "In München", "In Hamburg"],
+          "answer": 2
         },
         {
           "question": "Wie heißt der Opa?",
-          "options": ["Klaus", "Karl", "Thomas"],
-          "answer": 0
+          "options": ["Karl", "Thomas", "Klaus"],
+          "answer": 2
+        },
+        {
+          "question": "Wie alt sind die Großeltern?",
+          "options": ["65 Jahre", "70 Jahre", "75 Jahre"],
+          "answer": 1
         }
       ]
     }

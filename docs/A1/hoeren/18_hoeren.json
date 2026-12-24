@@ -6,12 +6,12 @@
     {
       "id": "monolog_1",
       "title": "Meine Reise nach Berlin",
-      "text": "Guten Tag! Ich bin Anna. Ich fahre mit dem Zug nach Berlin. Der Zug fährt um 8 Uhr ab. Die Fahrt dauert 4 Stunden. Ich besuche dort meine Freundin.",
+      "text": "Guten Tag! Ich bin Clara. Ich fahre mit dem Zug nach Berlin. Der Zug fährt um 8 Uhr ab. Die Fahrt dauert 4 Stunden. Ich besuche dort meine Freundin.",
       "questions": [
         {
           "question": "Wohin fährt die Frau?",
-          "options": ["Nach Berlin", "Nach München", "Nach Hamburg"],
-          "answer": 0
+          "options": ["Nach München", "Nach Hamburg", "Nach Berlin"],
+          "answer": 2
         },
         {
           "question": "Wann fährt der Zug ab?",
@@ -20,25 +20,25 @@
         },
         {
           "question": "Wie lange dauert die Fahrt?",
-          "options": ["4 Stunden", "3 Stunden", "5 Stunden"],
-          "answer": 0
+          "options": ["3 Stunden", "4 Stunden", "5 Stunden"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_2",
-      "title": "Im Flughafen",
-      "text": "Hallo! Ich bin Maria. Ich fliege nach Italien. Ich bin am Flughafen. Ich habe meinen Pass und mein Ticket. Das Flugzeug fliegt um 14 Uhr ab. Der Flug dauert 2 Stunden.",
+      "title": "Meine Freundin im Flughafen",
+      "text": "Hallo! Ich bin Lena. Meine Freundin Julia fliegt nach Italien. Sie ist am Flughafen. Sie hat ihren Pass und ihr Ticket. Das Flugzeug fliegt um 14 Uhr ab. Der Flug dauert 2 Stunden.",
       "questions": [
         {
-          "question": "Wohin fliegt die Frau?",
-          "options": ["Nach Italien", "Nach Spanien", "Nach Frankreich"],
-          "answer": 0
+          "question": "Wohin fliegt Julia?",
+          "options": ["Nach Spanien", "Nach Italien", "Nach Frankreich"],
+          "answer": 1
         },
         {
           "question": "Wann fliegt das Flugzeug ab?",
-          "options": ["Um 14 Uhr", "Um 15 Uhr", "Um 16 Uhr"],
-          "answer": 0
+          "options": ["Um 15 Uhr", "Um 16 Uhr", "Um 14 Uhr"],
+          "answer": 2
         },
         {
           "question": "Wie lange dauert der Flug?",
@@ -49,23 +49,23 @@
     },
     {
       "id": "monolog_3",
-      "title": "Mit dem Bus",
-      "text": "Guten Morgen! Ich bin Julia. Ich fahre mit dem Bus zur Arbeit. Der Bus kommt um 7 Uhr an der Haltestelle. Ich fahre jeden Tag mit dem Bus. Es ist praktisch und nicht teuer.",
+      "title": "Mein Bruder fährt mit dem Bus",
+      "text": "Guten Morgen! Ich bin Nina. Mein Bruder heißt Tom. Er fährt mit dem Bus zur Arbeit. Der Bus kommt um 7 Uhr an der Haltestelle. Er fährt jeden Tag mit dem Bus. Es ist praktisch und nicht teuer.",
       "questions": [
         {
-          "question": "Wie fährt die Frau zur Arbeit?",
+          "question": "Wie fährt Tom zur Arbeit?",
           "options": ["Mit dem Bus", "Mit dem Auto", "Mit dem Fahrrad"],
           "answer": 0
         },
         {
           "question": "Wann kommt der Bus?",
-          "options": ["Um 7 Uhr", "Um 8 Uhr", "Um 9 Uhr"],
-          "answer": 0
+          "options": ["Um 8 Uhr", "Um 9 Uhr", "Um 7 Uhr"],
+          "answer": 2
         },
         {
-          "question": "Warum fährt sie mit dem Bus?",
-          "options": ["Es ist praktisch und nicht teuer", "Es ist schnell", "Es ist bequem"],
-          "answer": 0
+          "question": "Warum fährt er mit dem Bus?",
+          "options": ["Es ist schnell", "Es ist praktisch und nicht teuer", "Es ist bequem"],
+          "answer": 1
         }
       ]
     }

@@ -6,12 +6,12 @@
     {
       "id": "monolog_1",
       "title": "Mein Tag",
-      "text": "Guten Morgen! Ich bin Anna. Ich bin um 7 Uhr aufgestanden. Ich habe ein Buch gelesen. Ich habe Kaffee getrunken. Ich bin ins Büro gefahren. Ich habe einen Brief geschrieben. Am Abend bin ich nach Hause gekommen.",
+      "text": "Guten Morgen! Ich bin Laura. Ich bin um 7 Uhr aufgestanden. Ich habe ein Buch gelesen. Ich habe Kaffee getrunken. Ich bin ins Büro gefahren. Ich habe einen Brief geschrieben. Am Abend bin ich nach Hause gekommen.",
       "questions": [
         {
           "question": "Wann ist die Frau aufgestanden?",
-          "options": ["Um 7 Uhr", "Um 8 Uhr", "Um 6 Uhr"],
-          "answer": 0
+          "options": ["Um 8 Uhr", "Um 6 Uhr", "Um 7 Uhr"],
+          "answer": 2
         },
         {
           "question": "Was hat sie am Morgen gemacht?",
@@ -20,25 +20,25 @@
         },
         {
           "question": "Was hat sie im Büro gemacht?",
-          "options": ["Einen Brief geschrieben", "E-Mails gelesen", "Telefoniert"],
-          "answer": 0
+          "options": ["E-Mails gelesen", "Einen Brief geschrieben", "Telefoniert"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_2",
-      "title": "Meine Kindheit",
-      "text": "Hallo! Ich bin Maria. Als Kind bin ich oft in den Wald gegangen. Ich habe mit meiner Schwester gespielt. Meine Mutter hat Kuchen gebacken. Das war eine schöne Zeit. Später bin ich nach Berlin gezogen.",
+      "title": "Meine Freundin als Kind",
+      "text": "Hallo! Ich bin Sophie. Meine Freundin Clara ist als Kind oft in den Wald gegangen. Sie hat mit ihrer Schwester gespielt. Ihre Mutter hat Kuchen gebacken. Das war eine schöne Zeit. Später ist Clara nach Berlin gezogen.",
       "questions": [
         {
-          "question": "Wo ist die Frau als Kind oft gegangen?",
-          "options": ["In den Wald", "In die Stadt", "Ans Meer"],
-          "answer": 0
+          "question": "Wo ist Clara als Kind oft gegangen?",
+          "options": ["In die Stadt", "In den Wald", "Ans Meer"],
+          "answer": 1
         },
         {
           "question": "Mit wem hat sie gespielt?",
-          "options": ["Mit ihrer Schwester", "Mit ihrer Mutter", "Mit Freunden"],
-          "answer": 0
+          "options": ["Mit ihrer Mutter", "Mit Freunden", "Mit ihrer Schwester"],
+          "answer": 2
         },
         {
           "question": "Was hat die Mutter gemacht?",
@@ -49,23 +49,23 @@
     },
     {
       "id": "monolog_3",
-      "title": "Mein Konzert",
-      "text": "Grüß dich! Ich bin Julia. Ich bin zu einem Konzert gegangen. Die Band hat gut gespielt. Ich habe neue Leute kennengelernt. Wir haben zusammen gesungen. Ich bin erst um 2 Uhr nach Hause gekommen.",
+      "title": "Mein Bruder auf einem Konzert",
+      "text": "Grüß dich! Ich bin Emma. Mein Bruder heißt Max. Er ist zu einem Konzert gegangen. Die Band hat gut gespielt. Er hat neue Leute kennengelernt. Sie haben zusammen gesungen. Er ist erst um 2 Uhr nach Hause gekommen.",
       "questions": [
         {
-          "question": "Wohin ist die Frau gegangen?",
+          "question": "Wohin ist Max gegangen?",
           "options": ["Zu einem Konzert", "Ins Kino", "Ins Restaurant"],
           "answer": 0
         },
         {
-          "question": "Was hat sie auf dem Konzert gemacht?",
-          "options": ["Neue Leute kennengelernt und gesungen", "Geschlafen", "Gearbeitet"],
-          "answer": 0
+          "question": "Was hat er auf dem Konzert gemacht?",
+          "options": ["Geschlafen", "Gearbeitet", "Neue Leute kennengelernt und gesungen"],
+          "answer": 2
         },
         {
-          "question": "Wann ist sie nach Hause gekommen?",
-          "options": ["Um 2 Uhr", "Um 24 Uhr", "Um 1 Uhr"],
-          "answer": 0
+          "question": "Wann ist er nach Hause gekommen?",
+          "options": ["Um 24 Uhr", "Um 2 Uhr", "Um 1 Uhr"],
+          "answer": 1
         }
       ]
     }

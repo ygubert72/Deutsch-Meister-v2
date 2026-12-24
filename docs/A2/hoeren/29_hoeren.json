@@ -6,12 +6,12 @@
     {
       "id": "monolog_1",
       "title": "Ein Kinobesuch",
-      "text": "Hallo zusammen! Ich bin Anna. Letzten Freitag war ich mit meiner Schwester im Kino. Wir haben einen französischen Film gesehen — mit Untertiteln, denn mein Deutsch ist noch nicht so gut. Der Film war spannend. Danach sind wir durch die leere Stadt gelaufen. Wir haben lange über das Ende gestritten. So ein Abend bleibt hängen.",
+      "text": "Hallo zusammen! Ich bin Clara. Letzten Freitag war ich mit meiner Schwester im Kino. Wir haben einen französischen Film gesehen — mit Untertiteln, denn mein Deutsch ist noch nicht so gut. Der Film war spannend. Danach sind wir durch die leere Stadt gelaufen. Wir haben lange über das Ende gestritten. So ein Abend bleibt hängen.",
       "questions": [
         {
           "question": "Mit wem war die Frau im Kino?",
-          "options": ["Mit ihrer Schwester", "Mit ihrer Freundin", "Alleine"],
-          "answer": 0
+          "options": ["Mit ihrer Freundin", "Alleine", "Mit ihrer Schwester"],
+          "answer": 2
         },
         {
           "question": "Warum hat sie Untertitel gebraucht?",
@@ -20,51 +20,51 @@
         },
         {
           "question": "Was machten die beiden nach dem Film?",
-          "options": ["Sie liefen durch die Stadt und stritten", "Sie fuhren gleich nach Hause", "Sie gingen noch etwas essen"],
-          "answer": 0
+          "options": ["Sie fuhren gleich nach Hause", "Sie liefen durch die Stadt und stritten", "Sie gingen noch etwas essen"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_2",
-      "title": "Ein Konzertbesuch",
-      "text": "Schön, dass ihr heute zuhört! Ich bin Maria. Gestern Abend war ich in der Halle am Fluss. Da spielte eine deutsche Band. Die Musik war laut, aber man konnte noch mitsingen. Ich habe getanzt, bis die Füße wehtaten. Beim letzten Lied sagte die Sängerin: „Danke, dass ihr da seid." An diesem Punkt vergaß ich alles.",
+      "title": "Meine Freundin auf einem Konzert",
+      "text": "Schön, dass ihr heute zuhört! Ich bin Lena. Meine Freundin Julia war gestern Abend in der Halle am Fluss. Da spielte eine deutsche Band. Die Musik war laut, aber man konnte noch mitsingen. Sie hat getanzt, bis die Füße wehtaten. Beim letzten Lied sagte die Sängerin: „Danke, dass ihr da seid.“ An diesem Punkt vergaß Julia alles.",
       "questions": [
         {
-          "question": "Wo war die Frau gestern Abend?",
+          "question": "Wo war Julia gestern Abend?",
           "options": ["Im Theater", "In der Halle am Fluss", "Im Kino"],
           "answer": 1
         },
         {
-          "question": "Warum war die Musik gerade richtig?",
-          "options": ["Ganz leise", "Laut, aber man konnte mitsingen", "Nur Instrumental"],
-          "answer": 1
+          "question": "Wie war die Musik?",
+          "options": ["Ganz leise", "Nur Instrumental", "Laut, aber man konnte mitsingen"],
+          "answer": 2
         },
         {
           "question": "Wann vergaß sie alles?",
-          "options": ["Gleich am Anfang", "Beim letzten Lied", "Erst zu Hause"],
-          "answer": 1
+          "options": ["Beim letzten Lied", "Gleich am Anfang", "Erst zu Hause"],
+          "answer": 0
         }
       ]
     },
     {
       "id": "monolog_3",
-      "title": "Ein Besuch im Museum",
-      "text": "Guten Tag! Ich bin Julia. Letzte Woche nahm ich mir einen Vormittag frei. Ich ging ins Museum für alte Kunst — allein. Eine Führung gab es nicht. Am Eingang bekam ich ein blaues Blatt mit Hinweisen. Vor einem Bild von der See stand ich lange. Es war still, nur ein paar Schritte hinter mir. Auf dem Heimweg dachte ich wieder an etwas anderes. Das war lange nicht so.",
+      "title": "Mein Bruder im Museum",
+      "text": "Guten Tag! Ich bin Nina. Mein Bruder heißt Max. Letzte Woche nahm er sich einen Vormittag frei. Er ging ins Museum für alte Kunst — allein. Eine Führung gab es nicht. Am Eingang bekam er ein blaues Blatt mit Hinweisen. Vor einem Bild von der See stand er lange. Es war still, nur ein paar Schritte hinter ihm. Auf dem Heimweg dachte er wieder an etwas anderes. Das war lange nicht so.",
       "questions": [
         {
-          "question": "Was bekam sie am Eingang?",
-          "options": ["Eine Führung", "Ein blaues Blatt mit Hinweisen", "Eine Karte für Freunde"],
-          "answer": 1
+          "question": "Was bekam Max am Eingang?",
+          "options": ["Ein blaues Blatt mit Hinweisen", "Eine Führung", "Eine Karte für Freunde"],
+          "answer": 0
         },
         {
           "question": "Wie war es vor dem Bild?",
-          "options": ["Voll von Besuchern", "Still, nur Schritte hinter ihr", "Mit lauter Musik"],
-          "answer": 1
+          "options": ["Voll von Besuchern", "Mit lauter Musik", "Still, nur Schritte hinter ihm"],
+          "answer": 2
         },
         {
           "question": "Was war auf dem Heimweg anders?",
-          "options": ["Sie kaufte noch ein", "Sie dachte wieder an etwas anderes", "Sie rief ihre Mutter an"],
+          "options": ["Er kaufte noch ein", "Er dachte wieder an etwas anderes", "Er rief seine Mutter an"],
           "answer": 1
         }
       ]

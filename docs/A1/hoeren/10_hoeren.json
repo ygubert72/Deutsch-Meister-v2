@@ -6,17 +6,17 @@
     {
       "id": "monolog_1",
       "title": "Mein Zimmer",
-      "text": "Guten Tag! Ich bin Anna. Mein Zimmer ist nicht groß. Das Bett steht an der Wand. Der Tisch steht vor dem Fenster. Der Stuhl steht neben dem Tisch. Das Bild hängt über dem Bett.",
+      "text": "Guten Tag! Ich bin Clara. Mein Zimmer ist nicht groß, aber ich mag es. Das Bett steht an der Wand. Der Tisch steht vor dem Fenster. Der Stuhl steht neben dem Tisch. Das Bild hängt über dem Bett. Am Abend lese ich im Bett.",
       "questions": [
         {
           "question": "Wo steht das Bett?",
-          "options": ["An der Wand", "Vor dem Fenster", "Neben dem Tisch"],
-          "answer": 0
+          "options": ["Vor dem Fenster", "An der Wand", "Neben dem Tisch"],
+          "answer": 1
         },
         {
           "question": "Wo steht der Tisch?",
-          "options": ["Vor dem Fenster", "An der Wand", "Neben dem Bett"],
-          "answer": 0
+          "options": ["An der Wand", "Neben dem Bett", "Vor dem Fenster"],
+          "answer": 2
         },
         {
           "question": "Wo hängt das Bild?",
@@ -27,18 +27,18 @@
     },
     {
       "id": "monolog_2",
-      "title": "Meine Wohnung",
-      "text": "Hallo! Ich bin Maria. Meine Wohnung ist gemütlich. Im Wohnzimmer steht ein Sofa. Der Tisch steht in der Mitte. Der Teppich liegt auf dem Boden. Die Lampe hängt über dem Tisch.",
+      "title": "Das Zimmer meines Bruders",
+      "text": "Hallo! Ich bin Lena. Mein Bruder heißt Tom. Sein Zimmer ist gemütlich. Im Wohnzimmer steht ein Sofa. Der Tisch steht in der Mitte. Der Teppich liegt auf dem Boden. Die Lampe hängt über dem Tisch. Tom sitzt oft auf dem Sofa und liest.",
       "questions": [
         {
           "question": "Wo steht das Sofa?",
-          "options": ["Im Wohnzimmer", "In der Küche", "Im Schlafzimmer"],
-          "answer": 0
+          "options": ["In der Küche", "Im Schlafzimmer", "Im Wohnzimmer"],
+          "answer": 2
         },
         {
           "question": "Wo liegt der Teppich?",
-          "options": ["Auf dem Boden", "Auf dem Sofa", "An der Wand"],
-          "answer": 0
+          "options": ["Auf dem Sofa", "Auf dem Boden", "An der Wand"],
+          "answer": 1
         },
         {
           "question": "Wo hängt die Lampe?",
@@ -50,7 +50,7 @@
     {
       "id": "monolog_3",
       "title": "Wo ist der Hund?",
-      "text": "Guten Morgen! Ich bin Julia. Mein Hund heißt Max. Er ist sehr aktiv. Jetzt schläft er unter dem Tisch. Manchmal sitzt er auf dem Sofa. Oder er liegt neben der Tür.",
+      "text": "Guten Morgen! Ich bin Nina. Mein Hund heißt Max. Er ist sehr aktiv. Jetzt schläft er unter dem Tisch. Manchmal sitzt er auf dem Sofa. Oder er liegt neben der Tür. Er wartet dort auf mich.",
       "questions": [
         {
           "question": "Wo schläft der Hund jetzt?",
@@ -59,13 +59,13 @@
         },
         {
           "question": "Wo sitzt der Hund manchmal?",
-          "options": ["Auf dem Sofa", "Unter dem Tisch", "Neben der Tür"],
-          "answer": 0
+          "options": ["Unter dem Tisch", "Neben der Tür", "Auf dem Sofa"],
+          "answer": 2
         },
         {
           "question": "Wo liegt der Hund manchmal?",
-          "options": ["Neben der Tür", "Auf dem Sofa", "Unter dem Tisch"],
-          "answer": 0
+          "options": ["Auf dem Sofa", "Neben der Tür", "Unter dem Tisch"],
+          "answer": 1
         }
       ]
     }

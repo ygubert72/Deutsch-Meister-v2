@@ -6,17 +6,17 @@
     {
       "id": "monolog_1",
       "title": "Mein Morgen",
-      "text": "Guten Tag! Ich bin Anna. Ich stehe um 7 Uhr auf. Ich dusche mich und putze meine Zähne. Ich frühstücke um halb acht. Um 8 Uhr gehe ich aus dem Haus.",
+      "text": "Guten Tag! Ich bin Lena. Ich stehe um 7 Uhr auf. Ich dusche mich und putze meine Zähne. Ich frühstücke um halb acht. Um 8 Uhr gehe ich aus dem Haus. Dann fahre ich zur Arbeit.",
       "questions": [
         {
           "question": "Wann steht die Frau auf?",
-          "options": ["Um 7 Uhr", "Um 8 Uhr", "Um 6 Uhr"],
-          "answer": 0
+          "options": ["Um 8 Uhr", "Um 7 Uhr", "Um 6 Uhr"],
+          "answer": 1
         },
         {
           "question": "Was macht sie nach dem Aufstehen?",
-          "options": ["Sie duscht sich", "Sie frühstückt", "Sie geht zur Arbeit"],
-          "answer": 0
+          "options": ["Sie frühstückt", "Sie geht zur Arbeit", "Sie duscht sich"],
+          "answer": 2
         },
         {
           "question": "Wann geht sie aus dem Haus?",
@@ -27,45 +27,45 @@
     },
     {
       "id": "monolog_2",
-      "title": "Mein Tag",
-      "text": "Hallo! Ich bin Maria. Ich arbeite in einem Büro. Meine Arbeit beginnt um 9 Uhr. Ich mache Mittagspause um 12 Uhr. Nach der Arbeit gehe ich einkaufen. Ich komme um 18 Uhr nach Hause.",
+      "title": "Der Tag meines Bruders",
+      "text": "Hallo! Ich bin Clara. Mein Bruder heißt Felix. Er arbeitet in einem Büro. Seine Arbeit beginnt um 9 Uhr. Er macht Mittagspause um 12 Uhr. Nach der Arbeit geht er einkaufen. Er kommt um 18 Uhr nach Hause.",
       "questions": [
         {
-          "question": "Wann beginnt die Arbeit?",
-          "options": ["Um 9 Uhr", "Um 8 Uhr", "Um 10 Uhr"],
+          "question": "Wann beginnt die Arbeit von Felix?",
+          "options": ["Um 8 Uhr", "Um 10 Uhr", "Um 9 Uhr"],
+          "answer": 2
+        },
+        {
+          "question": "Was macht er um 12 Uhr?",
+          "options": ["Er macht Mittagspause", "Er arbeitet weiter", "Er schläft"],
           "answer": 0
         },
         {
-          "question": "Was macht die Frau um 12 Uhr?",
-          "options": ["Sie macht Mittagspause", "Sie arbeitet weiter", "Sie schläft"],
-          "answer": 0
-        },
-        {
-          "question": "Wann kommt sie nach Hause?",
-          "options": ["Um 18 Uhr", "Um 17 Uhr", "Um 19 Uhr"],
-          "answer": 0
+          "question": "Wann kommt er nach Hause?",
+          "options": ["Um 17 Uhr", "Um 18 Uhr", "Um 19 Uhr"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_3",
-      "title": "Am Abend",
-      "text": "Guten Morgen! Ich bin Julia. Am Abend komme ich nach Hause. Ich mache mir etwas zu essen. Ich sehe oft fern. Ich rufe meine Mutter an. Ich gehe um 23 Uhr schlafen.",
+      "title": "Der Abend meiner Nachbarin",
+      "text": "Guten Morgen! Ich bin Nina. Meine Nachbarin heißt Julia. Am Abend kommt sie nach Hause. Sie macht sich etwas zu essen. Sie sieht oft fern. Sie ruft ihre Mutter an. Sie geht um 23 Uhr schlafen.",
       "questions": [
         {
-          "question": "Was macht die Frau zuerst, wenn sie nach Hause kommt?",
+          "question": "Was macht Julia zuerst, wenn sie nach Hause kommt?",
           "options": ["Sie macht sich etwas zu essen", "Sie sieht fern", "Sie ruft ihre Mutter an"],
           "answer": 0
         },
         {
           "question": "Was macht sie oft?",
-          "options": ["Sie sieht fern", "Sie liest", "Sie arbeitet"],
-          "answer": 0
+          "options": ["Sie liest", "Sie arbeitet", "Sie sieht fern"],
+          "answer": 2
         },
         {
           "question": "Wann geht sie schlafen?",
-          "options": ["Um 23 Uhr", "Um 22 Uhr", "Um 24 Uhr"],
-          "answer": 0
+          "options": ["Um 22 Uhr", "Um 23 Uhr", "Um 24 Uhr"],
+          "answer": 1
         }
       ]
     }

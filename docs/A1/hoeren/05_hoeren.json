@@ -10,12 +10,17 @@
       "questions": [
         {
           "question": "Wann steht die Frau auf?",
-          "options": ["Um 6 Uhr", "Um 7 Uhr", "Um 8 Uhr"],
-          "answer": 1
+          "options": ["Um 6 Uhr", "Um 8 Uhr", "Um 7 Uhr"],
+          "answer": 2
         },
         {
           "question": "Was macht sie am Morgen?",
-          "options": ["Sie trinkt Kaffee", "Sie frühstückt", "Sie macht Sport"],
+          "options": ["Sie frühstückt", "Sie trinkt Kaffee", "Sie macht Sport"],
+          "answer": 1
+        },
+        {
+          "question": "Wann geht sie schlafen?",
+          "options": ["Um 22 Uhr", "Um 21 Uhr", "Um 23 Uhr"],
           "answer": 0
         }
       ]
@@ -27,13 +32,18 @@
       "questions": [
         {
           "question": "Was macht die Frau am Montag?",
-          "options": ["Sie geht zur Arbeit", "Sie geht zum Deutschkurs", "Sie geht einkaufen"],
-          "answer": 0
+          "options": ["Sie geht zum Deutschkurs", "Sie geht einkaufen", "Sie geht zur Arbeit"],
+          "answer": 2
         },
         {
           "question": "Wann hat sie Deutschkurs?",
           "options": ["Am Montag", "Am Mittwoch", "Am Samstag"],
           "answer": 1
+        },
+        {
+          "question": "Was macht sie am Sonntag?",
+          "options": ["Sie räumt die Wohnung auf", "Sie geht einkaufen", "Sie geht zur Arbeit"],
+          "answer": 0
         }
       ]
     },
@@ -44,12 +54,17 @@
       "questions": [
         {
           "question": "Welche Jahreszeit mag die Frau?",
-          "options": ["Den Frühling", "Den Sommer", "Den Winter"],
-          "answer": 1
+          "options": ["Den Frühling", "Den Winter", "Den Sommer"],
+          "answer": 2
         },
         {
           "question": "Wie ist das Wetter im Sommer?",
-          "options": ["Warm", "Kalt", "Regnerisch"],
+          "options": ["Kalt", "Warm", "Regnerisch"],
+          "answer": 1
+        },
+        {
+          "question": "Was passiert im Frühling?",
+          "options": ["Die Blumen blühen", "Die Blätter fallen", "Es schneit"],
           "answer": 0
         }
       ]

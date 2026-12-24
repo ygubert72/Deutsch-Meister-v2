@@ -6,66 +6,66 @@
     {
       "id": "monolog_1",
       "title": "Wie ich mich informiere",
-      "text": "Hallo zusammen! Heute geht es um Medien. Ich bin Anna. Ich informiere mich täglich. Am Morgen lese ich die Zeitung. Am Abend sehe ich die Nachrichten im Fernsehen. Manchmal höre ich auch Radio. Ich bin immer auf dem Laufenden.",
+      "text": "Hallo zusammen! Heute geht es um Medien. Ich bin Laura. Ich informiere mich täglich. Am Morgen lese ich die Zeitung. Am Abend sehe ich die Nachrichten im Fernsehen. Manchmal höre ich auch Radio. Ich bin immer auf dem Laufenden.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 0
-        },
-        {
           "question": "Was macht die Frau am Morgen?",
-          "options": ["Sie liest die Zeitung", "Sie sieht fern", "Sie hört Radio"],
-          "answer": 0
+          "options": ["Sie sieht fern", "Sie hört Radio", "Sie liest die Zeitung"],
+          "answer": 2
         },
         {
           "question": "Was macht sie am Abend?",
           "options": ["Sie sieht die Nachrichten", "Sie liest ein Buch", "Sie geht schlafen"],
           "answer": 0
+        },
+        {
+          "question": "Was macht sie manchmal?",
+          "options": ["Sie liest Zeitschriften", "Sie hört Radio", "Sie schreibt Briefe"],
+          "answer": 1
         }
       ]
     },
     {
       "id": "monolog_2",
-      "title": "Nachrichten im Fernsehen",
-      "text": "Schön, dass ihr zuhört! Ich bin Maria. Ich sehe jeden Abend die Nachrichten im Fernsehen. Die Nachrichten dauern 30 Minuten. Es gibt Berichte aus aller Welt. Oft geht es um Politik oder Wirtschaft. Die Nachrichten sind wichtig für mich.",
+      "title": "Meine Freundin und die Nachrichten",
+      "text": "Schön, dass ihr zuhört! Ich bin Sophie. Meine Freundin Clara sieht jeden Abend die Nachrichten im Fernsehen. Die Nachrichten dauern 30 Minuten. Es gibt Berichte aus aller Welt. Oft geht es um Politik oder Wirtschaft. Die Nachrichten sind wichtig für sie.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
+          "question": "Was macht Clara jeden Abend?",
+          "options": ["Sie liest die Zeitung", "Sie sieht die Nachrichten", "Sie hört Radio"],
           "answer": 1
         },
         {
-          "question": "Was macht die Frau jeden Abend?",
-          "options": ["Sie sieht die Nachrichten", "Sie liest die Zeitung", "Sie hört Radio"],
-          "answer": 0
+          "question": "Wie lange dauern die Nachrichten?",
+          "options": ["Eine Stunde", "15 Minuten", "30 Minuten"],
+          "answer": 2
         },
         {
-          "question": "Wie lange dauern die Nachrichten?",
-          "options": ["30 Minuten", "Eine Stunde", "15 Minuten"],
+          "question": "Worum geht es oft in den Nachrichten?",
+          "options": ["Um Politik oder Wirtschaft", "Um Sport", "Um Reisen"],
           "answer": 0
         }
       ]
     },
     {
       "id": "monolog_3",
-      "title": "Zeitungen und Zeitschriften",
-      "text": "Ich lese gern und informiere mich. Ich bin Julia. Ich kaufe jeden Samstag eine Zeitung. Ich lese auch Zeitschriften. Mein Lieblingsmagazin ist über Reisen. Die Artikel sind gut geschrieben. Ich habe viele Ideen für meine Reisen.",
+      "title": "Mein Bruder liest Zeitungen",
+      "text": "Ich lese gern und informiere mich. Ich bin Emma. Mein Bruder heißt Max. Er kauft jeden Samstag eine Zeitung. Er liest auch Zeitschriften. Sein Lieblingsmagazin ist über Reisen. Die Artikel sind gut geschrieben. Er hat viele Ideen für seine Reisen.",
       "questions": [
         {
-          "question": "Wie heißt die Frau?",
-          "options": ["Anna", "Maria", "Julia"],
-          "answer": 2
-        },
-        {
-          "question": "Was kauft die Frau jeden Samstag?",
+          "question": "Was kauft Max jeden Samstag?",
           "options": ["Eine Zeitung", "Ein Magazin", "Ein Buch"],
           "answer": 0
         },
         {
-          "question": "Was ist ihr Lieblingsmagazin?",
-          "options": ["Über Reisen", "Über Mode", "Über Sport"],
-          "answer": 0
+          "question": "Was ist sein Lieblingsmagazin?",
+          "options": ["Über Mode", "Über Sport", "Über Reisen"],
+          "answer": 2
+        },
+        {
+          "question": "Wie sind die Artikel?",
+          "options": ["Langweilig", "Gut geschrieben", "Zu kurz"],
+          "answer": 1
         }
       ]
     }

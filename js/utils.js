@@ -46,10 +46,16 @@ function clearTimer(timer) {
 }
 
 // ========== ПРОВЕРКА, ЯВЛЯЕТСЯ ЛИ ПОЛЬЗОВАТЕЛЬ АДМИНОМ ==========
-function isAdminUser(user) {
-    if (!user) return false;
-    // ИСПРАВЛЕНО: используем ADMIN_EMAIL из глобальной переменной
-    return user.email === ADMIN_EMAIL;
+function isAdminUser() {
+    try {
+        if (window.auth && window.auth.currentUser && window.auth.currentUser.email) {
+            return window.auth.currentUser.email === ADMIN_EMAIL;
+        }
+        const savedEmail = localStorage.getItem('dm_user_email');
+        return savedEmail === ADMIN_EMAIL;
+    } catch(e) {
+        return false;
+    }
 }
 
 // ========== ЭКСПОРТ ==========

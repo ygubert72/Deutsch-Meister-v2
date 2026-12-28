@@ -43,7 +43,7 @@ function showInstruction() {
             
             <div style="background:#E8F5E9; border-radius:12px; padding:15px 20px; border-left:4px solid #4CAF50;">
                 <p style="margin:0; font-size:14px; color:#1A1A1A;">
-                    🔐 <strong>Доступ к уровням:</strong> A1 — доступен всем · A2 — после регистрации · B1-C1 — с премиум-доступом
+                    🔐 <strong>Доступ к уровням:</strong> A1 — после регистрации · A2–C1 — с премиум-доступом
                 </p>
             </div>
         </div>

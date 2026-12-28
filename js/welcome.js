@@ -38,7 +38,7 @@ function showWelcomePage() {
                 ❓ Инструкция
             </button>
             <div style="margin-top:20px; font-size:13px; color:#1A1A1A;">
-                🔒 A1 — доступен всем &nbsp;·&nbsp; A2 — после регистрации &nbsp;·&nbsp; B1-C1 — с премиумом
+                🔒 A1 — после регистрации &nbsp;·&nbsp; A2–C1 — с премиум-доступом
             </div>
         </div>
     `;

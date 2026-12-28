@@ -818,4 +818,220 @@ function restoreState() {
     if (savedState && savedState.mode) {
         window.currentMode = savedState.mode;
     } else if (window._savedMode) {
-        window.currentMode =
+        window.currentMode = window._savedMode;
+    }
+    
+    if (savedState && savedState.level) {
+        currentLevel = savedState.level;
+        isWelcomePageVisible = false;
+        
+        document.querySelectorAll('#levelsContainer .btn-level, #levelsContainerMobile .btn-level').forEach(btn => {
+            if (btn.getAttribute('data-level') === savedState.level) {
+                btn.classList.add('active');
+            } else {
+                btn.classList.remove('active');
+            }
+        });
+        
+        firebase.firestore().collection('levels').doc(savedState.level).get()
+            .then(doc => {
+                if (!doc.exists) throw new Error('Курс не найден');
+                courseData = doc.data();
+                
+                if (savedState.onLevelList === true) {
+                    renderLevel();
+                    return;
+                }
+                
+                if (savedState.lessonId !== null && savedState.lessonId !== undefined) {
+                    const lessonExists = courseData.lessons.some(l => l.id === savedState.lessonId);
+                    if (lessonExists) {
+                        loadLesson(savedState.lessonId);
+                        return;
+                    }
+                }
+                
+                renderLevel();
+            })
+            .catch(() => {
+                showWelcomePage();
+            });
+    } else {
+        showWelcomePage();
+    }
+}
+
+// ========== ИНИЦИАЛИЗАЦИЯ ==========
+function initApp() {
+    if (typeof loadProgress === 'function') {
+        loadProgress();
+    }
+    
+    document.querySelectorAll('#levelsContainer .btn-level, #levelsContainerMobile .btn-level').forEach(btn => {
+        btn.classList.remove('active');
+    });
+    
+    document.querySelectorAll('#levelsContainer .btn-level').forEach(btn => {
+        btn.onclick = function() {
+            const level = this.getAttribute('data-level');
+            
+            if (typeof window.hasAccessToLevel === 'function') {
+                if (!window.auth) {
+                    alert('⏳ Пожалуйста, подождите, приложение загружается...');
+                    return;
+                }
+                if (!window.hasAccessToLevel(level)) {
+                    const user = window.getCurrentUser ? window.getCurrentUser() : null;
+                    let message = '🔒 Этот уровень недоступен.';
+                    if (!user) {
+                        message = '🔒 Для доступа к урокам нужна регистрация.\n\n👤 Нажмите "🔐 Войти" в левом меню — регистрация бесплатная и займёт минуту.';
+                        if (level === 'A2' || level === 'B1' || level === 'B2' || level === 'C1') {
+                            message += '\n\n💎 Для уровня ' + level + ' также нужен премиум-доступ.';
+                        }
+                    } else if (level === 'A2') {
+                        message = '💎 Для уровня A2 требуется премиум-доступ.\n\nНажмите "Оплатить премиум" в профиле.';
+                    } else if (level === 'B1' || level === 'B2' || level === 'C1') {
+                        const userData = window.getCurrentUserData ? window.getCurrentUserData() : null;
+                        if (!userData || !userData.hasPremiumAccess) {
+                            message = '💎 Для уровня ' + level + ' требуется премиум-доступ.\n\nНажмите "Оплатить премиум" в профиле.';
+                        } else {
+                            message = '⛔ Доступ запрещён.';
+                        }
+                    }
+                    alert(message);
+                    return;
+                }
+            }
+            
+            document.querySelectorAll('#levelsContainer .btn-level').forEach(b => b.classList.remove('active'));
+            this.classList.add('active');
+            document.querySelectorAll('#levelsContainerMobile .btn-level').forEach(b => {
+                if (b.getAttribute('data-level') === level) {
+                    b.classList.add('active');
+                } else {
+                    b.classList.remove('active');
+                }
+            });
+            currentLevel = level;
+            isWelcomePageVisible = false;
+            loadLevel(currentLevel);
+        };
+    });
+    
+    document.querySelectorAll('#levelsContainerMobile .btn-level').forEach(btn => {
+        btn.onclick = function() {
+            const level = this.getAttribute('data-level');
+            
+            if (typeof window.hasAccessToLevel === 'function') {
+                if (!window.auth) {
+                    alert('⏳ Пожалуйста, подождите, приложение загружается...');
+                    return;
+                }
+                if (!window.hasAccessToLevel(level)) {
+                    const user = window.getCurrentUser ? window.getCurrentUser() : null;
+                    let message = '🔒 Этот уровень недоступен.';
+                    if (!user) {
+                        message = '🔒 Для доступа к урокам нужна регистрация.\n\n👤 Нажмите "🔐 Войти" в левом меню — регистрация бесплатная и займёт минуту.';
+                        if (level === 'A2' || level === 'B1' || level === 'B2' || level === 'C1') {
+                            message += '\n\n💎 Для уровня ' + level + ' также нужен премиум-доступ.';
+                        }
+                    } else if (level === 'A2') {
+                        message = '💎 Для уровня A2 требуется премиум-доступ.\n\nНажмите "Оплатить премиум" в профиле.';
+                    } else if (level === 'B1' || level === 'B2' || level === 'C1') {
+                        const userData = window.getCurrentUserData ? window.getCurrentUserData() : null;
+                        if (!userData || !userData.hasPremiumAccess) {
+                            message = '💎 Для уровня ' + level + ' требуется премиум-доступ.\n\nНажмите "Оплатить премиум" в профиле.';
+                        } else {
+                            message = '⛔ Доступ запрещён.';
+                        }
+                    }
+                    alert(message);
+                    return;
+                }
+            }
+            
+            document.querySelectorAll('#levelsContainerMobile .btn-level').forEach(b => b.classList.remove('active'));
+            this.classList.add('active');
+            document.querySelectorAll('#levelsContainer .btn-level').forEach(b => {
+                if (b.getAttribute('data-level') === level) {
+                    b.classList.add('active');
+                } else {
+                    b.classList.remove('active');
+                }
+            });
+            currentLevel = level;
+            isWelcomePageVisible = false;
+            loadLevel(currentLevel);
+        };
+    });
+    
+    const savedState = loadState();
+    const firstLaunch = isFirstLaunch();
+    
+    if (firstLaunch) {
+        showWelcomePage();
+        return;
+    }
+    
+    if (savedState && savedState.level) {
+        if (typeof window.hasAccessToLevel === 'function') {
+            if (!window.auth) {
+                pendingState = { type: 'restore' };
+                return;
+            }
+            if (!window.hasAccessToLevel(savedState.level)) {
+                showWelcomePage();
+                return;
+            }
+        }
+        
+        restoreState();
+    } else {
+        showWelcomePage();
+    }
+    
+    if (typeof window.updateLevelButtons === 'function') {
+        setTimeout(window.updateLevelButtons, 200);
+    }
+    
+    setTimeout(updateCounter, 1000);
+    setTimeout(updateCounter, 2000);
+}
+
+// ========== ГЛОБАЛЬНЫЙ ЭКСПОРТ ==========
+window.currentLevel = currentLevel;
+window.currentLesson = currentLesson;
+window.courseData = courseData;
+window.isWelcomePageVisible = isWelcomePageVisible;
+window.appReady = appReady;
+window.showWelcomePage = showWelcomePage;
+window.showInstruction = showInstruction;
+window.loadLevel = loadLevel;
+window.loadLesson = loadLesson;
+window.renderLevel = renderLevel;
+window.renderLesson = renderLesson;
+window.renderMode = renderMode;
+window.updateCounter = updateCounter;
+window.initApp = initApp;
+window.loadState = loadState;
+window.saveState = saveState;
+window.clearAppState = clearAppState;
+window.restoreState = restoreState;
+window.onAuthReady = onAuthReady;
+window.cacheLesson = cacheLesson;
+window.getCachedLesson = getCachedLesson;
+window.clearLessonCache = clearLessonCache;
+window.clearLevelCache = clearLevelCache;
+
+// ===== ПРИНУДИТЕЛЬНЫЙ ВЫЗОВ initApp =====
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function() {
+        console.log('🔥 DOMContentLoaded: вызываем initApp');
+        initApp();
+    });
+} else {
+    console.log('🔥 DOM уже загружен, вызываем initApp');
+    initApp();
+}
+
+console.log('🚀 app.js загружен (с новой структурой)');

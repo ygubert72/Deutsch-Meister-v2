@@ -33,19 +33,6 @@ function getCompletedKey() {
     return 'dm_trainer_completed_' + trainerCurrentLessonId;
 }
 
-// ========== ПРОВЕРКА АДМИНА (email из auth или localStorage) ==========
-function isAdminUser() {
-    try {
-        if (window.auth && window.auth.currentUser && window.auth.currentUser.email) {
-            return window.auth.currentUser.email === 'ygubert72@gmail.com';
-        }
-        const savedEmail = localStorage.getItem('dm_user_email');
-        return savedEmail === 'ygubert72@gmail.com';
-    } catch(e) {
-        return false;
-    }
-}
-
 // ========== СОХРАНЕНИЕ В FIREBASE НАПРЯМУЮ ==========
 async function saveTrainerCompletedToFirebase() {
     try {
@@ -330,7 +317,7 @@ function proceedWithRender(container) {
     trainerCorrectKeys = new Set();
     
     // ===== УСТАНАВЛИВАЕМ ФЛАГ АДМИНА ПОСЛЕ АВТОРИЗАЦИИ =====
-    isAdmin = isAdminUser();
+    isAdmin = (window.utils && window.utils.isAdminUser) ? window.utils.isAdminUser() : false;
     
     loadTrainerCompletedFromFirebase().then(() => {
         trainerTestCompleted = isTestCompletedInStorage();

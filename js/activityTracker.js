@@ -36,23 +36,6 @@ async function getUserLocation() {
     }
 }
 
-// ========== ID УСТРОЙСТВА ==========
-function getDeviceId() {
-    let id = navigator.userAgent + navigator.platform + window.screen.width + window.screen.height;
-    let hash = 0;
-    for (let i = 0; i < id.length; i++) {
-        hash = ((hash << 5) - hash) + id.charCodeAt(i);
-        hash |= 0;
-    }
-    return hash.toString();
-}
-
-// ========== ПРОВЕРКА МОБИЛЬНОГО УСТРОЙСТВА ==========
-function isMobileDevice() {
-    const mobilePlatforms = ['iPhone', 'iPad', 'iPod', 'Android', 'BlackBerry', 'Windows Phone'];
-    return mobilePlatforms.some(p => navigator.platform.includes(p));
-}
-
 // ========== АНАЛИЗ ФЛАГОВ ПОДОЗРИТЕЛЬНОСТИ ==========
 function analyzeFlags(userData, today) {
     const flags = {
@@ -119,8 +102,8 @@ async function logUserActivity(user) {
     
     try {
         const location = await getUserLocation();
-        const deviceId = getDeviceId();
-        const deviceType = isMobileDevice() ? 'mobile' : 'desktop';
+        const deviceId = window.utils.getDeviceId();
+        const deviceType = window.utils.isMobileDevice() ? 'mobile' : 'desktop';
         
         const userDoc = await db.collection('users').doc(uid).get();
         let data = userDoc.exists ? userDoc.data() : {};
@@ -255,7 +238,7 @@ async function logUserAction(action, details = {}) {
             timestamp: new Date().toISOString(),
             userAgent: navigator.userAgent,
             url: window.location.href,
-            deviceId: getDeviceId()
+            deviceId: window.utils.getDeviceId()
         });
         
         Logger.debug('Действие залогировано:', action, details);
@@ -452,7 +435,7 @@ window.ActivityTracker = {
     saveProgressToFirebase,
     loadProgressFromFirebase,
     getUserLocation,
-    getDeviceId,
+    getDeviceId: window.utils.getDeviceId,
     analyzeFlags
 };
 

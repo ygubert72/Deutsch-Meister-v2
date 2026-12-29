@@ -33,7 +33,10 @@ function isLessonCompleted(lessonId) {
 // ========== ПРОВЕРКА, ОТКРЫТ ЛИ УРОК (для ученика) ==========
 function isLessonUnlocked(lessonId) {
     if (window.utils && window.utils.isAdminUser && window.utils.isAdminUser()) return true;
-    if ([1, 20, 32, 43, 52].includes(lessonId)) return true;
+    if (courseData && courseData.lessons) {
+        const lesson = courseData.lessons.find(l => l.id === lessonId);
+        if (lesson && lesson.unlockedByDefault === true) return true;
+    }
     const prevId = lessonId - 1;
     if (isLessonCompleted(prevId)) return true;
     if (isLessonCompleted(lessonId)) return true;

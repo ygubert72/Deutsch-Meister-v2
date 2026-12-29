@@ -30,8 +30,8 @@ const Logger = {
             console.log(prefix, message);
         }
         
-        // Отправка на сервер (если включено и уровень >= INFO)
-        if (this.sendToServerEnabled && level >= this.levels.INFO) {
+        // Отправка на сервер (если включено и уровень >= WARN)
+        if (this.sendToServerEnabled && level >= this.levels.WARN) {
             this._sendToServer(level, message, data);
         }
     },

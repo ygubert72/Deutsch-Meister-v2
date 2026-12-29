@@ -659,22 +659,4 @@ window.db = db;
 window.currentUserData = currentUserData;
 window.authInitialized = authInitialized;
 
-// ===== ЭКСПОРТ ФУНКЦИЙ ДЛЯ СОВМЕСТИМОСТИ =====
-if (!window.saveUserProgressToFirebase) {
-    window.saveUserProgressToFirebase = async function() {
-        if (window.ActivityTracker && window.ActivityTracker.saveProgressToFirebase) {
-            await window.ActivityTracker.saveProgressToFirebase();
-        }
-    };
-}
-
-if (!window.loadUserProgressFromFirebase) {
-    window.loadUserProgressFromFirebase = async function() {
-        if (window.ActivityTracker && window.ActivityTracker.loadProgressFromFirebase) {
-            return await window.ActivityTracker.loadProgressFromFirebase();
-        }
-        return false;
-    };
-}
-
 console.log('✅ auth.js загружен (безопасная версия)');
